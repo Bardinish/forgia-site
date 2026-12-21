@@ -132,7 +132,7 @@ I18N_TABLES = {lang: json.loads((I18N / f"{lang}.json").read_text(encoding="utf-
 TEXT_RE = re.compile(r'<([a-zA-Z][a-zA-Z0-9]*)\b([^<>]*?\sdata-en="([^"]*)"[^<>]*?)>(.*?)</\1>', re.S)
 ATTR_RE = re.compile(r'\sdata-en-(content|placeholder|aria-label|title)="([^"]*)"')
 TAG_RE = re.compile(r"<[a-zA-Z][^<>]*>")
-HREF_RE = re.compile(r'\b(href|src)="([^"]*)"')
+HREF_RE = re.compile(r'\b(href|src|poster)="([^"]*)"')
 
 
 def translate_texts(s: str, lang: str) -> str:
@@ -340,6 +340,22 @@ def seo_block(page: str, lang: str) -> str:
             ],
         }
         lines.append("  " + json_ld_script(crumbs).replace("\n", "\n  "))
+        if page == "installazione" and "video_name" in pm:
+            video_ld = {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                "@id": seo.SITE + "/installazione.html#video",
+                "name": pm["video_name"],
+                "description": pm["video_description"],
+                "thumbnailUrl": [seo.SITE + "/assets/video/ep01-poster.jpg"],
+                "uploadDate": "2026-12-21T14:30:00+01:00",
+                "duration": "PT1M51S",
+                "contentUrl": seo.SITE + "/assets/video/ep01-install-forgia.mp4",
+                "encodingFormat": "video/mp4",
+                "inLanguage": "en",
+                "isPartOf": {"@id": website["@id"]},
+            }
+            lines.append("  " + json_ld_script(video_ld).replace("\n", "\n  "))
     return "\n".join(lines)
 
 

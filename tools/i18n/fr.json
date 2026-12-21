@@ -470,5 +470,13 @@
  "I tuoi dati restano tuoi": "Vos données restent les vôtres",
  "Tutto gira sulla tua VPS o sul tuo NAS: database, file e backup non escono dal tuo server.": "Tout tourne sur votre VPS ou votre NAS : base de données, fichiers et sauvegardes ne quittent pas votre serveur.",
  "Codice su GitHub": "Code source sur GitHub",
- "Forgia è open source e 100% gratuito: nessun canone di hosting e nessun costo per worker o branch di staging, paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza.": "Forgia est open source et 100 % gratuite : aucun abonnement d'hébergement et aucun coût par worker ou branche de staging, vous payez seulement le serveur que vous utilisez. Avec Odoo Enterprise, la licence Odoo par utilisateur reste due ; avec Odoo Community, aucune licence n'est nécessaire."
+ "Forgia è open source e 100% gratuito: nessun canone di hosting e nessun costo per worker o branch di staging, paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza.": "Forgia est open source et 100 % gratuite : aucun abonnement d'hébergement et aucun coût par worker ou branche de staging, vous payez seulement le serveur que vous utilisez. Avec Odoo Enterprise, la licence Odoo par utilisateur reste due ; avec Odoo Community, aucune licence n'est nécessaire.",
+ "Video": "Vidéo",
+ "Guarda l'installazione, passo per passo.": "Regardez l'installation, étape par étape.",
+ "Un tutorial di due minuti in inglese: requisiti, comandi, dominio o sslip.io e il primo accesso alla console. Sottotitoli in italiano, inglese, francese e spagnolo: scegli la lingua sotto il video.": "Un tutoriel de deux minutes en anglais : prérequis, commandes, domaine ou sslip.io et la première connexion à la console. Sous-titres en italien, anglais, français et espagnol : choisissez la langue sous la vidéo.",
+ "Sottotitoli": "Sous-titres",
+ "Spenti": "Désactivés",
+ "Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:": "Votre navigateur ne peut pas lire la vidéo. Vous pouvez la télécharger depuis ce lien :",
+ "Tutorial: installazione di Forgia": "Tutoriel : installation de Forgia",
+ "Lingua dei sottotitoli": "Langue des sous-titres"
 }

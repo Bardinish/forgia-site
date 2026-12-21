@@ -79,6 +79,7 @@ li { margin-bottom: .35em; }
 li:last-child { margin-bottom: 0; }
 
 code, pre, kbd { font-family: var(--font-mono); }
+:not(pre) > code { overflow-wrap: anywhere; }
 
 ::selection { background: #ffd9cc; color: var(--ink); }
 
@@ -673,6 +674,9 @@ code, pre, kbd { font-family: var(--font-mono); }
   position: relative;
   margin: 0;
   padding: 20px 22px;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   border-radius: 14px;
   background: var(--night);
   border: 1px solid var(--night-line);
@@ -857,6 +861,51 @@ code, pre, kbd { font-family: var(--font-mono); }
 .faq-item summary:hover { color: var(--accent-dark); }
 .faq-item p { padding: 0 0 18px; margin: 0; color: var(--ink-soft); max-width: 72ch; }
 
+/* ---------------- video tutorial ---------------- */
+
+.video-wrap { max-width: 1060px; margin: 0 auto; }
+.video-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0d1319;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow-lg);
+}
+.video-player::cue { background: rgba(13, 19, 25, .84); color: #fff; }
+.video-sub-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 14px;
+  margin-top: 18px;
+}
+.video-sub-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: .92rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.video-sub-label svg { width: 20px; height: 20px; color: var(--accent); flex-shrink: 0; }
+.video-sub-select {
+  min-width: 170px;
+  padding: 9px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: .92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.video-sub-select:hover { border-color: var(--ink); }
+
 /* ---------------- open source strip ---------------- */
 
 .oss {
@@ -918,8 +967,8 @@ code, pre, kbd { font-family: var(--font-mono); }
 
 /* ---------------- install steps ---------------- */
 
-.steps { counter-reset: istep; display: grid; gap: 34px; }
-.step { position: relative; padding-left: 58px; }
+.steps { counter-reset: istep; display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; }
+.step { position: relative; padding-left: 58px; min-width: 0; }
 .step::before {
   counter-increment: istep;
   content: counter(istep);

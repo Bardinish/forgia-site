@@ -470,5 +470,13 @@
  "I tuoi dati restano tuoi": "Tus datos siguen siendo tuyos",
  "Tutto gira sulla tua VPS o sul tuo NAS: database, file e backup non escono dal tuo server.": "Todo corre en tu VPS o tu NAS: base de datos, archivos y copias no salen de tu servidor.",
  "Codice su GitHub": "Código en GitHub",
- "Forgia è open source e 100% gratuito: nessun canone di hosting e nessun costo per worker o branch di staging, paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza.": "Forgia es open source y 100 % gratuita: sin cuota de hosting y sin coste por worker o rama de staging, solo pagas el servidor que usas. Si usas Odoo Enterprise, la licencia de Odoo por usuario sigue siendo necesaria; con Odoo Community no hace falta licencia."
+ "Forgia è open source e 100% gratuito: nessun canone di hosting e nessun costo per worker o branch di staging, paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza.": "Forgia es open source y 100 % gratuita: sin cuota de hosting y sin coste por worker o rama de staging, solo pagas el servidor que usas. Si usas Odoo Enterprise, la licencia de Odoo por usuario sigue siendo necesaria; con Odoo Community no hace falta licencia.",
+ "Video": "Vídeo",
+ "Guarda l'installazione, passo per passo.": "Mira la instalación, paso a paso.",
+ "Un tutorial di due minuti in inglese: requisiti, comandi, dominio o sslip.io e il primo accesso alla console. Sottotitoli in italiano, inglese, francese e spagnolo: scegli la lingua sotto il video.": "Un tutorial de dos minutos en inglés: requisitos, comandos, dominio o sslip.io y el primer acceso a la consola. Subtítulos en italiano, inglés, francés y español: elige el idioma debajo del vídeo.",
+ "Sottotitoli": "Subtítulos",
+ "Spenti": "Desactivados",
+ "Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:": "Tu navegador no puede reproducir el vídeo. Puedes descargarlo desde este enlace:",
+ "Tutorial: installazione di Forgia": "Tutorial: instalación de Forgia",
+ "Lingua dei sottotitoli": "Idioma de los subtítulos"
 }

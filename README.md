@@ -16,7 +16,11 @@ forgia-site/
 │   ├── logo.svg                   Logo Forgia
 │   ├── og-image.png               Immagine di anteprima social (1200×630)
 │   ├── style.css                  Tutto lo stile (tema chiaro, accento arancio forgia)
-│   └── app.js                     Menu mobile, copia codice, tab, reveal, redirect ?lang=
+│   ├── app.js                     Menu mobile, copia codice, tab, video e sottotitoli, reveal, redirect ?lang=
+│   └── video/
+│       ├── ep01-install-forgia.mp4        Tutorial Ep. 01 (inglese, 1:51, 3,8 MB)
+│       ├── ep01-poster.jpg                Anteprima del player (1600×900)
+│       └── ep01-install-forgia.{it,en,fr,es}.vtt   Sottotitoli selezionabili (WebVTT)
 ├── manuali/
 │   ├── Forgia-Manuale-IT.pdf      Italiano, 63 pagine
 │   ├── Forgia-Manual-EN.pdf       Inglese, 63 pagine
@@ -99,6 +103,7 @@ In alternativa carica l'intera cartella su Netlify, Cloudflare Pages, un bucket 
 - I dati del confronto con Odoo.sh derivano dalla documentazione Odoo.sh 20.0 e dal README/manuale di Forgia (dicembre 2026). Se Odoo.sh cambia prezzi o funzioni, aggiorna la tabella in `src/confronto.html`.
 - I manuali PDF in `manuali/` sono copie di `c:\odoo\forgia\docs\Forgia-Manuale-IT.pdf`, `Forgia-Manual-EN.pdf`, `Forgia-Manual-ES.pdf`, `Forgia-Manuel-FR.pdf`: se rigeneri i manuali, ricopia i quattro PDF qui e aggiorna i conteggi pagine nelle schede in `src/installazione.html` (63, 63, 66, 67).
 - Se cambi logo o colori, modifica `assets/logo.svg` e le variabili in cima a `assets/style.css`; per l'immagine social rilancia `python tools/make_og.py`.
+- Il video tutorial Ep. 01 è incorporato in `src/installazione.html` (sezione `#video`) con `<video>` e quattro `<track>` (IT/EN/FR/ES); il selettore `#ep01Subs` sotto il player sceglie la lingua dei sottotitoli e `assets/app.js` attiva di default quella del sito. I file (MP4, poster, VTT) stanno in `assets/video/` e sono prodotti da `c:\odoo\forgia\video` (`tools/make_srt.py` genera SRT per YouTube e VTT per il sito). Il video è in inglese con audio inglese; i sottotitoli sono nelle quattro lingue.
 - Il repository GitHub del progetto è <https://github.com/gm139/Forgia>: il link compare nella home (pulsante nell'hero, sezione «Open source · 100% gratuito», footer) e nel footer di tutte le pagine. L'indirizzo è anche in `GITHUB_URL` in `tools/build.py` (dati strutturati) e nei sorgenti `src/` per i pulsanti.
 - Se aggiungi una sezione con un nuovo `id`, gli altri linguaggi la ereditano automaticamente (gli `id` restano in italiano in tutte le lingue).
 
