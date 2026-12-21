@@ -85,7 +85,10 @@
   function setupTabs() {
     document.querySelectorAll("[data-tabs]").forEach(function (group) {
       var buttons = group.querySelectorAll("[data-tab]");
-      var panels = group.querySelectorAll("[data-panel]");
+      var scope = group.closest("section") || document;
+      var panels = Array.prototype.filter.call(scope.querySelectorAll("[data-panel]"), function (p) {
+        return p.closest("[data-tabs]") === null;
+      });
       buttons.forEach(function (btn) {
         btn.addEventListener("click", function () {
           var name = btn.getAttribute("data-tab");
