@@ -24,6 +24,10 @@ META = {
             "name": "Odoo updates and version migration — Forgia tutorial, Episode 4",
             "description": "Tutorial in inglese: pianificazione degli aggiornamenti Odoo, changelog delle novità, prova di migrazione a Odoo 19.0 su un branch di sviluppo e passaggio guidato della produzione. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video5": {
+            "name": "Public demo link for customers — Forgia tutorial, Episode 5",
+            "description": "Tutorial in inglese: link pubblico su un branch di sviluppo o staging, utente Odoo e scadenza, copia dell'indirizzo, nuovo link e controllo del registro delle attività. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -93,6 +97,10 @@ META = {
         "video4": {
             "name": "Odoo updates and version migration — Forgia tutorial, Episode 4",
             "description": "English tutorial: Odoo update schedule, changelog of what changed, testing an Odoo 19.0 migration on a development branch and the guided production upgrade. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video5": {
+            "name": "Public demo link for customers — Forgia tutorial, Episode 5",
+            "description": "English tutorial: a public link on a development or staging branch, Odoo user and expiry, copying the address, generating a new link and checking the activity log. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -164,6 +172,10 @@ META = {
             "name": "Odoo updates and version migration — tutoriel Forgia, épisode 4",
             "description": "Tutoriel en anglais : planification des mises à jour Odoo, journal des nouveautés, test d'une migration vers Odoo 19.0 sur une branche de développement et migration guidée de la production. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video5": {
+            "name": "Public demo link for customers — tutoriel Forgia, épisode 5",
+            "description": "Tutoriel en anglais : lien public sur une branche de développement ou de staging, utilisateur Odoo et expiration, copie de l'adresse, nouveau lien et consultation du journal des activités. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -233,6 +245,10 @@ META = {
         "video4": {
             "name": "Odoo updates and version migration — tutorial de Forgia, episodio 4",
             "description": "Tutorial en inglés: programación de actualizaciones de Odoo, registro de novedades, prueba de migración a Odoo 19.0 en una rama de desarrollo y migración guiada de producción. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video5": {
+            "name": "Public demo link for customers — tutorial de Forgia, episodio 5",
+            "description": "Tutorial en inglés: enlace público en una rama de desarrollo o staging, usuario de Odoo y caducidad, copia de la dirección, enlace nuevo y consulta del registro de actividad. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

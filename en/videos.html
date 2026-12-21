@@ -163,6 +163,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/en/videos.html#ep05",
+    "name": "Public demo link for customers — Forgia tutorial, Episode 5",
+    "description": "English tutorial: a public link on a development or staging branch, Odoo user and expiry, copying the address, generating a new link and checking the activity log. A real recording of the Forgia console, subtitles in four languages.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep05-poster.jpg"
+    ],
+    "uploadDate": "2026-12-21T21:30:00+01:00",
+    "duration": "PT1M10S",
+    "contentUrl": "https://forgiash.com/assets/video/ep05-public-demo-link.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -372,8 +392,48 @@
       </div>
     </section>
 
+    <!-- EPISODE 5 -->
+    <section class="section" id="ep05">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 05</span>
+            <div>
+              <h2>Public demo link for customers</h2>
+              <p class="video-ep-meta">1:10 · <span>English audio</span> · <span>subtitles IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep05Video" class="video-player" controls preload="metadata" poster="../assets/video/ep05-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: public demo link for customers">
+              <source src="../assets/video/ep05-public-demo-link.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep05-public-demo-link.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep05-public-demo-link.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep05-public-demo-link.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep05-public-demo-link.es.vtt" srclang="es" label="Español">
+              <p><span>Your browser cannot play the video. You can download it from this link:</span> <a href="../assets/video/ep05-public-demo-link.mp4" download>ep05-public-demo-link.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep05Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Subtitles</span></label>
+              <select id="ep05Subs" class="video-sub-select" aria-label="Subtitle language">
+                <option value="off">Off</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">A public link on a development or staging branch, Odoo user and expiry, copy the address, generate a new link and check the activity log: a real recording of the Forgia console, in English.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="features.html">Explore the features</a>
+            <a class="btn btn-ghost" href="comparison.html">Compare with Odoo.sh</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- NEXT EPISODES -->
-    <section class="section" id="prossimi">
+    <section class="section section-alt" id="prossimi">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">The series</span>
@@ -381,11 +441,6 @@
           <p>The Forgia tutorial series, one function at a time. New episodes are published here and on the YouTube channel.</p>
         </div>
         <div class="grid grid-3">
-          <article class="card video-card reveal">
-            <span class="video-tag">Ep. 05 · <span>Coming soon</span></span>
-            <h3>Public demo link for customers</h3>
-            <p>Turn on the link on development or staging, pick the Odoo user and the expiry, create a new link, check the audit log.</p>
-          </article>
           <article class="card video-card reveal">
             <span class="video-tag">Ep. 06 · <span>Coming soon</span></span>
             <h3>Monitoring and diagnostics</h3>
