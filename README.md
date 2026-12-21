@@ -30,7 +30,9 @@ python -m http.server 8099 --directory forgia-site
 
 ## Pubblicazione
 
-Carica l'intera cartella `forgia-site/` su GitHub Pages, Netlify, Cloudflare Pages, un bucket S3 o qualsiasi web server (Nginx, Apache, IIS). Non servono riscritture di URL né configurazioni particolari: i link sono relativi.
+Sito online: <https://bardinish.github.io/forgia-site/> — repository `Bardinish/forgia-site`, branch `main`, pubblicato con GitHub Pages. Per aggiornarlo basta fare commit e push su `main`.
+
+In alternativa carica l'intera cartella `forgia-site/` su Netlify, Cloudflare Pages, un bucket S3 o qualsiasi web server (Nginx, Apache, IIS). Non servono riscritture di URL né configurazioni particolari: i link sono relativi.
 
 ## Come funziona il bilinguismo
 
