@@ -77,7 +77,9 @@ python -m http.server 8099 --directory forgia-site
 
 ## Pubblicazione
 
-Sito online: <https://forgiash.com/> — sorgente nella branch `gh-pages` del repository `gm139/Forgia`, pubblicato con GitHub Pages con dominio personalizzato `forgiash.com`. Il repository GitHub pubblico di riferimento del progetto è <https://github.com/Forgiash/Forgia>. Per aggiornare il sito basta fare commit e push sulla branch `gh-pages` di `gm139`.
+Sito online: <https://forgiash.com/> — sorgente nella branch `gh-pages` del repository **`Forgiash/Forgia`** (<https://github.com/Forgiash/Forgia>, remote `forgiash`, upstream della branch locale `gh-pages`), pubblicato con GitHub Pages; l'anteprima GitHub Pages è <https://forgiash.github.io/Forgia/>. Per aggiornare il sito: commit e `git push` (va su `forgiash`).
+
+**Nota dominio personalizzato**: al 21/12/2026 il dominio `forgiash.com` è ancora configurato nelle impostazioni GitHub Pages di `gm139/Forgia` (non di `Forgiash/Forgia`), e il CNAME `www` punta a `gm139.github.io`. Finché il dominio non viene spostato su `Forgiash/Forgia` (e `www` aggiornato a `forgiash.github.io`), per aggiornare anche `forgiash.com` va fatto pure `git push gm139 gh-pages` come mirror.
 
 DNS del dominio (gestito su Cloudflare): record `A` di `@` verso `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` e record `CNAME` di `www` verso `gm139.github.io`, tutti con proxy **DNS only**.
 
