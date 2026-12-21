@@ -493,7 +493,6 @@
  "La serie di tutorial Forgia, una funzione alla volta. I nuovi episodi escono qui e sul canale YouTube.": "La serie de tutoriales Forgia, una función cada vez. Los nuevos episodios salen aquí y en el canal de YouTube.",
  "In arrivo": "Próximamente",
  "Primo progetto e deploy da GitHub": "Primer proyecto y despliegue desde GitHub",
- "Crea il progetto, il repository GitHub e il webhook; push, leggi il log della build e fai il merge in produzione.": "Crea el proyecto, el repositorio de GitHub y el webhook; push, lee el registro del build y haz el merge en producción.",
  "Pianificazione, backup pre-deploy, copie fuori sede via SFTP o S3, ripristino su un altro branch e import da Odoo.sh.": "Programación, copia previa al despliegue, copias fuera del sitio por SFTP o S3, restauración en otra rama e importación desde Odoo.sh.",
  "Aggiornamenti Odoo e migrazione di versione": "Actualizaciones de Odoo y migración de versión",
  "Changelog, aggiornamento di sviluppo e staging, prova di migrazione e passaggio guidato della produzione.": "Changelog, actualización de desarrollo y staging, prueba de migración y paso guiado de producción.",
@@ -501,5 +500,7 @@
  "CPU e memoria, query lente, log delle build in diretta, shell nel container e scheda email.": "CPU y memoria, consultas lentas, registros de builds en directo, shell en el contenedor y pestaña de correo.",
  "Temi, ruoli e registro delle azioni": "Temas, roles y registro de acciones",
  "I cinque temi della console, accesso con verifica in due passaggi, ruoli di progetto, registro e Apri come.": "Los cinco temas de la consola, acceso con verificación en dos pasos, roles de proyecto, registro y Abrir como.",
- "I video sono in inglese con sottotitoli in quattro lingue: italiano, inglese, francese e spagnolo.": "Los vídeos están en inglés con subtítulos en cuatro idiomas: italiano, inglés, francés y español."
+ "I video sono in inglese con sottotitoli in quattro lingue: italiano, inglese, francese e spagnolo.": "Los vídeos están en inglés con subtítulos en cuatro idiomas: italiano, inglés, francés y español.",
+ "Crea il progetto, collega GitHub, leggi la prima build e apri un branch di sviluppo: registrazione reale della console Forgia, in inglese.": "Crea el proyecto, conecta GitHub, lee el primer build y abre una rama de desarrollo: grabación real de la consola Forgia, en inglés.",
+ "Tutorial: primo progetto e deploy da GitHub": "Tutorial: primer proyecto y despliegue desde GitHub"
 }

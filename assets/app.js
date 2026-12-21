@@ -106,25 +106,28 @@
   }
 
   function setupVideoSubtitles() {
-    var video = document.getElementById("ep01Video");
-    var select = document.getElementById("ep01Subs");
-    if (!video || !select || !video.textTracks) return;
     var langs = ["it", "en", "fr", "es"];
     var siteLang = (document.documentElement.lang || "it").toLowerCase();
     var initial = langs.indexOf(siteLang) !== -1 ? siteLang : "en";
 
-    function apply(lang) {
-      for (var i = 0; i < video.textTracks.length; i++) {
-        var t = video.textTracks[i];
-        var on = lang !== "off" && (t.language || t.srclang) === lang;
-        t.mode = on ? "showing" : "disabled";
-      }
-    }
+    document.querySelectorAll(".video-wrap").forEach(function (wrap) {
+      var video = wrap.querySelector("video");
+      var select = wrap.querySelector(".video-sub-select");
+      if (!video || !select || !video.textTracks) return;
 
-    select.value = initial;
-    apply(initial);
-    select.addEventListener("change", function () { apply(select.value); });
-    video.addEventListener("loadedmetadata", function () { apply(select.value); });
+      function apply(lang) {
+        for (var i = 0; i < video.textTracks.length; i++) {
+          var t = video.textTracks[i];
+          var on = lang !== "off" && (t.language || t.srclang) === lang;
+          t.mode = on ? "showing" : "disabled";
+        }
+      }
+
+      select.value = initial;
+      apply(initial);
+      select.addEventListener("change", function () { apply(select.value); });
+      video.addEventListener("loadedmetadata", function () { apply(select.value); });
+    });
   }
 
   function setupReveal() {

@@ -20,7 +20,10 @@ forgia-site/
 │   └── video/
 │       ├── ep01-install-forgia.mp4        Tutorial Ep. 01 (inglese, 1:51, 3,8 MB)
 │       ├── ep01-poster.jpg                Anteprima del player (1600×900)
-│       └── ep01-install-forgia.{it,en,fr,es}.vtt   Sottotitoli selezionabili (WebVTT)
+│       ├── ep01-install-forgia.{it,en,fr,es}.vtt   Sottotitoli selezionabili (WebVTT)
+│       ├── ep02-first-project.mp4         Tutorial Ep. 02 (inglese, 1:47, 4,1 MB)
+│       ├── ep02-poster.jpg                Anteprima del player Ep. 02 (1600×900)
+│       └── ep02-first-project.{it,en,fr,es}.vtt    Sottotitoli selezionabili Ep. 02 (WebVTT)
 ├── manuali/
 │   ├── Forgia-Manuale-IT.pdf      Italiano, 63 pagine
 │   ├── Forgia-Manual-EN.pdf       Inglese, 63 pagine
@@ -34,7 +37,7 @@ forgia-site/
     └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
 
-Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. La voce **Video** è nel menu in alto (dopo Installazione) di tutte le pagine; la pagina elenca gli episodi (Ep. 01 con player e sottotitoli, Ep. 02–07 «in arrivo»). Lo stesso player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`).
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. La voce **Video** è nel menu in alto (dopo Installazione) di tutte le pagine; la pagina elenca gli episodi (Ep. 01 e Ep. 02 con player e sottotitoli selezionabili, Ep. 03–07 «in arrivo»). Il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore sottotitoli per ogni video, lingua predefinita = lingua del sito).
 
 ## Modificare i contenuti
 

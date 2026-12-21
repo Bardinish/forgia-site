@@ -103,6 +103,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/fr/videos.html#ep02",
+    "name": "Your first project and deploy from GitHub — tutoriel Forgia, épisode 2",
+    "description": "Tutoriel d'une minute et demie en anglais : créez votre premier projet sur Forgia, reliez-le à GitHub, lisez le premier build, ouvrez une branche de développement et déployez en production. De vraies captures de la console, sous-titres en quatre langues.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep02-poster.jpg"
+    ],
+    "uploadDate": "2026-12-21T16:30:00+01:00",
+    "duration": "PT1M47S",
+    "contentUrl": "https://forgiash.com/assets/video/ep02-first-project.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -191,8 +211,48 @@
       </div>
     </section>
 
+    <!-- EPISODE 2 -->
+    <section class="section section-alt" id="ep02">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 02</span>
+            <div>
+              <h2>Premier projet et déploiement depuis GitHub</h2>
+              <p class="video-ep-meta">1:47 · <span>audio en anglais</span> · <span>sous-titres IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep02Video" class="video-player" controls preload="metadata" poster="../assets/video/ep02-poster.jpg" width="1600" height="900" playsinline aria-label="Tutoriel : premier projet et déploiement depuis GitHub">
+              <source src="../assets/video/ep02-first-project.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep02-first-project.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep02-first-project.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep02-first-project.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep02-first-project.es.vtt" srclang="es" label="Español">
+              <p><span>Votre navigateur ne peut pas lire la vidéo. Vous pouvez la télécharger depuis ce lien :</span> <a href="../assets/video/ep02-first-project.mp4" download>ep02-first-project.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep02Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Sous-titres</span></label>
+              <select id="ep02Subs" class="video-sub-select" aria-label="Langue des sous-titres">
+                <option value="off">Désactivés</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">Créez le projet, connectez GitHub, lisez la première build et ouvrez une branche de développement : une vraie capture de la console Forgia, en anglais.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="fonctionnalites.html">Découvrir les fonctionnalités</a>
+            <a class="btn btn-ghost" href="comparaison.html">Comparer avec Odoo.sh</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- NEXT EPISODES -->
-    <section class="section section-alt" id="prossimi">
+    <section class="section" id="prossimi">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">La série</span>
@@ -200,11 +260,6 @@
           <p>La série de tutoriels Forgia, une fonction à la fois. Les nouveaux épisodes sortent ici et sur la chaîne YouTube.</p>
         </div>
         <div class="grid grid-3">
-          <article class="card video-card reveal">
-            <span class="video-tag">Ep. 02 · <span>Bientôt</span></span>
-            <h3>Premier projet et déploiement depuis GitHub</h3>
-            <p>Créez le projet, le dépôt GitHub et le webhook ; push, lisez le journal du build et faites le merge en production.</p>
-          </article>
           <article class="card video-card reveal">
             <span class="video-tag">Ep. 03 · <span>Bientôt</span></span>
             <h3>Sauvegardes et restauration</h3>
