@@ -34,7 +34,7 @@ sys.path.insert(0, str(TOOLS))
 import seo  # noqa: E402
 
 LANGS = ["it", "en", "fr", "es"]
-GITHUB_URL = "https://github.com/gm139/Forgia"
+GITHUB_URL = "https://github.com/Forgiash/Forgia"
 
 SLUGS = {
     "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html", "video": "video.html", "licenza": "licenza.html"},

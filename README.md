@@ -40,7 +40,7 @@ forgia-site/
     └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
 
-Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video elenca gli episodi (Ep. 01, Ep. 02 e Ep. 03 con player e sottotitoli selezionabili, Ep. 04–07 «in arrivo»); il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`gm139/Forgia`, branch `main`).
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video elenca gli episodi (Ep. 01, Ep. 02 e Ep. 03 con player e sottotitoli selezionabili, Ep. 04–07 «in arrivo»); il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`Forgiash/Forgia`, branch `main`).
 
 ## Modificare i contenuti
 
@@ -77,7 +77,7 @@ python -m http.server 8099 --directory forgia-site
 
 ## Pubblicazione
 
-Sito online: <https://forgiash.com/> — sorgente nella branch `gh-pages` del repository `gm139/Forgia`, pubblicato con GitHub Pages con dominio personalizzato `forgiash.com`. Per aggiornare il sito basta fare commit e push sulla branch `gh-pages`.
+Sito online: <https://forgiash.com/> — sorgente nella branch `gh-pages` del repository `gm139/Forgia`, pubblicato con GitHub Pages con dominio personalizzato `forgiash.com`. Il repository GitHub pubblico di riferimento del progetto è <https://github.com/Forgiash/Forgia>. Per aggiornare il sito basta fare commit e push sulla branch `gh-pages` di `gm139`.
 
 DNS del dominio (gestito su Cloudflare): record `A` di `@` verso `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` e record `CNAME` di `www` verso `gm139.github.io`, tutti con proxy **DNS only**.
 
@@ -112,7 +112,7 @@ In alternativa carica l'intera cartella su Netlify, Cloudflare Pages, un bucket 
 - I manuali PDF in `manuali/` sono copie di `c:\odoo\forgia\docs\Forgia-Manuale-IT.pdf`, `Forgia-Manual-EN.pdf`, `Forgia-Manual-ES.pdf`, `Forgia-Manuel-FR.pdf`: se rigeneri i manuali, ricopia i quattro PDF qui e aggiorna i conteggi pagine nelle schede in `src/installazione.html` (63, 63, 66, 67).
 - Se cambi logo o colori, modifica `assets/logo.svg` e le variabili in cima a `assets/style.css`; per l'immagine social rilancia `python tools/make_og.py`.
 - Il video tutorial Ep. 01 è incorporato in `src/installazione.html` (sezione `#video`) con `<video>` e quattro `<track>` (IT/EN/FR/ES); il selettore `#ep01Subs` sotto il player sceglie la lingua dei sottotitoli e `assets/app.js` attiva di default quella del sito. I file (MP4, poster, VTT) stanno in `assets/video/` e sono prodotti da `c:\odoo\forgia\video` (`tools/make_srt.py` genera SRT per YouTube e VTT per il sito). Il video è in inglese con audio inglese; i sottotitoli sono nelle quattro lingue.
-- Il repository GitHub del progetto è <https://github.com/gm139/Forgia>: il link compare nella home (pulsante nell'hero, sezione «Open source · 100% gratuito», footer) e nel footer di tutte le pagine. L'indirizzo è anche in `GITHUB_URL` in `tools/build.py` (dati strutturati) e nei sorgenti `src/` per i pulsanti.
+- Il repository GitHub del progetto è <https://github.com/Forgiash/Forgia>: il link compare nella home (pulsante nell'hero, sezione «Open source · 100% gratuito», footer) e nel footer di tutte le pagine. L'indirizzo è anche in `GITHUB_URL` in `tools/build.py` (dati strutturati) e nei sorgenti `src/` per i pulsanti.
 - Se aggiungi una sezione con un nuovo `id`, gli altri linguaggi la ereditano automaticamente (gli `id` restano in italiano in tutte le lingue).
 
 ## Accessibilità e prestazioni
