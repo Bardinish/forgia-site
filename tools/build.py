@@ -37,10 +37,10 @@ LANGS = ["it", "en", "fr", "es"]
 GITHUB_URL = "https://github.com/gm139/Forgia"
 
 SLUGS = {
-    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html", "video": "video.html"},
-    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html", "video": "videos.html"},
-    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html", "video": "videos.html"},
-    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html", "video": "videos.html"},
+    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html", "video": "video.html", "licenza": "licenza.html"},
+    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html", "video": "videos.html", "licenza": "license.html"},
+    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html", "video": "videos.html", "licenza": "licence.html"},
+    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html", "video": "videos.html", "licenza": "licencia.html"},
 }
 
 SRC_PAGES = {
@@ -49,6 +49,7 @@ SRC_PAGES = {
     "confronto.html": "confronto",
     "installazione.html": "installazione",
     "video.html": "video",
+    "licenza.html": "licenza",
 }
 
 MANUALS = {
@@ -306,6 +307,7 @@ def seo_block(page: str, lang: str) -> str:
             "description": pm["description"],
             "inLanguage": lang,
             "isAccessibleForFree": True,
+            "license": "https://www.gnu.org/licenses/agpl-3.0.html",
             "sameAs": [GITHUB_URL],
             "offers": {
                 "@type": "Offer",
@@ -472,7 +474,7 @@ def build_sitemap() -> str:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for page in ["index", "funzioni", "confronto", "installazione", "video"]:
+    for page in ["index", "funzioni", "confronto", "installazione", "video", "licenza"]:
         for lang in LANGS:
             out.append("  <url>")
             out.append(f"    <loc>{page_url(page, lang)}</loc>")

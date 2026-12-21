@@ -220,4 +220,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/videos.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/video.html"/>
   </url>
+  <url>
+    <loc>https://forgiash.com/licenza.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/licenza.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/license.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/licence.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/licencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/licenza.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/en/license.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/licenza.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/license.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/licence.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/licencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/licenza.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/fr/licence.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/licenza.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/license.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/licence.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/licencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/licenza.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/es/licencia.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/licenza.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/license.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/licence.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/licencia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/licenza.html"/>
+  </url>
 </urlset>

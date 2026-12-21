@@ -66,6 +66,12 @@ META = {
                 "description": "I video tutorial di Forgia: installazione in 4 comandi, primo progetto e deploy da GitHub, backup, aggiornamenti Odoo e altro. Registrazioni reali della console Forgia, con sottotitoli in italiano, inglese, francese e spagnolo.",
                 "keywords": "video tutorial Forgia, tutorial Odoo, video installazione Odoo, video Odoo self-hosted, Forgia console, Odoo deploy GitHub, backup Odoo, aggiornamenti Odoo, tutorial Odoo italiano, Odoo sottotitoli, Odoo.sh alternativa video, Odoo hosting open source video",
             },
+            "licenza": {
+                "nav": "Licenza",
+                "title": "Licenza — Forgia: software libero sotto GNU AGPLv3 (AGPL-3.0-only)",
+                "description": "Forgia è software libero, distribuito con la GNU Affero General Public License v3.0 (solo versione 3, AGPL-3.0-only), © 2026 Maurizio Girometti. Cosa puoi fare, obblighi di distribuzione, nessuna garanzia e licenze di Odoo Community ed Enterprise.",
+                "keywords": "licenza Forgia, AGPLv3, AGPL-3.0-only, GNU Affero General Public License, Forgia open source, licenza software libero, hosting Odoo open source, licenza di Forgia, Odoo Community LGPLv3, Odoo Enterprise, copyright Maurizio Girometti, SPDX-License-Identifier",
+            },
         },
     },
     "en": {
@@ -125,6 +131,12 @@ META = {
                 "title": "Video tutorials — Forgia: install, deploy, backups and updates for Odoo",
                 "description": "Watch the Forgia video tutorials: installation in 4 commands, first project and deploy from GitHub, backups, Odoo updates and more. Real recordings of the Forgia console, with subtitles in Italian, English, French and Spanish.",
                 "keywords": "Forgia video tutorials, Odoo tutorial video, install Odoo video, self-hosted Odoo video, Forgia console, Odoo deploy GitHub, Odoo backup, Odoo updates, open source Odoo hosting video, Odoo.sh alternative video, Odoo subtitles",
+            },
+            "licenza": {
+                "nav": "Licence",
+                "title": "Licence — Forgia: free software under the GNU AGPLv3 (AGPL-3.0-only)",
+                "description": "Forgia is free software, released under the GNU Affero General Public License v3.0 only (AGPL-3.0-only), © 2026 Maurizio Girometti. What you can do, distribution obligations, no warranty, and the licences of Odoo Community and Enterprise.",
+                "keywords": "Forgia licence, AGPLv3, AGPL-3.0-only, GNU Affero General Public License, Forgia open source, free software licence, open source Odoo hosting, Forgia license, Odoo Community LGPLv3, Odoo Enterprise, copyright Maurizio Girometti, SPDX-License-Identifier",
             },
         },
     },
@@ -186,6 +198,12 @@ META = {
                 "description": "Les tutoriels vidéo de Forgia : installation en 4 commandes, premier projet et déploiement depuis GitHub, sauvegardes, mises à jour Odoo et plus. De vraies captures de la console Forgia, avec sous-titres en italien, anglais, français et espagnol.",
                 "keywords": "tutoriels vidéo Forgia, tutoriel Odoo, vidéo installation Odoo, vidéo Odoo auto-hébergé, console Forgia, déploiement Odoo GitHub, sauvegarde Odoo, mises à jour Odoo, alternative Odoo.sh vidéo, hébergement Odoo open source vidéo, sous-titres Odoo",
             },
+            "licenza": {
+                "nav": "Licence",
+                "title": "Licence — Forgia : logiciel libre sous GNU AGPLv3 (AGPL-3.0-only)",
+                "description": "Forgia est un logiciel libre, distribué sous la GNU Affero General Public License v3.0 (version 3 uniquement, AGPL-3.0-only), © 2026 Maurizio Girometti. Ce que vous pouvez faire, obligations de distribution, absence de garantie et licences d'Odoo Community et Enterprise.",
+                "keywords": "licence Forgia, AGPLv3, AGPL-3.0-only, GNU Affero General Public License, Forgia open source, licence logiciel libre, hébergement Odoo open source, licence de Forgia, Odoo Community LGPLv3, Odoo Enterprise, copyright Maurizio Girometti, SPDX-License-Identifier",
+            },
         },
     },
     "es": {
@@ -245,6 +263,12 @@ META = {
                 "title": "Vídeos tutoriales — Forgia: instalación, despliegue, copias y actualizaciones para Odoo",
                 "description": "Los vídeos tutoriales de Forgia: instalación en 4 comandos, primer proyecto y despliegue desde GitHub, copias de seguridad, actualizaciones de Odoo y más. Grabaciones reales de la consola Forgia, con subtítulos en italiano, inglés, francés y español.",
                 "keywords": "vídeos tutoriales Forgia, tutorial Odoo, vídeo instalación Odoo, vídeo Odoo autoalojado, consola Forgia, despliegue Odoo GitHub, copia de seguridad Odoo, actualizaciones Odoo, alternativa Odoo.sh vídeo, hosting Odoo open source vídeo, subtítulos Odoo",
+            },
+            "licenza": {
+                "nav": "Licencia",
+                "title": "Licencia — Forgia: software libre bajo GNU AGPLv3 (AGPL-3.0-only)",
+                "description": "Forgia es software libre, distribuido bajo la GNU Affero General Public License v3.0 (solo la versión 3, AGPL-3.0-only), © 2026 Maurizio Girometti. Qué puedes hacer, obligaciones de distribución, sin garantía y licencias de Odoo Community y Enterprise.",
+                "keywords": "licencia Forgia, AGPLv3, AGPL-3.0-only, GNU Affero General Public License, Forgia open source, licencia software libre, hosting Odoo open source, licencia de Forgia, Odoo Community LGPLv3, Odoo Enterprise, copyright Maurizio Girometti, SPDX-License-Identifier",
             },
         },
     },

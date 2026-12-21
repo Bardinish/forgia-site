@@ -1,15 +1,15 @@
 # Sito Forgia
 
-Sito vetrina statico di Forgia: quattro pagine, disponibili in italiano, inglese, francese e spagnolo, senza dipendenze esterne né build a runtime. Le pagine generate si aprono direttamente dal disco (`index.html`) oppure si pubblicano su qualsiasi hosting statico.
+Sito vetrina statico di Forgia: sei pagine, disponibili in italiano, inglese, francese e spagnolo, senza dipendenze esterne né build a runtime. Le pagine generate si aprono direttamente dal disco (`index.html`) oppure si pubblicano su qualsiasi hosting statico.
 
 ## Struttura
 
 ```
 forgia-site/
-├── index.html, funzioni.html, confronto.html, installazione.html, video.html   Italiano (lingua predefinita)
-├── en/    index.html, features.html, comparison.html, install.html, videos.html
-├── fr/    index.html, fonctionnalites.html, comparaison.html, installation.html, videos.html
-├── es/    index.html, funciones.html, comparacion.html, instalacion.html, videos.html
+├── index.html, funzioni.html, confronto.html, installazione.html, video.html, licenza.html   Italiano (lingua predefinita)
+├── en/    index.html, features.html, comparison.html, install.html, videos.html, license.html
+├── fr/    index.html, fonctionnalites.html, comparaison.html, installation.html, videos.html, licence.html
+├── es/    index.html, funciones.html, comparacion.html, instalacion.html, videos.html, licencia.html
 ├── sitemap.xml, robots.txt        Indicizzazione (tutte le versioni linguistiche + hreflang)
 ├── CNAME                          Dominio personalizzato GitHub Pages (forgiash.com)
 ├── assets/
@@ -34,13 +34,13 @@ forgia-site/
 │   └── Forgia-Manuel-FR.pdf       Francese, 67 pagine
 ├── src/                           Sorgenti italiani modificabili (con data-en="...")
 └── tools/
-    ├── build.py                   Genera le 16 pagine + sitemap.xml + robots.txt
+    ├── build.py                   Genera le 24 pagine + sitemap.xml + robots.txt
     ├── seo.py                     Titoli, descrizioni, parole chiave, dati strutturati
     ├── i18n/fr.json, es.json      Traduzioni francese e spagnolo (chiave = testo italiano)
     └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
 
-Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. La voce **Video** è nel menu in alto (dopo Installazione) di tutte le pagine; la pagina elenca gli episodi (Ep. 01, Ep. 02 e Ep. 03 con player e sottotitoli selezionabili, Ep. 04–07 «in arrivo»). Il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore sottotitoli per ogni video, lingua predefinita = lingua del sito).
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video elenca gli episodi (Ep. 01, Ep. 02 e Ep. 03 con player e sottotitoli selezionabili, Ep. 04–07 «in arrivo»); il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`gm139/Forgia`, branch `main`).
 
 ## Modificare i contenuti
 
@@ -94,6 +94,7 @@ In alternativa carica l'intera cartella su Netlify, Cloudflare Pages, un bucket 
 | Confronto | `/confronto.html` | `/en/comparison.html` | `/fr/comparaison.html` | `/es/comparacion.html` |
 | Installazione | `/installazione.html` | `/en/install.html` | `/fr/installation.html` | `/es/instalacion.html` |
 | Video | `/video.html` | `/en/videos.html` | `/fr/videos.html` | `/es/videos.html` |
+| Licenza | `/licenza.html` | `/en/license.html` | `/fr/licence.html` | `/es/licencia.html` |
 
 - Ogni pagina dichiara `<html lang="...">`, `canonical`, `hreflang` verso le altre tre lingue e `x-default` (italiano).
 - Il selettore nell'intestazione è fatto di normali link: la lingua non dipende da JavaScript né da `localStorage`.
@@ -102,7 +103,7 @@ In alternativa carica l'intera cartella su Netlify, Cloudflare Pages, un bucket 
 ## SEO
 
 - `tools/seo.py` contiene per ogni lingua e pagina: `<title>`, meta description, meta keywords, Open Graph/Twitter, `og:locale`, e i dati strutturati JSON-LD (`WebSite`, `SoftwareApplication` sulla home, `WebPage` + `BreadcrumbList` nelle altre pagine, `FAQPage` generata dalle domande della home).
-- `sitemap.xml` elenca le 16 pagine con le alternative `xhtml:link`; `robots.txt` punta alla sitemap.
+- `sitemap.xml` elenca le 24 pagine con le alternative `xhtml:link`; `robots.txt` punta alla sitemap.
 - Dopo un aggiornamento: invia la sitemap in Google Search Console (<https://search.google.com/search-console>) per la proprietà `forgiash.com` e controlla la sezione "Pagine" / "Sitemap".
 
 ## Manutenzione dei contenuti
