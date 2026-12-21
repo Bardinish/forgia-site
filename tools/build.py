@@ -37,10 +37,10 @@ LANGS = ["it", "en", "fr", "es"]
 GITHUB_URL = "https://github.com/gm139/Forgia"
 
 SLUGS = {
-    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html"},
-    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html"},
-    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html"},
-    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html"},
+    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html", "video": "video.html"},
+    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html", "video": "videos.html"},
+    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html", "video": "videos.html"},
+    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html", "video": "videos.html"},
 }
 
 SRC_PAGES = {
@@ -48,6 +48,7 @@ SRC_PAGES = {
     "funzioni.html": "funzioni",
     "confronto.html": "confronto",
     "installazione.html": "installazione",
+    "video.html": "video",
 }
 
 MANUALS = {
@@ -340,7 +341,7 @@ def seo_block(page: str, lang: str) -> str:
             ],
         }
         lines.append("  " + json_ld_script(crumbs).replace("\n", "\n  "))
-    vsrc = pm if "video_name" in pm else (meta["pages"]["installazione"] if page == "index" else None)
+    vsrc = pm if "video_name" in pm else (meta["pages"]["installazione"] if page in ("index", "video") else None)
     if vsrc and "video_name" in vsrc:
         video_ld = {
             "@context": "https://schema.org",
@@ -437,7 +438,7 @@ def build_sitemap() -> str:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for page in ["index", "funzioni", "confronto", "installazione"]:
+    for page in ["index", "funzioni", "confronto", "installazione", "video"]:
         for lang in LANGS:
             out.append("  <url>")
             out.append(f"    <loc>{page_url(page, lang)}</loc>")

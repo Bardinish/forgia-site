@@ -52,6 +52,12 @@ META = {
                 "video_name": "Install Forgia in 4 commands — Forgia tutorial, Episode 1",
                 "video_description": "Tutorial in inglese di due minuti: come installare Forgia, hosting Odoo open source e gratuito, su una VPS Linux in quattro comandi. Requisiti, comandi, dominio o sslip.io e primo accesso alla console Forgia. Sottotitoli in italiano, inglese, francese e spagnolo.",
             },
+            "video": {
+                "nav": "Video",
+                "title": "Video tutorial — Forgia: installazione, deploy, backup e aggiornamenti per Odoo",
+                "description": "I video tutorial di Forgia: installazione in 4 comandi, primo progetto e deploy da GitHub, backup, aggiornamenti Odoo e altro. Registrazioni reali della console Forgia, con sottotitoli in italiano, inglese, francese e spagnolo.",
+                "keywords": "video tutorial Forgia, tutorial Odoo, video installazione Odoo, video Odoo self-hosted, Forgia console, Odoo deploy GitHub, backup Odoo, aggiornamenti Odoo, tutorial Odoo italiano, Odoo sottotitoli, Odoo.sh alternativa video, Odoo hosting open source video",
+            },
         },
     },
     "en": {
@@ -97,6 +103,12 @@ META = {
                 "keywords": "install Forgia, install Odoo VPS, Forgia installation video tutorial, Odoo installation tutorial, Odoo Synology NAS, Odoo Docker, GitHub webhook Odoo, self-hosted Odoo installation, Odoo manual PDF, Forgia manual PDF, Odoo Linux VPS, sslip.io, Traefik, Let's Encrypt, Odoo Docker Compose, Odoo requirements",
                 "video_name": "Install Forgia in 4 commands — Forgia tutorial, Episode 1",
                 "video_description": "A two-minute English tutorial: how to install Forgia, free open source Odoo hosting, on a Linux VPS in four commands. Requirements, commands, domain or sslip.io, and the first sign-in to the Forgia console. Subtitles in Italian, English, French and Spanish.",
+            },
+            "video": {
+                "nav": "Videos",
+                "title": "Video tutorials — Forgia: install, deploy, backups and updates for Odoo",
+                "description": "Watch the Forgia video tutorials: installation in 4 commands, first project and deploy from GitHub, backups, Odoo updates and more. Real recordings of the Forgia console, with subtitles in Italian, English, French and Spanish.",
+                "keywords": "Forgia video tutorials, Odoo tutorial video, install Odoo video, self-hosted Odoo video, Forgia console, Odoo deploy GitHub, Odoo backup, Odoo updates, open source Odoo hosting video, Odoo.sh alternative video, Odoo subtitles",
             },
         },
     },
@@ -144,6 +156,12 @@ META = {
                 "video_name": "Install Forgia in 4 commands — tutoriel Forgia, épisode 1",
                 "video_description": "Tutoriel de deux minutes en anglais : comment installer Forgia, hébergement Odoo open source et gratuit, sur un VPS Linux en quatre commandes. Prérequis, commandes, domaine ou sslip.io et première connexion à la console Forgia. Sous-titres en italien, anglais, français et espagnol.",
             },
+            "video": {
+                "nav": "Vidéos",
+                "title": "Tutoriels vidéo — Forgia : installation, déploiement, sauvegardes et mises à jour pour Odoo",
+                "description": "Les tutoriels vidéo de Forgia : installation en 4 commandes, premier projet et déploiement depuis GitHub, sauvegardes, mises à jour Odoo et plus. De vraies captures de la console Forgia, avec sous-titres en italien, anglais, français et espagnol.",
+                "keywords": "tutoriels vidéo Forgia, tutoriel Odoo, vidéo installation Odoo, vidéo Odoo auto-hébergé, console Forgia, déploiement Odoo GitHub, sauvegarde Odoo, mises à jour Odoo, alternative Odoo.sh vidéo, hébergement Odoo open source vidéo, sous-titres Odoo",
+            },
         },
     },
     "es": {
@@ -189,6 +207,12 @@ META = {
                 "keywords": "instalar Forgia, instalación Odoo VPS, vídeo tutorial instalación Forgia, tutorial instalación Odoo, Odoo NAS Synology, Odoo Docker, webhook GitHub Odoo, instalación Odoo autoalojado, manual Odoo PDF, manual Forgia PDF, Odoo VPS Linux, sslip.io, Traefik, Let's Encrypt, Odoo Docker Compose, requisitos Odoo",
                 "video_name": "Install Forgia in 4 commands — tutorial de Forgia, episodio 1",
                 "video_description": "Tutorial de dos minutos en inglés: cómo instalar Forgia, hosting Odoo open source y gratuito, en un VPS Linux en cuatro comandos. Requisitos, comandos, dominio o sslip.io y primer acceso a la consola Forgia. Subtítulos en italiano, inglés, francés y español.",
+            },
+            "video": {
+                "nav": "Vídeos",
+                "title": "Vídeos tutoriales — Forgia: instalación, despliegue, copias y actualizaciones para Odoo",
+                "description": "Los vídeos tutoriales de Forgia: instalación en 4 comandos, primer proyecto y despliegue desde GitHub, copias de seguridad, actualizaciones de Odoo y más. Grabaciones reales de la consola Forgia, con subtítulos en italiano, inglés, francés y español.",
+                "keywords": "vídeos tutoriales Forgia, tutorial Odoo, vídeo instalación Odoo, vídeo Odoo autoalojado, consola Forgia, despliegue Odoo GitHub, copia de seguridad Odoo, actualizaciones Odoo, alternativa Odoo.sh vídeo, hosting Odoo open source vídeo, subtítulos Odoo",
             },
         },
     },

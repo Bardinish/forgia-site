@@ -6,10 +6,10 @@ Sito vetrina statico di Forgia: quattro pagine, disponibili in italiano, inglese
 
 ```
 forgia-site/
-├── index.html, funzioni.html, confronto.html, installazione.html   Italiano (lingua predefinita)
-├── en/    index.html, features.html, comparison.html, install.html
-├── fr/    index.html, fonctionnalites.html, comparaison.html, installation.html
-├── es/    index.html, funciones.html, comparacion.html, instalacion.html
+├── index.html, funzioni.html, confronto.html, installazione.html, video.html   Italiano (lingua predefinita)
+├── en/    index.html, features.html, comparison.html, install.html, videos.html
+├── fr/    index.html, fonctionnalites.html, comparaison.html, installation.html, videos.html
+├── es/    index.html, funciones.html, comparacion.html, instalacion.html, videos.html
 ├── sitemap.xml, robots.txt        Indicizzazione (tutte le versioni linguistiche + hreflang)
 ├── CNAME                          Dominio personalizzato GitHub Pages (forgiash.com)
 ├── assets/
@@ -34,7 +34,7 @@ forgia-site/
     └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
 
-Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice sono **generati** da `tools/build.py`: non modificarli a mano.
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. La voce **Video** è nel menu in alto (dopo Installazione) di tutte le pagine; la pagina elenca gli episodi (Ep. 01 con player e sottotitoli, Ep. 02–07 «in arrivo»). Lo stesso player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`).
 
 ## Modificare i contenuti
 
@@ -87,6 +87,7 @@ In alternativa carica l'intera cartella su Netlify, Cloudflare Pages, un bucket 
 | Funzioni | `/funzioni.html` | `/en/features.html` | `/fr/fonctionnalites.html` | `/es/funciones.html` |
 | Confronto | `/confronto.html` | `/en/comparison.html` | `/fr/comparaison.html` | `/es/comparacion.html` |
 | Installazione | `/installazione.html` | `/en/install.html` | `/fr/installation.html` | `/es/instalacion.html` |
+| Video | `/video.html` | `/en/videos.html` | `/fr/videos.html` | `/es/videos.html` |
 
 - Ogni pagina dichiara `<html lang="...">`, `canonical`, `hreflang` verso le altre tre lingue e `x-default` (italiano).
 - Il selettore nell'intestazione è fatto di normali link: la lingua non dipende da JavaScript né da `localStorage`.
