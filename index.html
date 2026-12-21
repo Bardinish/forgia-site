@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Forgia — hosting Odoo self-hosted su Docker, alternativa a Odoo.sh</title>
-  <meta name="description" content="Forgia è l'alternativa self-hosted a Odoo.sh: istanze Odoo in Docker collegate a GitHub, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.">
+  <title>Forgia — hosting Odoo open source e 100% gratuito, alternativa a Odoo.sh</title>
+  <meta name="description" content="Forgia è l'alternativa open source e 100% gratuita a Odoo.sh: codice su GitHub, istanze Odoo in Docker, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.">
     <link rel="canonical" href="https://forgiash.com/">
   <link rel="alternate" hreflang="it" href="https://forgiash.com/">
   <link rel="alternate" hreflang="en" href="https://forgiash.com/en/">
@@ -13,23 +13,23 @@
   <link rel="alternate" hreflang="x-default" href="https://forgiash.com/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="author" content="Forgia">
-  <meta name="keywords" content="Forgia, alternativa Odoo.sh, Odoo.sh alternative, hosting Odoo self-hosted, hosting Odoo, deploy Odoo GitHub, Odoo Docker, staging Odoo, backup Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, gestionale Odoo, piattaforma Odoo, API Odoo, Traefik, Let's Encrypt">
+  <meta name="keywords" content="Forgia, Forgia open source, alternativa Odoo.sh open source, alternativa Odoo.sh gratuita, hosting Odoo open source, hosting Odoo gratuito, Odoo.sh alternative, hosting Odoo self-hosted, hosting Odoo, deploy Odoo GitHub, Odoo Docker, staging Odoo, backup Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, gestionale Odoo, piattaforma Odoo, API Odoo, Traefik, Let's Encrypt">
   <meta property="og:site_name" content="Forgia">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:locale:alternate" content="es_ES">
-  <meta property="og:title" content="Forgia — hosting Odoo self-hosted su Docker, alternativa a Odoo.sh">
-  <meta property="og:description" content="Forgia è l'alternativa self-hosted a Odoo.sh: istanze Odoo in Docker collegate a GitHub, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.">
+  <meta property="og:title" content="Forgia — hosting Odoo open source e 100% gratuito, alternativa a Odoo.sh">
+  <meta property="og:description" content="Forgia è l'alternativa open source e 100% gratuita a Odoo.sh: codice su GitHub, istanze Odoo in Docker, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.">
   <meta property="og:url" content="https://forgiash.com/">
   <meta property="og:image" content="https://forgiash.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Hosting Odoo self-hosted · alternativa a Odoo.sh">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Forgia — hosting Odoo self-hosted su Docker, alternativa a Odoo.sh">
-  <meta name="twitter:description" content="Forgia è l'alternativa self-hosted a Odoo.sh: istanze Odoo in Docker collegate a GitHub, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.">
+  <meta name="twitter:title" content="Forgia — hosting Odoo open source e 100% gratuito, alternativa a Odoo.sh">
+  <meta name="twitter:description" content="Forgia è l'alternativa open source e 100% gratuita a Odoo.sh: codice su GitHub, istanze Odoo in Docker, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.">
   <meta name="twitter:image" content="https://forgiash.com/assets/og-image.png">
   <script type="application/ld+json">
   {
@@ -39,7 +39,7 @@
     "name": "Forgia",
     "url": "https://forgiash.com/",
     "inLanguage": "it",
-    "description": "Forgia è l'alternativa self-hosted a Odoo.sh: istanze Odoo in Docker collegate a GitHub, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS."
+    "description": "Forgia è l'alternativa open source e 100% gratuita a Odoo.sh: codice su GitHub, istanze Odoo in Docker, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS."
   }
     </script>
   <script type="application/ld+json">
@@ -53,10 +53,21 @@
     "applicationSubCategory": "Odoo hosting platform",
     "operatingSystem": "Linux, Docker, Synology DSM",
     "url": "https://forgiash.com/",
-    "description": "Forgia è l'alternativa self-hosted a Odoo.sh: istanze Odoo in Docker collegate a GitHub, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.",
+    "description": "Forgia è l'alternativa open source e 100% gratuita a Odoo.sh: codice su GitHub, istanze Odoo in Docker, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.",
     "inLanguage": "it",
     "isAccessibleForFree": true,
+    "sameAs": [
+      "https://github.com/gm139/Forgia"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "description": "Open source e 100% gratuito: nessun canone di piattaforma, paghi solo il server; la licenza Odoo Enterprise, se usata, resta a parte."
+    },
     "featureList": [
+      "Open source su GitHub",
+      "100% gratuito, nessun canone di piattaforma",
       "Hosting Odoo self-hosted",
       "Deploy Odoo da GitHub",
       "Produzione, staging e sviluppo",
@@ -94,7 +105,7 @@
         "name": "Quanto costa Forgia?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Nessun canone di hosting e nessun costo per worker o branch di staging: paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza."
+          "text": "Forgia è open source e 100% gratuito: nessun canone di hosting e nessun costo per worker o branch di staging, paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza."
         }
       },
       {
@@ -186,24 +197,29 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow"><i class="dot"></i><span>Hosting gestito per Odoo, sul tuo server</span></span>
+          <span class="eyebrow eyebrow-oss"><i class="dot"></i><span>Open source · 100% gratuito · hosting Odoo sul tuo server</span></span>
           <h1>
             <span>Odoo in produzione,</span><br>
             <span class="hl">sotto il tuo tetto.</span>
           </h1>
-          <p class="lede">Forgia crea istanze Odoo in container Docker, le collega a un repository GitHub e le ricostruisce a ogni push. Produzione, staging e sviluppo, backup e ripristini: come Odoo.sh, ma sul tuo server o sul tuo NAS.</p>
+          <p class="lede">Forgia è open source e 100% gratuito: crea istanze Odoo in container Docker, le collega a un repository GitHub e le ricostruisce a ogni push. Produzione, staging e sviluppo, backup e ripristini: come Odoo.sh, ma sul tuo server o sul tuo NAS.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="funzioni.html">
               <span>Scopri le funzioni</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
+            <a class="btn btn-dark" href="https://github.com/gm139/Forgia" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+              <span>Vedi su GitHub</span>
+            </a>
             <a class="btn btn-ghost" href="confronto.html">Confronta con Odoo.sh</a>
           </div>
           <ul class="hero-meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg><span>Open source</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>100% gratuito</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Nessun canone di hosting</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Staging illimitati</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Backup tuoi</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>API REST e WebSocket</span></li>
           </ul>
         </div>
 
@@ -231,6 +247,44 @@
 <span class="dim">14:03:41</span> <span>Odoo avviato</span> — <span class="ok">https://acme.example.it</span></div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- OPEN SOURCE -->
+    <section class="oss" id="open-source">
+      <div class="wrap oss-grid">
+        <div class="reveal">
+          <span class="kicker">Open source · 100% gratuito</span>
+          <h2>Il codice è su GitHub. Tutto, gratis.</h2>
+          <p>Forgia è open source e 100% gratuito: nessun canone di piattaforma, nessuna licenza per worker o branch di staging, nessun piano a pagamento. Puoi leggere il codice, scaricarlo, installarlo e adattarlo sul tuo server; paghi solo il server che usi.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="https://github.com/gm139/Forgia" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+              <span>Apri il repository su GitHub</span>
+            </a>
+            <a class="btn btn-ghost" href="installazione.html">Installalo con un comando</a>
+          </div>
+        </div>
+        <ul class="oss-points reveal">
+          <li>
+            <div class="oss-text">
+              <strong>Codice sorgente pubblico</strong>
+              <span>Leggilo, scaricalo, adattalo: tutto il progetto è su github.com/gm139/Forgia.</span>
+            </div>
+          </li>
+          <li>
+            <div class="oss-text">
+              <strong>Nessun canone di piattaforma</strong>
+              <span>Niente costi per worker o branch di staging. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Community niente licenze.</span>
+            </div>
+          </li>
+          <li>
+            <div class="oss-text">
+              <strong>I tuoi dati restano tuoi</strong>
+              <span>Tutto gira sulla tua VPS o sul tuo NAS: database, file e backup non escono dal tuo server.</span>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -535,7 +589,7 @@
           </details>
           <details class="faq-item">
             <summary>Quanto costa Forgia?</summary>
-            <p>Nessun canone di hosting e nessun costo per worker o branch di staging: paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza.</p>
+            <p>Forgia è open source e 100% gratuito: nessun canone di hosting e nessun costo per worker o branch di staging, paghi solo il server che usi. Se usi Odoo Enterprise resta dovuta la licenza Odoo per utente; con Odoo Community non serve alcuna licenza.</p>
           </details>
           <details class="faq-item">
             <summary>Cosa serve per installare Forgia?</summary>
@@ -609,6 +663,7 @@ sh install-vps.sh <span class="a">tua@email.it</span></code></pre>
           <ul>
             <li><a href="manuali/Forgia-Manuale-IT.pdf">Manuale PDF</a></li>
             <li><a href="installazione.html#api">Panoramica API</a></li>
+            <li><a href="https://github.com/gm139/Forgia" target="_blank" rel="noopener">Codice su GitHub</a></li>
             <li><a href="installazione.html#sicurezza">Checklist di sicurezza</a></li>
           </ul>
         </div>

@@ -34,6 +34,7 @@ sys.path.insert(0, str(TOOLS))
 import seo  # noqa: E402
 
 LANGS = ["it", "en", "fr", "es"]
+GITHUB_URL = "https://github.com/gm139/Forgia"
 
 SLUGS = {
     "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html"},
@@ -304,6 +305,13 @@ def seo_block(page: str, lang: str) -> str:
             "description": pm["description"],
             "inLanguage": lang,
             "isAccessibleForFree": True,
+            "sameAs": [GITHUB_URL],
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "EUR",
+                "description": meta["free_note"],
+            },
             "featureList": meta["features"],
             "isPartOf": {"@id": website["@id"]},
         }

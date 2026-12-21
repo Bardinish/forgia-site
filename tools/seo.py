@@ -11,8 +11,11 @@ META = {
     "it": {
         "home_name": "Home",
         "tagline": "Hosting Odoo self-hosted · alternativa a Odoo.sh",
+        "free_note": "Open source e 100% gratuito: nessun canone di piattaforma, paghi solo il server; la licenza Odoo Enterprise, se usata, resta a parte.",
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
+            "Open source su GitHub",
+            "100% gratuito, nessun canone di piattaforma",
             "Hosting Odoo self-hosted",
             "Deploy Odoo da GitHub",
             "Produzione, staging e sviluppo",
@@ -25,9 +28,9 @@ META = {
         "pages": {
             "index": {
                 "nav": "Home",
-                "title": "Forgia — hosting Odoo self-hosted su Docker, alternativa a Odoo.sh",
-                "description": "Forgia è l'alternativa self-hosted a Odoo.sh: istanze Odoo in Docker collegate a GitHub, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.",
-                "keywords": "Forgia, alternativa Odoo.sh, Odoo.sh alternative, hosting Odoo self-hosted, hosting Odoo, deploy Odoo GitHub, Odoo Docker, staging Odoo, backup Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, gestionale Odoo, piattaforma Odoo, API Odoo, Traefik, Let's Encrypt",
+                "title": "Forgia — hosting Odoo open source e 100% gratuito, alternativa a Odoo.sh",
+                "description": "Forgia è l'alternativa open source e 100% gratuita a Odoo.sh: codice su GitHub, istanze Odoo in Docker, produzione, staging e sviluppo, backup, link pubblico per i clienti e API REST. Sul tuo server o NAS.",
+                "keywords": "Forgia, Forgia open source, alternativa Odoo.sh open source, alternativa Odoo.sh gratuita, hosting Odoo open source, hosting Odoo gratuito, Odoo.sh alternative, hosting Odoo self-hosted, hosting Odoo, deploy Odoo GitHub, Odoo Docker, staging Odoo, backup Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, gestionale Odoo, piattaforma Odoo, API Odoo, Traefik, Let's Encrypt",
             },
             "funzioni": {
                 "nav": "Funzioni",
@@ -52,8 +55,11 @@ META = {
     "en": {
         "home_name": "Home",
         "tagline": "Self-hosted Odoo hosting · Odoo.sh alternative",
+        "free_note": "Open source and 100% free: no platform fee, you only pay for the server; the Odoo Enterprise licence, if used, is separate.",
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
+            "Open source on GitHub",
+            "100% free, no platform fee",
             "Self-hosted Odoo hosting",
             "Odoo deploy from GitHub",
             "Production, staging and development",
@@ -66,9 +72,9 @@ META = {
         "pages": {
             "index": {
                 "nav": "Home",
-                "title": "Forgia — self-hosted Odoo hosting on Docker, an Odoo.sh alternative",
-                "description": "Forgia is the self-hosted alternative to Odoo.sh: Odoo instances in Docker connected to GitHub, production, staging and development, backups, public demo links and a REST API. On your own server or NAS.",
-                "keywords": "Forgia, Odoo.sh alternative, self-hosted Odoo hosting, Odoo hosting, Odoo deploy GitHub, Odoo Docker, Odoo staging, Odoo backup, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, Odoo VPS, Synology NAS Odoo, Odoo ERP, open source Odoo hosting, Odoo API, Traefik, Let's Encrypt",
+                "title": "Forgia — free open source Odoo hosting on Docker, an Odoo.sh alternative",
+                "description": "Forgia is the free, open source alternative to Odoo.sh: source code on GitHub, Odoo instances in Docker, production, staging and development, backups, public demo links and a REST API. On your own server or NAS.",
+                "keywords": "Forgia, Forgia open source, free Odoo.sh alternative, open source Odoo.sh alternative, free open source Odoo hosting, self-hosted Odoo hosting, Odoo hosting, Odoo deploy GitHub, Odoo Docker, Odoo staging, Odoo backup, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, Odoo VPS, Synology NAS Odoo, Odoo ERP, Odoo API, Traefik, Let's Encrypt, GitHub",
             },
             "funzioni": {
                 "nav": "Features",
@@ -93,8 +99,11 @@ META = {
     "fr": {
         "home_name": "Accueil",
         "tagline": "Hébergement Odoo auto-hébergé · alternative à Odoo.sh",
+        "free_note": "Open source et 100 % gratuit : aucun abonnement de plateforme, vous ne payez que le serveur ; la licence Odoo Enterprise, si elle est utilisée, reste à part.",
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
+            "Open source sur GitHub",
+            "100 % gratuit, sans abonnement de plateforme",
             "Hébergement Odoo auto-hébergé",
             "Déploiement Odoo depuis GitHub",
             "Production, staging et développement",
@@ -107,9 +116,9 @@ META = {
         "pages": {
             "index": {
                 "nav": "Accueil",
-                "title": "Forgia — hébergement Odoo auto-hébergé sur Docker, alternative à Odoo.sh",
-                "description": "Forgia est l'alternative auto-hébergée à Odoo.sh : instances Odoo en Docker reliées à GitHub, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS.",
-                "keywords": "Forgia, alternative Odoo.sh, Odoo.sh alternative, hébergement Odoo auto-hébergé, hébergement Odoo, déploiement Odoo GitHub, Odoo Docker, staging Odoo, sauvegarde Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, ERP Odoo, Odoo open source, API Odoo, Traefik, Let's Encrypt",
+                "title": "Forgia — hébergement Odoo open source et 100 % gratuit, alternative à Odoo.sh",
+                "description": "Forgia est l'alternative open source et 100 % gratuite à Odoo.sh : code source sur GitHub, instances Odoo en Docker, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS.",
+                "keywords": "Forgia, Forgia open source, alternative Odoo.sh open source, alternative Odoo.sh gratuite, hébergement Odoo open source, hébergement Odoo gratuit, Odoo.sh alternative, hébergement Odoo auto-hébergé, hébergement Odoo, déploiement Odoo GitHub, Odoo Docker, staging Odoo, sauvegarde Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, ERP Odoo, API Odoo, Traefik, Let's Encrypt, GitHub",
             },
             "funzioni": {
                 "nav": "Fonctionnalités",
@@ -134,8 +143,11 @@ META = {
     "es": {
         "home_name": "Inicio",
         "tagline": "Hosting Odoo autoalojado · alternativa a Odoo.sh",
+        "free_note": "Open source y 100 % gratuito: sin cuota de plataforma, solo pagas el servidor; la licencia Odoo Enterprise, si se usa, es aparte.",
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
+            "Open source en GitHub",
+            "100 % gratuito, sin cuota de plataforma",
             "Hosting Odoo autoalojado",
             "Despliegue de Odoo desde GitHub",
             "Producción, staging y desarrollo",
@@ -148,9 +160,9 @@ META = {
         "pages": {
             "index": {
                 "nav": "Inicio",
-                "title": "Forgia — hosting Odoo autoalojado en Docker, alternativa a Odoo.sh",
-                "description": "Forgia es la alternativa autoalojada a Odoo.sh: instancias Odoo en Docker conectadas a GitHub, producción, staging y desarrollo, copias de seguridad, enlace público de demostración y API REST. En tu servidor o NAS.",
-                "keywords": "Forgia, alternativa Odoo.sh, Odoo.sh alternative, hosting Odoo autoalojado, hosting Odoo, despliegue Odoo GitHub, Odoo Docker, staging Odoo, copia de seguridad Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, ERP Odoo, Odoo open source, API Odoo, Traefik, Let's Encrypt",
+                "title": "Forgia — hosting Odoo open source y 100 % gratuito, alternativa a Odoo.sh",
+                "description": "Forgia es la alternativa open source y 100 % gratuita a Odoo.sh: código en GitHub, instancias Odoo en Docker, producción, staging y desarrollo, copias de seguridad, enlace público de demostración y API REST. En tu servidor o NAS.",
+                "keywords": "Forgia, Forgia open source, alternativa Odoo.sh open source, alternativa Odoo.sh gratuita, hosting Odoo open source, hosting Odoo gratuito, Odoo.sh alternative, hosting Odoo autoalojado, hosting Odoo, despliegue Odoo GitHub, Odoo Docker, staging Odoo, copia de seguridad Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, ERP Odoo, API Odoo, Traefik, Let's Encrypt, GitHub",
             },
             "funzioni": {
                 "nav": "Funciones",
