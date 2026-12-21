@@ -16,6 +16,10 @@ META = {
             "name": "Your first project and deploy from GitHub — Forgia tutorial, Episode 2",
             "description": "Tutorial in inglese di un minuto e mezzo: creare il primo progetto su Forgia, collegarlo a GitHub, leggere la prima build, aprire un branch di sviluppo e il deploy in produzione. Registrazione reale della console, sottotitoli in quattro lingue.",
         },
+        "video3": {
+            "name": "Backups and restore — Forgia tutorial, Episode 3",
+            "description": "Tutorial in inglese: backup manuali e automatici, copie fuori sede SFTP o S3, ripristino in un clic e import da Odoo.sh. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -71,6 +75,10 @@ META = {
         "video2": {
             "name": "Your first project and deploy from GitHub — Forgia tutorial, Episode 2",
             "description": "A one-minute-and-a-half English tutorial: create your first project on Forgia, connect it to GitHub, read the first build, open a development branch and deploy to production. A real recording of the console, subtitles in four languages.",
+        },
+        "video3": {
+            "name": "Backups and restore — Forgia tutorial, Episode 3",
+            "description": "English tutorial: manual and automatic backups, off-site copies over SFTP or S3, a one-click restore and import from Odoo.sh. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -128,6 +136,10 @@ META = {
             "name": "Your first project and deploy from GitHub — tutoriel Forgia, épisode 2",
             "description": "Tutoriel d'une minute et demie en anglais : créez votre premier projet sur Forgia, reliez-le à GitHub, lisez le premier build, ouvrez une branche de développement et déployez en production. De vraies captures de la console, sous-titres en quatre langues.",
         },
+        "video3": {
+            "name": "Backups and restore — tutoriel Forgia, épisode 3",
+            "description": "Tutoriel en anglais : sauvegardes manuelles et automatiques, copies hors site SFTP ou S3, restauration en un clic et import depuis Odoo.sh. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -183,6 +195,10 @@ META = {
         "video2": {
             "name": "Your first project and deploy from GitHub — tutorial de Forgia, episodio 2",
             "description": "Tutorial de un minuto y medio en inglés: crea tu primer proyecto en Forgia, conéctalo a GitHub, lee el primer build, abre una rama de desarrollo y despliega en producción. Grabación real de la consola, subtítulos en cuatro idiomas.",
+        },
+        "video3": {
+            "name": "Backups and restore — tutorial de Forgia, episodio 3",
+            "description": "Tutorial en inglés: copias manuales y automáticas, copias fuera del sitio SFTP o S3, restauración en un clic e importación desde Odoo.sh. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

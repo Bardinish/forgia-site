@@ -493,7 +493,6 @@
  "La serie di tutorial Forgia, una funzione alla volta. I nuovi episodi escono qui e sul canale YouTube.": "La série de tutoriels Forgia, une fonction à la fois. Les nouveaux épisodes sortent ici et sur la chaîne YouTube.",
  "In arrivo": "Bientôt",
  "Primo progetto e deploy da GitHub": "Premier projet et déploiement depuis GitHub",
- "Pianificazione, backup pre-deploy, copie fuori sede via SFTP o S3, ripristino su un altro branch e import da Odoo.sh.": "Planification, sauvegarde pré-déploiement, copies hors site via SFTP ou S3, restauration sur une autre branche et import depuis Odoo.sh.",
  "Aggiornamenti Odoo e migrazione di versione": "Mises à jour Odoo et migration de version",
  "Changelog, aggiornamento di sviluppo e staging, prova di migrazione e passaggio guidato della produzione.": "Changelog, mise à jour du développement et du staging, essai de migration et passage guidé de la production.",
  "Attiva il link su sviluppo o staging, scegli l'utente Odoo e la scadenza, crea un nuovo link, controlla il registro.": "Activez le lien sur développement ou staging, choisissez l'utilisateur Odoo et l'expiration, créez un nouveau lien, consultez le journal.",
@@ -502,5 +501,7 @@
  "I cinque temi della console, accesso con verifica in due passaggi, ruoli di progetto, registro e Apri come.": "Les cinq thèmes de la console, connexion avec vérification en deux étapes, rôles de projet, journal et Ouvrir en tant que.",
  "I video sono in inglese con sottotitoli in quattro lingue: italiano, inglese, francese e spagnolo.": "Les vidéos sont en anglais avec des sous-titres en quatre langues : italien, anglais, français et espagnol.",
  "Crea il progetto, collega GitHub, leggi la prima build e apri un branch di sviluppo: registrazione reale della console Forgia, in inglese.": "Créez le projet, connectez GitHub, lisez la première build et ouvrez une branche de développement : une vraie capture de la console Forgia, en anglais.",
- "Tutorial: primo progetto e deploy da GitHub": "Tutoriel : premier projet et déploiement depuis GitHub"
+ "Tutorial: primo progetto e deploy da GitHub": "Tutoriel : premier projet et déploiement depuis GitHub",
+ "Backup manuali e automatici, copie fuori sede via SFTP o S3 e ripristino in un clic: registrazione reale della console Forgia, in inglese.": "Sauvegardes manuelles et automatiques, copies hors site via SFTP ou S3 et restauration en un clic : une vraie capture de la console Forgia, en anglais.",
+ "Tutorial: backup e ripristino": "Tutoriel : sauvegardes et restauration"
 }
