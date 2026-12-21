@@ -183,6 +183,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/es/videos.html#ep06",
+    "name": "Monitoring and diagnostics — tutorial de Forgia, episodio 6",
+    "description": "Tutorial en inglés: monitorización de CPU y memoria, consultas lentas agrupadas, registros de build y del servidor, shell dentro del contenedor y correos capturados. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep06-poster.jpg"
+    ],
+    "uploadDate": "2026-12-21T22:30:00+01:00",
+    "duration": "PT1M18S",
+    "contentUrl": "https://forgiash.com/assets/video/ep06-monitoring-diagnostics.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -432,8 +452,48 @@
       </div>
     </section>
 
+    <!-- EPISODE 6 -->
+    <section class="section section-alt" id="ep06">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 06</span>
+            <div>
+              <h2>Monitorización y diagnóstico</h2>
+              <p class="video-ep-meta">1:18 · <span>audio en inglés</span> · <span>subtítulos IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep06Video" class="video-player" controls preload="metadata" poster="../assets/video/ep06-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: monitorización y diagnóstico">
+              <source src="../assets/video/ep06-monitoring-diagnostics.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep06-monitoring-diagnostics.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep06-monitoring-diagnostics.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep06-monitoring-diagnostics.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep06-monitoring-diagnostics.es.vtt" srclang="es" label="Español">
+              <p><span>Tu navegador no puede reproducir el vídeo. Puedes descargarlo desde este enlace:</span> <a href="../assets/video/ep06-monitoring-diagnostics.mp4" download>ep06-monitoring-diagnostics.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep06Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Subtítulos</span></label>
+              <select id="ep06Subs" class="video-sub-select" aria-label="Idioma de los subtítulos">
+                <option value="off">Desactivados</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">CPU y memoria en tiempo real, consultas lentas agrupadas, registros de build y del servidor, shell dentro del contenedor y correos capturados: grabación real de la consola Forgia, en inglés.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="funciones.html">Descubre las funciones</a>
+            <a class="btn btn-ghost" href="comparacion.html">Comparar con Odoo.sh</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- NEXT EPISODES -->
-    <section class="section section-alt" id="prossimi">
+    <section class="section" id="prossimi">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">La serie</span>
@@ -441,11 +501,6 @@
           <p>La serie de tutoriales Forgia, una función cada vez. Los nuevos episodios salen aquí y en el canal de YouTube.</p>
         </div>
         <div class="grid grid-3">
-          <article class="card video-card reveal">
-            <span class="video-tag">Ep. 06 · <span>Próximamente</span></span>
-            <h3>Monitorización y diagnóstico</h3>
-            <p>CPU y memoria, consultas lentas, registros de builds en directo, shell en el contenedor y pestaña de correo.</p>
-          </article>
           <article class="card video-card reveal">
             <span class="video-tag">Ep. 07 · <span>Próximamente</span></span>
             <h3>Temas, roles y registro de acciones</h3>

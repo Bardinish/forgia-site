@@ -28,6 +28,10 @@ META = {
             "name": "Public demo link for customers — Forgia tutorial, Episode 5",
             "description": "Tutorial in inglese: link pubblico su un branch di sviluppo o staging, utente Odoo e scadenza, copia dell'indirizzo, nuovo link e controllo del registro delle attività. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video6": {
+            "name": "Monitoring and diagnostics — Forgia tutorial, Episode 6",
+            "description": "Tutorial in inglese: monitoraggio di CPU e memoria, query lente raggruppate, log di build e server, shell nel container ed email catturate. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -101,6 +105,10 @@ META = {
         "video5": {
             "name": "Public demo link for customers — Forgia tutorial, Episode 5",
             "description": "English tutorial: a public link on a development or staging branch, Odoo user and expiry, copying the address, generating a new link and checking the activity log. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video6": {
+            "name": "Monitoring and diagnostics — Forgia tutorial, Episode 6",
+            "description": "English tutorial: CPU and memory monitoring, grouped slow queries, build and server logs, a shell inside the container and caught emails. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -176,6 +184,10 @@ META = {
             "name": "Public demo link for customers — tutoriel Forgia, épisode 5",
             "description": "Tutoriel en anglais : lien public sur une branche de développement ou de staging, utilisateur Odoo et expiration, copie de l'adresse, nouveau lien et consultation du journal des activités. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video6": {
+            "name": "Monitoring and diagnostics — tutoriel Forgia, épisode 6",
+            "description": "Tutoriel en anglais : supervision du CPU et de la mémoire, requêtes lentes regroupées, journaux de build et du serveur, shell dans le conteneur et e-mails capturés. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -249,6 +261,10 @@ META = {
         "video5": {
             "name": "Public demo link for customers — tutorial de Forgia, episodio 5",
             "description": "Tutorial en inglés: enlace público en una rama de desarrollo o staging, usuario de Odoo y caducidad, copia de la dirección, enlace nuevo y consulta del registro de actividad. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video6": {
+            "name": "Monitoring and diagnostics — tutorial de Forgia, episodio 6",
+            "description": "Tutorial en inglés: monitorización de CPU y memoria, consultas lentas agrupadas, registros de build y del servidor, shell dentro del contenedor y correos capturados. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
