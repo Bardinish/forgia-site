@@ -1,83 +1,22 @@
-/* Forgia site — language switch, navigation, copy buttons, tabs, reveal */
+/* Forgia site — navigation, copy buttons, tabs, reveal, language redirects */
 (function () {
   "use strict";
 
-  var STORE_KEY = "forgia.lang";
-  var lang = "it";
+  var LANGS = ["it", "en", "fr", "es"];
+  var pageLang = (document.documentElement.lang || "it").toLowerCase();
+  if (LANGS.indexOf(pageLang) === -1) pageLang = "it";
 
-  function readLang() {
+  /* Old links such as ?lang=en still work: jump to the localized page. */
+  function forwardLangQuery() {
+    var requested;
     try {
-      var fromUrl = new URLSearchParams(window.location.search).get("lang");
-      if (fromUrl === "it" || fromUrl === "en") {
-        localStorage.setItem(STORE_KEY, fromUrl);
-        return fromUrl;
-      }
-      var saved = localStorage.getItem(STORE_KEY);
-      if (saved === "it" || saved === "en") return saved;
-    } catch (e) { /* private mode */ }
-    return "it";
-  }
-
-  function rememberOriginals() {
-    document.querySelectorAll("[data-en]").forEach(function (el) {
-      if (el.dataset.it === undefined) el.dataset.it = el.innerHTML;
-    });
-    document.querySelectorAll("[data-en-content]").forEach(function (el) {
-      if (el.dataset.itContent === undefined) el.dataset.itContent = el.getAttribute("content") || "";
-    });
-    document.querySelectorAll("[data-en-placeholder]").forEach(function (el) {
-      if (el.dataset.itPlaceholder === undefined) el.dataset.itPlaceholder = el.getAttribute("placeholder") || "";
-    });
-    document.querySelectorAll("[data-en-aria-label]").forEach(function (el) {
-      if (el.dataset.itAriaLabel === undefined) el.dataset.itAriaLabel = el.getAttribute("aria-label") || "";
-    });
-    document.querySelectorAll("[data-en-title]").forEach(function (el) {
-      if (el.dataset.itTitle === undefined) el.dataset.itTitle = el.getAttribute("title") || "";
-    });
-    document.querySelectorAll("[data-en-href]").forEach(function (el) {
-      if (el.dataset.itHref === undefined) el.dataset.itHref = el.getAttribute("href") || "";
-    });
-  }
-
-  function applyLang(next) {
-    lang = next === "en" ? "en" : "it";
-    document.documentElement.lang = lang;
-    document.documentElement.setAttribute("data-lang", lang);
-
-    document.querySelectorAll("[data-en]").forEach(function (el) {
-      el.innerHTML = lang === "en" ? el.dataset.en : el.dataset.it;
-    });
-    document.querySelectorAll("[data-en-content]").forEach(function (el) {
-      el.setAttribute("content", lang === "en" ? el.dataset.enContent : el.dataset.itContent);
-    });
-    document.querySelectorAll("[data-en-placeholder]").forEach(function (el) {
-      el.setAttribute("placeholder", lang === "en" ? el.dataset.enPlaceholder : el.dataset.itPlaceholder);
-    });
-    document.querySelectorAll("[data-en-aria-label]").forEach(function (el) {
-      el.setAttribute("aria-label", lang === "en" ? el.dataset.enAriaLabel : el.dataset.itAriaLabel);
-    });
-    document.querySelectorAll("[data-en-title]").forEach(function (el) {
-      el.setAttribute("title", lang === "en" ? el.dataset.enTitle : el.dataset.itTitle);
-    });
-    document.querySelectorAll("[data-en-href]").forEach(function (el) {
-      el.setAttribute("href", lang === "en" ? el.dataset.enHref : el.dataset.itHref);
-    });
-
-    document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
-      var active = btn.getAttribute("data-lang-btn") === lang;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-pressed", active ? "true" : "false");
-    });
-
-    try { localStorage.setItem(STORE_KEY, lang); } catch (e) { /* ignore */ }
-  }
-
-  function setupLang() {
-    document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        applyLang(btn.getAttribute("data-lang-btn"));
-      });
-    });
+      requested = new URLSearchParams(window.location.search).get("lang");
+    } catch (e) { return; }
+    if (!requested || LANGS.indexOf(requested) === -1 || requested === pageLang) return;
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + requested + '"]');
+    if (!alt || !alt.href) return;
+    var target = new URL(alt.href);
+    window.location.replace(target.pathname + (window.location.hash || ""));
   }
 
   function setupNav() {
@@ -125,16 +64,17 @@
 
   function setupCopy() {
     document.querySelectorAll("[data-copy]").forEach(function (btn) {
+      var label = btn.textContent;
       btn.addEventListener("click", function () {
         var target = document.querySelector(btn.getAttribute("data-copy"));
         if (!target) return;
         copyText(target.innerText).then(function (ok) {
           btn.textContent = ok
-            ? (lang === "en" ? (btn.dataset.copiedEn || "Copied") : (btn.dataset.copiedIt || "Copiato"))
-            : (lang === "en" ? "Press Ctrl+C" : "Premi Ctrl+C");
+            ? (btn.dataset.copied || label)
+            : (btn.dataset.copyFail || label);
           btn.classList.toggle("is-copied", ok);
           window.setTimeout(function () {
-            btn.textContent = lang === "en" ? (btn.dataset.en || "Copy") : (btn.dataset.it || "Copia");
+            btn.textContent = label;
             btn.classList.remove("is-copied");
           }, 1900);
         });
@@ -187,13 +127,11 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    rememberOriginals();
-    setupLang();
+    forwardLangQuery();
     setupNav();
     setupCopy();
     setupTabs();
     setupReveal();
     setupYear();
-    applyLang(readLang());
   });
 })();

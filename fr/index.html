@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forgia — hébergement Odoo auto-hébergé sur Docker, alternative à Odoo.sh</title>
+  <meta name="description" content="Forgia est l'alternative auto-hébergée à Odoo.sh : instances Odoo en Docker reliées à GitHub, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS.">
+    <link rel="canonical" href="https://forgiash.com/fr/">
+  <link rel="alternate" hreflang="it" href="https://forgiash.com/">
+  <link rel="alternate" hreflang="en" href="https://forgiash.com/en/">
+  <link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/">
+  <link rel="alternate" hreflang="es" href="https://forgiash.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://forgiash.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Forgia">
+  <meta name="keywords" content="Forgia, alternative Odoo.sh, Odoo.sh alternative, hébergement Odoo auto-hébergé, hébergement Odoo, déploiement Odoo GitHub, Odoo Docker, staging Odoo, sauvegarde Odoo, Odoo Enterprise, Odoo Community, Odoo 18, Odoo 19, Odoo 20, VPS Odoo, NAS Synology Odoo, ERP Odoo, Odoo open source, API Odoo, Traefik, Let's Encrypt">
+  <meta property="og:site_name" content="Forgia">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:title" content="Forgia — hébergement Odoo auto-hébergé sur Docker, alternative à Odoo.sh">
+  <meta property="og:description" content="Forgia est l'alternative auto-hébergée à Odoo.sh : instances Odoo en Docker reliées à GitHub, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS.">
+  <meta property="og:url" content="https://forgiash.com/fr/">
+  <meta property="og:image" content="https://forgiash.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hébergement Odoo auto-hébergé · alternative à Odoo.sh">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Forgia — hébergement Odoo auto-hébergé sur Docker, alternative à Odoo.sh">
+  <meta name="twitter:description" content="Forgia est l'alternative auto-hébergée à Odoo.sh : instances Odoo en Docker reliées à GitHub, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS.">
+  <meta name="twitter:image" content="https://forgiash.com/assets/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://forgiash.com/#website",
+    "name": "Forgia",
+    "url": "https://forgiash.com/",
+    "inLanguage": "fr",
+    "description": "Forgia est l'alternative auto-hébergée à Odoo.sh : instances Odoo en Docker reliées à GitHub, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS."
+  }
+    </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://forgiash.com/#software",
+    "name": "Forgia",
+    "alternateName": "Forgia — hosting gestito per Odoo",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Odoo hosting platform",
+    "operatingSystem": "Linux, Docker, Synology DSM",
+    "url": "https://forgiash.com/fr/",
+    "description": "Forgia est l'alternative auto-hébergée à Odoo.sh : instances Odoo en Docker reliées à GitHub, production, staging et développement, sauvegardes, lien de démonstration public et API REST. Sur votre serveur ou NAS.",
+    "inLanguage": "fr",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Hébergement Odoo auto-hébergé",
+      "Déploiement Odoo depuis GitHub",
+      "Production, staging et développement",
+      "Sauvegarde et restauration",
+      "Mises à jour Odoo",
+      "Lien de démonstration public pour les clients",
+      "Éditeur JupyterLab et assistant du manuel",
+      "API REST et WebSocket"
+    ],
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
+  <meta name="theme-color" content="#ff4a1c">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "fr",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Forgia est-elle une alternative à Odoo.sh ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Forgia reprend la méthode d'Odoo.sh — un dépôt GitHub, des branches, des builds, production, staging et développement — mais tourne sur votre propre serveur avec Docker : un VPS Linux, un NAS Synology ou une machine locale. Vous ne payez aucun abonnement de plateforme : le serveur et son entretien restent les vôtres."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien coûte Forgia ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aucun abonnement d'hébergement et aucun coût par worker ou branche de staging : vous payez seulement le serveur que vous utilisez. Avec Odoo Enterprise, la licence Odoo par utilisateur reste due ; avec Odoo Community, aucune licence n'est nécessaire."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Que faut-il pour installer Forgia ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Une machine Linux avec Docker et au moins 4 Go de RAM, un domaine avec un enregistrement DNS générique (ou sslip.io) et les ports 22, 80 et 443 ouverts. L'installation tient en une commande ; il existe aussi un installateur pour NAS Synology et un mode démo local sans Docker."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Forgia prend-elle en charge plusieurs versions d'Odoo et Odoo Enterprise ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Chaque projet choisit sa version d'Odoo (de la 16.0 à la 20.0, Community ou Enterprise) ; une branche de développement peut même utiliser une version différente de la production. Les modules Enterprise se téléchargent depuis le dépôt GitHub odoo/enterprise avec un abonnement Odoo et un jeton qui y a accès."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment fonctionnent les sauvegardes ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chaque sauvegarde contient le dump PostgreSQL et le filestore. Vous choisissez la fréquence et la rétention, une sauvegarde pré-déploiement part avant chaque build de production et les copies partent hors site vers autant de destinations SFTP ou S3 que vous voulez. Les archives zip de sauvegarde exportées depuis Odoo.sh peuvent être importées directement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Puis-je faire essayer Odoo à un client sans lui créer de compte ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, avec le lien public pour les clients : un lien avec date d'expiration ouvre une branche de développement ou de staging déjà connectée comme l'utilisateur Odoo que vous choisissez. La production n'a jamais de lien public, chaque ouverture est écrite dans le journal avec l'IP du visiteur et les ouvertures sont limitées en fréquence."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dans quelles langues Forgia est-elle disponible ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La console, les manuels PDF et ce site sont disponibles en italien, anglais, français et espagnol. L'aide contextuelle ouvre le manuel à la bonne page dans la langue choisie et un assistant facultatif répond aux questions en utilisant uniquement le manuel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Forgia s'occupe-t-elle aussi de la maintenance du serveur ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Forgia n'est pas un service géré : serveur, domaine, mises à jour du système d'exploitation et sécurité restent à la charge de votre équipe. Pour la continuité, vous pouvez ajouter un VPS de secours facultatif avec réplication en streaming de PostgreSQL et un bouton Promouvoir manuel."
+        }
+      }
+    ]
+  }
+    </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Forgia — home">
+        <img src="../assets/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">Forgia</span>
+          <span class="brand-tag">Hébergement Odoo</span>
+        </span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="comparaison.html">Comparaison</a>
+        <a href="installation.html">Installation</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Langue">
+          <a class="lang-btn" href="../index.html" lang="it" hreflang="it">IT</a>
+          <a class="lang-btn" href="../en/index.html" lang="en" hreflang="en">EN</a>
+          <a class="lang-btn is-active" href="index.html" lang="fr" hreflang="fr" aria-current="true">FR</a>
+          <a class="lang-btn" href="../es/index.html" lang="es" hreflang="es">ES</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><i class="dot"></i><span>Hébergement Odoo géré, sur votre serveur</span></span>
+          <h1>
+            <span>Odoo en production,</span><br>
+            <span class="hl">sous votre propre toit.</span>
+          </h1>
+          <p class="lede">Forgia crée des instances Odoo en conteneurs Docker, les relie à un dépôt GitHub et les reconstruit à chaque push. Production, staging et développement, sauvegardes et restaurations : comme Odoo.sh, mais sur votre serveur ou votre NAS.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="fonctionnalites.html">
+              <span>Découvrir les fonctionnalités</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="comparaison.html">Comparer avec Odoo.sh</a>
+          </div>
+          <ul class="hero-meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Aucun abonnement d'hébergement</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Staging illimité</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Vos sauvegardes</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>API REST et WebSocket</span></li>
+          </ul>
+        </div>
+
+        <div class="console" aria-hidden="true">
+          <div class="console-top">
+            <span class="traffic"><i></i><i></i><i></i></span>
+            <span class="console-title">console.forgia.example — acme-erp</span>
+          </div>
+          <div class="console-body">
+            <div class="branch-line">
+              <span class="branch-name">main<small><span>production</span> · 8f3c1a2</small></span>
+              <span class="badge badge-ok">success</span>
+            </div>
+            <div class="branch-line">
+              <span class="branch-name">staging<small><span>copie neutralisée</span> · 1d9e77b</small></span>
+              <span class="badge badge-warn">warning</span>
+            </div>
+            <div class="branch-line">
+              <span class="branch-name">feature/report<small><span>développement · tests en cours</span></small></span>
+              <span class="badge badge-run">running</span>
+            </div>
+            <div class="console-log"><span class="dim">14:02:11</span> <b>Clone</b> acme/odoo-addons <span class="dim">@ 8f3c1a2</span>
+<span class="dim">14:02:19</span> <span>Sauvegarde pré-déploiement</span> <span class="ok"><span>terminée</span></span>
+<span class="dim">14:03:02</span> <span>Mise à jour des modules :</span> acme_sale, acme_report
+<span class="dim">14:03:41</span> <span>Odoo démarré</span> — <span class="ok">https://acme.example.it</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THREE WORDS -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Le modèle</span>
+          <h2>Trois mots, tout le reste suit.</h2>
+          <p>Forgia reprend la méthode d'Odoo.sh sans la changer : un dépôt, des branches, des builds. La différence, c'est l'endroit où tout cela tourne.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5-9 4.5-9-4.5Z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg>
+            </div>
+            <h3>Projet</h3>
+            <p>Un dépôt GitHub de modules Odoo, une version d'Odoo et une adresse. Chaque projet a sa production et ses branches.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.5v9"/><path d="M18 9.5c0 5-6 3.5-6 7.5"/></svg>
+            </div>
+            <h3>Branche</h3>
+            <p>Une branche Git devient une instance avec sa base de données, ses fichiers et son URL. Production, staging ou développement : vous choisissez.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 5v5h5"/><path d="M4 13a8 8 0 0 0 14.5 4M20 19v-5h-5"/></svg>
+            </div>
+            <h3>Build</h3>
+            <p>Chaque push lance un build : code, dépendances Python, modules, tests et redémarrage. Le résultat est écrit sur le commit GitHub.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLOW -->
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Comment ça marche</span>
+          <h2>Du push à l'instance, en cinq étapes.</h2>
+        </div>
+        <div class="flow reveal">
+          <div class="flow-step">
+            <h3>Push sur GitHub</h3>
+            <p>Un commit sur la branche.</p>
+          </div>
+          <div class="flow-step">
+            <h3>Webhook signé</h3>
+            <p>Signature HMAC SHA-256 vérifiée.</p>
+          </div>
+          <div class="flow-step">
+            <h3>Build</h3>
+            <p>Clone, dépendances, modules, tests.</p>
+          </div>
+          <div class="flow-step">
+            <h3>Conteneur Odoo</h3>
+            <p>Base de données et filestore dédiés.</p>
+          </div>
+          <div class="flow-step">
+            <h3>Traefik + HTTPS</h3>
+            <p>Domaine et certificat automatiques.</p>
+          </div>
+        </div>
+        <div class="flow-note reveal">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg>
+            <span>PostgreSQL partagé</span>
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>
+            <span>Sauvegardes dans /srv/forgia/backups</span>
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>HTTPS avec Let's Encrypt</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGES -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Trois environnements</span>
+          <h2>Production, staging, développement. Chacun avec ses règles.</h2>
+          <p>La même logique qu'Odoo.sh : les vraies données restent en production, les essais se font sur des copies neutralisées ou des bases de démonstration.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="stage stage-prod reveal">
+            <div class="stage-head">
+              <h3>Production</h3>
+              <span class="tag tag-teal">Vraies données</span>
+            </div>
+            <div class="stage-url">progetto.dominio</div>
+            <ul>
+              <li>Sauvegarde avant chaque déploiement</li>
+              <li>Met à jour uniquement les modules modifiés</li>
+              <li>En cas de problème, retour arrière automatique</li>
+            </ul>
+          </article>
+          <article class="stage stage-staging reveal">
+            <div class="stage-head">
+              <h3>Staging</h3>
+              <span class="tag tag-amber">Copie neutralisée</span>
+            </div>
+            <div class="stage-url">progetto-branch.dominio</div>
+            <ul>
+              <li>Copie de la production, sans cron ni vrais e-mails</li>
+              <li>Mail catcher pour lire les e-mails sortants</li>
+              <li>Idéal pour tester avec les vraies données</li>
+            </ul>
+          </article>
+          <article class="stage stage-dev reveal">
+            <div class="stage-head">
+              <h3>Développement</h3>
+              <span class="tag tag-blue">Démo + tests</span>
+            </div>
+            <div class="stage-url">progetto-branch.dominio</div>
+            <ul>
+              <li>Nouvelle base de données avec données de démonstration</li>
+              <li>Tests automatiques et tags au choix</li>
+              <li>Vous pouvez utiliser une autre version d'Odoo</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Fonctionnalités</span>
+          <h2>Tout le nécessaire pour gérer Odoo, rien qui ne soit à vous.</h2>
+          <p>Conteneurs, bases de données, sauvegardes et certificats restent sur votre machine. La console parle italien, anglais, espagnol et français.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.5v9"/><path d="M18 9.5c0 5-6 3.5-6 7.5"/></svg></div>
+            <h3>Déploiement depuis GitHub</h3>
+            <p>Webhook signé, branches automatiques, résultat des builds sur le commit, merge en production en une action. Si le dépôt GitHub n'existe pas encore, Forgia le crée avec la branche de production et le webhook déjà en place.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
+            <h3>Sauvegarde et restauration</h3>
+            <p>Sauvegardes planifiées, pré-déploiement et manuelles, copies hors site via SFTP ou S3, restauration même sur une autre branche.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Sécurité et rôles</h3>
+            <p>Utilisateurs locaux, vérification en deux étapes, connexion GitHub facultative, rôles par projet et journal d'un an.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-7 5 14 2.5-7h4"/></svg></div>
+            <h3>Surveillance</h3>
+            <p>CPU et mémoire par branche et pour le serveur, journal des requêtes lentes, journal des builds en direct, shell dans le conteneur et éditeur JupyterLab sur développement et staging.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 5v5h5"/><path d="M4 13a8 8 0 0 0 14.5 4M20 19v-5h-5"/></svg></div>
+            <h3>Mises à jour Odoo</h3>
+            <p>Modules Enterprise depuis GitHub, image Community, mises à jour planifiées, changelog séparé entre sécurité, corrections et améliorations, et passage guidé de la production avec retour arrière automatique.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+            <h3>Serveur de secours</h3>
+            <p>Un second VPS facultatif avec réplication en streaming de la base de données, copie des fichiers et bouton Promouvoir.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></div>
+            <h3>API et automatisation</h3>
+            <p>API REST complète plus WebSocket pour les journaux de build et les commandes shell, avec jeton bearer.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg></div>
+            <h3>Domaines et HTTPS</h3>
+            <p>Chaque branche peut répondre sur ses propres domaines, avec un certificat Let's Encrypt automatique via Traefik.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <h3>Mail catcher</h3>
+            <p>Les e-mails de staging et de développement sont interceptés par Mailpit et se lisent depuis l'onglet de la branche, selon le rôle.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></div>
+            <h3>Éditeur JupyterLab</h3>
+            <p>Éditeur en ligne sur développement et staging : code modifiable, terminal interactif avec git, notebooks avec le shell Odoo et bouton Redémarrer Odoo.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/><path d="M8 11h8M8 15h5"/></svg></div>
+            <h3>Assistant du manuel</h3>
+            <p>Il répond en langage naturel en utilisant uniquement le manuel de Forgia, cite les sections et ouvre le PDF. Le modèle, c'est vous qui le choisissez ; sans clé, il reste éteint.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/></svg></div>
+            <h3>Import depuis Odoo.sh</h3>
+            <p>Importe les archives zip de sauvegarde exportées depuis Odoo.sh, avec envoi reprenable, pour repartir de vos données sans rien reconstruire.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7L12 19"/></svg></div>
+            <h3>Lien public pour les clients</h3>
+            <p>Un lien avec date d'expiration ouvre une branche de développement ou de staging déjà connectée comme l'utilisateur Odoo que vous choisissez, pour faire essayer une démo à un client sans compte. La production n'a jamais de lien public.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>
+            <h3>Thèmes de la console</h3>
+            <p>Cinq thèmes de couleur — automatique, sombre, clair, bleu nuit et bleu ciel — appliqués immédiatement et mémorisés par le navigateur, y compris sur la page de connexion.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON TEASER -->
+    <section class="section">
+      <div class="wrap split">
+        <div class="split-text reveal">
+          <span class="kicker">Comparaison</span>
+          <h2>La même idée qu'Odoo.sh. Une autre idée du contrôle.</h2>
+          <p>Forgia couvre le flux de travail d'Odoo.sh — branches, builds, staging, sauvegardes, Connect, upgrades — et ajoute une API, un journal des actions et des sauvegardes plus souples. Ce n'est pas un service géré : le serveur et son entretien restent les vôtres.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="comparaison.html">Voir la comparaison complète</a>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <div class="panel-head">
+            <h3>En résumé</h3>
+            <span class="panel-sub">Forgia vs Odoo.sh</span>
+          </div>
+          <div class="row-list">
+            <div class="row-item">
+              <span><strong>Sauvegardes</strong><small>Odoo.sh : 7 quotidiennes + 4 hebdomadaires + 3 mensuelles. Forgia : fréquence, rétention et destinations hors site au choix.</small></span>
+              <span class="verdict verdict-forgia">Forgia +</span>
+            </div>
+            <div class="row-item">
+              <span><strong>Staging</strong><small>Odoo.sh : payants et supprimés après un mois. Forgia : illimités et persistants.</small></span>
+              <span class="verdict verdict-forgia">Forgia +</span>
+            </div>
+            <div class="row-item">
+              <span><strong>Outils de développement</strong><small>Odoo.sh : éditeur et profiler aussi en production, SSH par collaborateur. Forgia : JupyterLab sur développement et staging, SSH root, journal des requêtes lentes.</small></span>
+              <span class="verdict verdict-odoosh">Odoo.sh +</span>
+            </div>
+            <div class="row-item">
+              <span><strong>API de la plateforme</strong><small>Odoo.sh : aucune. Forgia : REST et WebSocket, avec jeton.</small></span>
+              <span class="verdict verdict-forgia">Forgia +</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONESTY -->
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Honnêteté</span>
+          <h2>Ce que Forgia fait, et ce qu'elle ne fait pas.</h2>
+        </div>
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></div>
+            <h3>Ce qu'elle fait</h3>
+            <ul class="checklist">
+              <li>Environnements et déploiements pilotés par GitHub</li>
+              <li>Sauvegardes planifiées, pré-déploiement et hors site</li>
+              <li>Rôles, vérification en deux étapes et journal des actions</li>
+              <li>Mises à jour Odoo, migrations d'essai et passage guidé en production avec retour arrière automatique</li>
+              <li>Éditeur JupyterLab sur développement et staging et assistant du manuel facultatif</li>
+              <li>Lien public pour les clients sur développement et staging, avec expiration, limite d'ouvertures et journal</li>
+              <li>API REST, WebSocket et alertes e-mail</li>
+              <li>Manuels en quatre langues, avec aide contextuelle</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></div>
+            <h3>Ce qu'elle ne fait pas</h3>
+            <ul class="checklist minus">
+              <li>Ce n'est pas un service géré : le serveur, le domaine et le système d'exploitation restent les vôtres.</li>
+              <li>Ce n'est pas de la haute disponibilité : les instances tournent sur une seule machine et un PostgreSQL partagé ; le serveur de secours est facultatif et sa promotion manuelle.</li>
+              <li>Elle ne distribue pas les modules Enterprise : il faut un abonnement et un accès au dépôt.</li>
+              <li>Elle ne mesure pas la consommation et n'émet pas de factures.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Questions et réponses</span>
+          <h2>Avant d'installer Forgia.</h2>
+          <p>Les questions les plus fréquentes sur Odoo.sh, l'hébergement Odoo auto-hébergé, les licences, les sauvegardes et les liens de démonstration.</p>
+        </div>
+        <div class="faq reveal">
+          <details class="faq-item">
+            <summary>Forgia est-elle une alternative à Odoo.sh ?</summary>
+            <p>Oui. Forgia reprend la méthode d'Odoo.sh — un dépôt GitHub, des branches, des builds, production, staging et développement — mais tourne sur votre propre serveur avec Docker : un VPS Linux, un NAS Synology ou une machine locale. Vous ne payez aucun abonnement de plateforme : le serveur et son entretien restent les vôtres.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Combien coûte Forgia ?</summary>
+            <p>Aucun abonnement d'hébergement et aucun coût par worker ou branche de staging : vous payez seulement le serveur que vous utilisez. Avec Odoo Enterprise, la licence Odoo par utilisateur reste due ; avec Odoo Community, aucune licence n'est nécessaire.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Que faut-il pour installer Forgia ?</summary>
+            <p>Une machine Linux avec Docker et au moins 4 Go de RAM, un domaine avec un enregistrement DNS générique (ou sslip.io) et les ports 22, 80 et 443 ouverts. L'installation tient en une commande ; il existe aussi un installateur pour NAS Synology et un mode démo local sans Docker.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Forgia prend-elle en charge plusieurs versions d'Odoo et Odoo Enterprise ?</summary>
+            <p>Oui. Chaque projet choisit sa version d'Odoo (de la 16.0 à la 20.0, Community ou Enterprise) ; une branche de développement peut même utiliser une version différente de la production. Les modules Enterprise se téléchargent depuis le dépôt GitHub odoo/enterprise avec un abonnement Odoo et un jeton qui y a accès.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Comment fonctionnent les sauvegardes ?</summary>
+            <p>Chaque sauvegarde contient le dump PostgreSQL et le filestore. Vous choisissez la fréquence et la rétention, une sauvegarde pré-déploiement part avant chaque build de production et les copies partent hors site vers autant de destinations SFTP ou S3 que vous voulez. Les archives zip de sauvegarde exportées depuis Odoo.sh peuvent être importées directement.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Puis-je faire essayer Odoo à un client sans lui créer de compte ?</summary>
+            <p>Oui, avec le lien public pour les clients : un lien avec date d'expiration ouvre une branche de développement ou de staging déjà connectée comme l'utilisateur Odoo que vous choisissez. La production n'a jamais de lien public, chaque ouverture est écrite dans le journal avec l'IP du visiteur et les ouvertures sont limitées en fréquence.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Dans quelles langues Forgia est-elle disponible ?</summary>
+            <p>La console, les manuels PDF et ce site sont disponibles en italien, anglais, français et espagnol. L'aide contextuelle ouvre le manuel à la bonne page dans la langue choisie et un assistant facultatif répond aux questions en utilisant uniquement le manuel.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Forgia s'occupe-t-elle aussi de la maintenance du serveur ?</summary>
+            <p>Non. Forgia n'est pas un service géré : serveur, domaine, mises à jour du système d'exploitation et sécurité restent à la charge de votre équipe. Pour la continuité, vous pouvez ajouter un VPS de secours facultatif avec réplication en streaming de PostgreSQL et un bouton Promouvoir manuel.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="band">
+      <div class="wrap">
+        <h2>Prêt à forger votre instance ?</h2>
+        <p>Un VPS Linux avec Docker, un domaine et une commande. La console vous guide du premier projet à la première sauvegarde.</p>
+        <div class="code-wrap">
+          <pre class="code" id="homeInstall"><code><span class="c"># on the VPS</span>
+scp forgia.tar.gz root@IP-DELLA-VPS:/root/
+ssh root@IP-DELLA-VPS
+tar xzf forgia.tar.gz &amp;&amp; cd forgia-backend
+sh install-vps.sh <span class="a">tua@email.it</span></code></pre>
+          <button class="copy-btn" type="button" data-copy="#homeInstall" data-copied="Copié" data-copy-fail="Appuyez sur Ctrl+C">Copier</button>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="installation.html">Guide d'installation</a>
+          <a class="btn btn-ghost" href="../manuali/Forgia-Manuel-FR.pdf">Manuel PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Forgia — home">
+            <img src="../assets/logo.svg" alt="" width="34" height="34">
+            <span><span class="brand-name">Forgia</span><span class="brand-tag">Hébergement Odoo</span></span>
+          </a>
+          <p class="mt-2">Une alternative auto-hébergée à Odoo.sh : votre serveur, vos données, vos sauvegardes.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Produit</h4>
+          <ul>
+            <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+            <li><a href="comparaison.html">Comparaison</a></li>
+            <li><a href="installation.html">Installation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ressources</h4>
+          <ul>
+            <li><a href="../manuali/Forgia-Manuel-FR.pdf">Manuel PDF</a></li>
+            <li><a href="installation.html#api">Aperçu de l'API</a></li>
+            <li><a href="installation.html#sicurezza">Liste de sécurité</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Remarque</h4>
+          <p class="note">Forgia est un projet indépendant. Odoo est une marque déposée d'Odoo S.A. Ce site n'est pas affilié à Odoo S.A.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Forgia. <span>Construit avec Docker et Odoo.</span></p>
+        <p><span>Langues</span> · <a href="../index.html" lang="it" hreflang="it">IT</a> · <a href="../en/index.html" lang="en" hreflang="en">EN</a> · <a href="index.html" lang="fr" hreflang="fr" aria-current="true">FR</a> · <a href="../es/index.html" lang="es" hreflang="es">ES</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

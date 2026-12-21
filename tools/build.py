@@ -1,0 +1,465 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Build the Forgia website.
+
+The Italian source pages live in src/*.html. Every translatable element carries
+the Italian text plus a data-en="..." attribute; French and Spanish translations
+live in tools/i18n/fr.json and tools/i18n/es.json, keyed by the Italian text.
+
+Running this script writes the whole static site:
+
+  /                    Italian (default language)
+  /en/, /fr/, /es/     English, French, Spanish
+  sitemap.xml          all language versions with hreflang alternates
+  robots.txt           crawler rules + sitemap
+  ../../assets, manuals are copied as they are (nothing to generate)
+
+Usage:  python tools/build.py
+"""
+from __future__ import annotations
+
+import html
+import json
+import posixpath
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+ROOT = TOOLS.parent
+SRC = ROOT / "src"
+I18N = TOOLS / "i18n"
+sys.path.insert(0, str(TOOLS))
+import seo  # noqa: E402
+
+LANGS = ["it", "en", "fr", "es"]
+
+SLUGS = {
+    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html"},
+    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html"},
+    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html"},
+    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html"},
+}
+
+SRC_PAGES = {
+    "index.html": "index",
+    "funzioni.html": "funzioni",
+    "confronto.html": "confronto",
+    "installazione.html": "installazione",
+}
+
+MANUALS = {
+    "it": "Forgia-Manuale-IT.pdf",
+    "en": "Forgia-Manual-EN.pdf",
+    "es": "Forgia-Manual-ES.pdf",
+    "fr": "Forgia-Manuel-FR.pdf",
+}
+
+COPY_LABELS = {
+    "it": ("Copiato", "Premi Ctrl+C"),
+    "en": ("Copied", "Press Ctrl+C"),
+    "fr": ("Copié", "Appuyez sur Ctrl+C"),
+    "es": ("Copiado", "Pulsa Ctrl+C"),
+}
+
+LANG_ARIA = {"it": "Lingua", "en": "Language", "fr": "Langue", "es": "Idioma"}
+LANG_BADGE = {"it": "IT", "en": "EN", "fr": "FR", "es": "ES"}
+
+missing: dict[str, set[str]] = {"fr": set(), "es": set()}
+
+
+def out_rel(page: str, lang: str) -> str:
+    folder = "" if lang == "it" else lang + "/"
+    return folder + SLUGS[lang][page]
+
+
+def page_url(page: str, lang: str) -> str:
+    base = "/" if lang == "it" else "/" + lang + "/"
+    if page == "index":
+        return seo.SITE + base
+    return seo.SITE + base + SLUGS[lang][page]
+
+
+def rel_href(from_lang: str, from_page: str, to_lang: str, to_page: str, anchor: str = "") -> str:
+    from_dir = posixpath.dirname(out_rel(from_page, from_lang)) or "."
+    rel = posixpath.relpath(out_rel(to_page, to_lang), from_dir)
+    return rel + (("#" + anchor) if anchor else "")
+
+
+def esc_text(value: str) -> str:
+    """Escape a plain translation for insertion as element content."""
+    value = re.sub(r"&(?![a-zA-Z#][a-zA-Z0-9]*;)", "&amp;", value)
+    return value
+
+
+def esc_attr(value: str) -> str:
+    return (
+        value.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+    )
+
+
+def translate_element(it_text: str, en_text: str, lang: str) -> str:
+    if lang == "it":
+        return it_text
+    if lang == "en":
+        return en_text
+    table = I18N_TABLES[lang]
+    if it_text not in table:
+        missing[lang].add(it_text)
+        return it_text
+    return esc_text(table[it_text])
+
+
+def translate_attr(base: str, en_value: str, lang: str) -> str:
+    if lang == "it":
+        return base
+    if lang == "en":
+        return en_value
+    table = I18N_TABLES[lang]
+    if base not in table:
+        missing[lang].add(base)
+        return base
+    return esc_attr(table[base])
+
+
+I18N_TABLES = {lang: json.loads((I18N / f"{lang}.json").read_text(encoding="utf-8")) for lang in ("fr", "es")}
+
+TEXT_RE = re.compile(r'<([a-zA-Z][a-zA-Z0-9]*)\b([^<>]*?\sdata-en="([^"]*)"[^<>]*?)>(.*?)</\1>', re.S)
+ATTR_RE = re.compile(r'\sdata-en-(content|placeholder|aria-label|title)="([^"]*)"')
+TAG_RE = re.compile(r"<[a-zA-Z][^<>]*>")
+HREF_RE = re.compile(r'\b(href|src)="([^"]*)"')
+
+
+def translate_texts(s: str, lang: str) -> str:
+    def repl(m: re.Match) -> str:
+        tag, attrs, en_text, inner = m.group(1), m.group(2), m.group(3), m.group(4)
+        if "<" in inner or ">" in inner:
+            raise SystemExit(f"data-en element <{tag}> contains markup: {inner[:80]!r}")
+        it_text = inner.strip()
+        if not it_text:
+            raise SystemExit(f"data-en element <{tag}> has no Italian text ({en_text[:50]!r})")
+        out = translate_element(it_text, en_text, lang)
+        attrs = re.sub(r'\sdata-en="[^"]*"', "", attrs)
+        return f"<{tag}{attrs}>{out}</{tag}>"
+
+    return TEXT_RE.sub(repl, s)
+
+
+def translate_attributes(s: str, lang: str) -> str:
+    def repl(m: re.Match) -> str:
+        tag = m.group(0)
+        if "data-en-" not in tag:
+            return tag
+        for am in ATTR_RE.finditer(tag):
+            name, en_value = am.group(1), am.group(2)
+            bm = re.search(r'(\s' + re.escape(name) + r'=")([^"]*)(")', tag)
+            if not bm:
+                raise SystemExit(f"data-en-{name} without matching {name} in: {tag[:120]}")
+            value = translate_attr(bm.group(2), en_value, lang)
+            tag = tag[: bm.start()] + bm.group(1) + value + bm.group(3) + tag[bm.end():]
+        tag = re.sub(r'\sdata-en-(?:content|placeholder|aria-label|title)="[^"]*"', "", tag)
+        return tag
+
+    return TAG_RE.sub(repl, s)
+
+
+def rewrite_url(url: str, lang: str) -> str:
+    if not url or url.startswith(("#", "http://", "https://", "mailto:", "tel:", "//", "data:")):
+        return url
+    prefix = "" if lang == "it" else "../"
+    base, sep, anchor = url.partition("#")
+    if base.startswith("__MANUAL__:"):
+        man = base.split(":", 1)[1]
+        return prefix + "manuali/" + MANUALS[man] + (("#" + anchor) if sep else "")
+    if base in SRC_PAGES:
+        target = SRC_PAGES[base]
+        return SLUGS[lang][target] + (("#" + anchor) if sep else "")
+    if base.startswith("assets/"):
+        return prefix + base
+    if base.startswith("manuali/"):
+        return prefix + "manuali/" + MANUALS[lang] + (("#" + anchor) if sep else "")
+    return url
+
+
+def rewrite_links(s: str, lang: str) -> str:
+    # manual cards: each links to its own language manual
+    def manual_tag(m: re.Match) -> str:
+        tag, man = m.group(1), m.group(2)
+        tag = re.sub(r'\bhref="[^"]*"', 'href="__MANUAL__:' + man + '"', tag, count=1)
+        tag = re.sub(r'\sdata-manual="[^"]*"', "", tag)
+        return tag
+
+    s = re.sub(r'(<a\b[^<>]*\sdata-manual="(it|en|es|fr)"[^<>]*>)', manual_tag, s)
+
+    def repl(m: re.Match) -> str:
+        attr, url = m.group(1), m.group(2)
+        return f'{attr}="{rewrite_url(url, lang)}"'
+
+    return HREF_RE.sub(repl, s)
+
+
+def lang_switch(page: str, lang: str) -> str:
+    items = []
+    for code in LANGS:
+        href = rel_href(lang, page, code, page)
+        active = code == lang
+        cls = " is-active" if active else ""
+        current = ' aria-current="true"' if active else ""
+        items.append(
+            f'<a class="lang-btn{cls}" href="{href}" lang="{code}" hreflang="{code}"{current}>{LANG_BADGE[code]}</a>'
+        )
+    return (
+        f'<div class="lang-switch" role="group" aria-label="{LANG_ARIA[lang]}">\n'
+        + "\n".join("          " + i for i in items)
+        + "\n        </div>"
+    )
+
+
+def footer_lang_links(page: str, lang: str) -> str:
+    out = []
+    for code in LANGS:
+        href = rel_href(lang, page, code, page)
+        current = ' aria-current="true"' if code == lang else ""
+        out.append(f'<a href="{href}" lang="{code}" hreflang="{code}"{current}>{LANG_BADGE[code]}</a>')
+    return " · ".join(out)
+
+
+def json_ld_script(obj: dict) -> str:
+    data = json.dumps(obj, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return '<script type="application/ld+json">\n' + data + "\n  </script>"
+
+
+def strip_tags(fragment: str) -> str:
+    text = re.sub(r"<[^>]+>", "", fragment)
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def extract_faq(page_html: str) -> list[dict]:
+    faq = []
+    for m in re.finditer(
+        r'<details class="faq-item">\s*<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>\s*</details>',
+        page_html,
+        re.S,
+    ):
+        faq.append({"q": strip_tags(m.group(1)), "a": strip_tags(m.group(2))})
+    return faq
+
+
+def seo_block(page: str, lang: str) -> str:
+    meta = seo.META[lang]
+    pm = meta["pages"][page]
+    canonical = page_url(page, lang)
+    lines = []
+    lines.append(f'  <link rel="canonical" href="{canonical}">')
+    for code in LANGS:
+        lines.append(f'  <link rel="alternate" hreflang="{code}" href="{page_url(page, code)}">')
+    lines.append(f'  <link rel="alternate" hreflang="x-default" href="{page_url(page, "it")}">')
+    lines.append(f'  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">')
+    lines.append(f'  <meta name="author" content="Forgia">')
+    lines.append(f'  <meta name="keywords" content="{esc_attr(pm["keywords"])}">')
+    lines.append(f'  <meta property="og:site_name" content="Forgia">')
+    lines.append(f'  <meta property="og:type" content="website">')
+    lines.append(f'  <meta property="og:locale" content="{seo.OG_LOCALES[lang]}">')
+    for code in LANGS:
+        if code != lang:
+            lines.append(f'  <meta property="og:locale:alternate" content="{seo.OG_LOCALES[code]}">')
+    lines.append(f'  <meta property="og:title" content="{esc_attr(pm["title"])}">')
+    lines.append(f'  <meta property="og:description" content="{esc_attr(pm["description"])}">')
+    lines.append(f'  <meta property="og:url" content="{canonical}">')
+    lines.append(f'  <meta property="og:image" content="{seo.OG_IMAGE}">')
+    lines.append(f'  <meta property="og:image:width" content="1200">')
+    lines.append(f'  <meta property="og:image:height" content="630">')
+    lines.append(f'  <meta property="og:image:alt" content="{esc_attr(meta["tagline"])}">')
+    lines.append(f'  <meta name="twitter:card" content="summary_large_image">')
+    lines.append(f'  <meta name="twitter:title" content="{esc_attr(pm["title"])}">')
+    lines.append(f'  <meta name="twitter:description" content="{esc_attr(pm["description"])}">')
+    lines.append(f'  <meta name="twitter:image" content="{seo.OG_IMAGE}">')
+
+    website = {
+        "@type": "WebSite",
+        "@id": seo.SITE + "/#website",
+        "name": "Forgia",
+        "url": seo.SITE + "/",
+        "inLanguage": lang,
+        "description": seo.META[lang]["pages"]["index"]["description"],
+    }
+    website_full = {"@context": "https://schema.org", **website}
+    lines.append("  " + json_ld_script(website_full).replace("\n", "\n  "))
+
+    if page == "index":
+        app = {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "@id": seo.SITE + "/#software",
+            "name": "Forgia",
+            "alternateName": "Forgia — hosting gestito per Odoo",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Odoo hosting platform",
+            "operatingSystem": meta["operating_system"],
+            "url": canonical,
+            "description": pm["description"],
+            "inLanguage": lang,
+            "isAccessibleForFree": True,
+            "featureList": meta["features"],
+            "isPartOf": {"@id": website["@id"]},
+        }
+        lines.append("  " + json_ld_script(app).replace("\n", "\n  "))
+    else:
+        web_page = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": canonical + "#webpage",
+            "url": canonical,
+            "name": pm["title"],
+            "description": pm["description"],
+            "inLanguage": lang,
+            "isPartOf": {"@id": website["@id"]},
+            "breadcrumb": {"@id": canonical + "#breadcrumb"},
+            "about": {"@id": seo.SITE + "/#software"},
+        }
+        lines.append("  " + json_ld_script(web_page).replace("\n", "\n  "))
+        crumbs = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "@id": canonical + "#breadcrumb",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": meta["home_name"], "item": page_url("index", lang)},
+                {"@type": "ListItem", "position": 2, "name": pm["nav"], "item": canonical},
+            ],
+        }
+        lines.append("  " + json_ld_script(crumbs).replace("\n", "\n  "))
+    return "\n".join(lines)
+
+
+def add_faq_ld(page_html: str, lang: str) -> str:
+    faq = extract_faq(page_html)
+    if not faq:
+        return page_html
+    obj = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": lang,
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": item["q"],
+                "acceptedAnswer": {"@type": "Answer", "text": item["a"]},
+            }
+            for item in faq
+        ],
+    }
+    return page_html.replace("</head>", "  " + json_ld_script(obj).replace("\n", "\n  ") + "\n</head>", 1)
+
+
+def build_page(page: str, lang: str) -> str:
+    source = (SRC / (page + ".html")).read_text(encoding="utf-8")
+    s = source
+
+    # html language
+    s = s.replace('<html lang="it" data-lang="it">', f'<html lang="{lang}">', 1)
+    if '<html lang="' + lang + '">' not in s:
+        raise SystemExit(f"missing <html> tag in {page}")
+
+    # copy buttons
+    copied, fail = COPY_LABELS[lang]
+    s = s.replace(
+        'data-copied-it="Copiato" data-copied-en="Copied"',
+        f'data-copied="{copied}" data-copy-fail="{fail}"',
+    )
+
+    # translations: attributes first, then element contents
+    s = translate_attributes(s, lang)
+    s = translate_texts(s, lang)
+
+    # remove any leftover data-en attributes
+    s = re.sub(r'\sdata-en="[^"]*"', "", s)
+    if "data-en" in s:
+        for m in re.finditer(r".{0,60}data-en.{0,60}", s):
+            print("leftover data-en:", m.group(0)[:140])
+
+    # links
+    s = rewrite_links(s, lang)
+
+    # placeholders
+    pm = seo.META[lang]["pages"][page]
+    s = re.sub(r"<title>.*?</title>", lambda _: f"<title>{esc_text(pm['title'])}</title>", s, count=1, flags=re.S)
+    s = re.sub(
+        r'<meta name="description" content="[^"]*">',
+        lambda _: f'<meta name="description" content="{esc_attr(pm["description"])}">',
+        s,
+        count=1,
+    )
+    s = s.replace("<!--LANGSWITCH-->", lang_switch(page, lang))
+    s = s.replace("<!--LANGLINKS-->", footer_lang_links(page, lang))
+    s = s.replace("<!--SEO-->", seo_block(page, lang))
+    if page == "index":
+        s = add_faq_ld(s, lang)
+    return s
+
+
+def write(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def build_sitemap() -> str:
+    today = date.today().isoformat()
+    out = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ]
+    for page in ["index", "funzioni", "confronto", "installazione"]:
+        for lang in LANGS:
+            out.append("  <url>")
+            out.append(f"    <loc>{page_url(page, lang)}</loc>")
+            out.append(f"    <lastmod>{today}</lastmod>")
+            out.append(f"    <changefreq>{'weekly' if page == 'index' else 'monthly'}</changefreq>")
+            out.append(f"    <priority>{'1.0' if page == 'index' else '0.8'}</priority>")
+            for code in LANGS:
+                out.append(f'    <xhtml:link rel="alternate" hreflang="{code}" href="{page_url(page, code)}"/>')
+            out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url(page, "it")}"/>')
+            out.append("  </url>")
+    out.append("</urlset>")
+    out.append("")
+    return "\n".join(out)
+
+
+def build_robots() -> str:
+    return (
+        "User-agent: *\n"
+        "Allow: /\n"
+        "\n"
+        f"Sitemap: {seo.SITE}/sitemap.xml\n"
+    )
+
+
+def main() -> int:
+    written = []
+    for page in SRC_PAGES.values():
+        for lang in LANGS:
+            out = build_page(page, lang)
+            write(ROOT / out_rel(page, lang), out)
+            written.append(out_rel(page, lang))
+    write(ROOT / "sitemap.xml", build_sitemap())
+    write(ROOT / "robots.txt", build_robots())
+
+    if any(missing.values()):
+        for lang, items in missing.items():
+            if items:
+                print(f"MISSING {lang} translations ({len(items)}):")
+                for item in sorted(items):
+                    print("  -", item[:160])
+        return 1
+
+    print(f"Built {len(written)} pages + sitemap.xml + robots.txt")
+    for w in written:
+        print("  ", w)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

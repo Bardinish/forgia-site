@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="it" data-lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forgia vs Odoo.sh — confronto delle funzionalità</title>
+  <meta name="description" content="Confronto tra Forgia e Odoo.sh: infrastruttura, costi, backup, ambienti, strumenti di sviluppo, monitoraggio, aggiornamenti, alta affidabilità, ruoli e API.">
+  <!--SEO-->
+  <meta name="theme-color" content="#ff4a1c">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Forgia — home">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span><span class="brand-name">Forgia</span><span class="brand-tag" data-en="Odoo hosting">Hosting per Odoo</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigazione" data-en-aria-label="Navigation">
+        <a href="index.html" data-en="Home">Home</a>
+        <a href="funzioni.html" data-en="Features">Funzioni</a>
+        <a href="confronto.html" aria-current="page" data-en="Comparison">Confronto</a>
+        <a href="installazione.html" data-en="Get started">Installazione</a>
+      </nav>
+      <div class="nav-right">
+        <!--LANGSWITCH-->
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Apri il menu" data-en-aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumb"><a href="index.html" data-en="Home">Home</a><span>/</span><span data-en="Comparison">Confronto</span></div>
+        <span class="kicker">Forgia vs Odoo.sh</span>
+        <h1 data-en="Same workflow. Different ownership.">Stesso flusso di lavoro. Diversa proprietà.</h1>
+        <p data-en="Odoo.sh is the official managed platform: zero infrastructure, many built-in developer tools. Forgia reproduces its branch-and-build model on a server you control. Here is the honest, feature-by-feature comparison.">Odoo.sh è la piattaforma gestita ufficiale: zero infrastruttura, molti strumenti di sviluppo integrati. Forgia riproduce il suo modello a branch e build su un server che controlli tu. Ecco il confronto onesto, funzione per funzione.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="table-wrap reveal">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th data-en="Area">Aspetto</th>
+                <th>Odoo.sh</th>
+                <th>Forgia</th>
+                <th data-en="Bottom line">In sintesi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-en="Infrastructure and data">Infrastruttura e dati</td>
+                <td data-en="Managed cloud on Google Cloud; the region is chosen at creation and cannot be changed.">Cloud gestito su Google Cloud; la regione si sceglie alla creazione e non si cambia.</td>
+                <td data-en="Your own server with Docker: Linux VPS, Synology NAS or a local machine.">Il tuo server con Docker: VPS Linux, NAS Synology o macchina locale.</td>
+                <td><span class="verdict verdict-dipende" data-en="It depends">Dipende</span></td>
+              </tr>
+              <tr>
+                <td data-en="Cost">Costo</td>
+                <td data-en="Odoo licence per user plus usage-based hosting: workers, storage, extra staging, dedicated server.">Licenza Odoo per utente più hosting a consumo: worker, storage, staging extra, server dedicato.</td>
+                <td data-en="No hosting fee: you only pay for the server. The Enterprise licence per user still applies; Community needs no licence.">Nessun canone di hosting: paghi solo il server. La licenza Enterprise per utente resta dovuta; con Community nessuna licenza.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Backups">Backup</td>
+                <td data-en="Daily production backups: 7 daily, 4 weekly, 3 monthly on 3 servers. Manual backups last 3 days, at most 5 a day. Staging manual only, development never.">Produzione giornaliera: 7 giornalieri, 4 settimanali, 3 mensili su 3 server. Manuali 3 giorni, max 5 al giorno. Staging solo manuale, sviluppo mai.</td>
+                <td data-en="Your own frequency and retention, a pre-deploy backup before every production build, manual backups never deleted, copies to several SFTP/S3 targets, automatic staging backups too.">Frequenza e retention a scelta, pre-deploy prima di ogni build di produzione, manuali mai cancellati, copie su più destinazioni SFTP/S3, backup automatici anche dello staging.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Environments and deploys">Ambienti e deploy</td>
+                <td data-en="Production, neutralized staging, development with demo data and tests. Extra staging is paid; staging databases are deleted after one month, development after about 3 days.">Produzione, staging neutralizzato, sviluppo con demo e test. Staging extra a pagamento; database di staging cancellati dopo un mese, di sviluppo dopo circa 3 giorni.</td>
+                <td data-en="The same three environments, unlimited free staging, persistent databases, and per-branch choice between a fresh database, a kept one or a neutralized production copy.">Stessi tre ambienti, staging illimitati e gratuiti, database persistenti, e per ogni branch la scelta tra database nuovo, mantenuto o copia neutralizzata della produzione.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="GitHub integration">Integrazione GitHub</td>
+                <td data-en="Deploy key and webhook created by the platform, verification of both, build results on commits, private submodules through a deploy key.">Deploy key e webhook creati dalla piattaforma, verifica di entrambi, esito delle build sui commit, sottomoduli privati con deploy key.</td>
+                <td data-en="Signed webhook with a secret, check, ping and one-click fix from the console, build results on commits, private submodules through the project token.">Webhook firmato con secret, verifica, ping e correzione in un clic dalla console, esito delle build sui commit, sottomoduli privati con il token del progetto.</td>
+                <td><span class="verdict verdict-pari" data-en="Tie">Pari</span></td>
+              </tr>
+              <tr>
+                <td data-en="Developer tools">Strumenti di sviluppo</td>
+                <td data-en="Online editor with terminals, Python and Odoo consoles, Jupyter, on production too; profiler; multi-tab interactive web shell; SSH per collaborator.">Editor online con terminali, console Python e Odoo, Jupyter, anche in produzione; profiler; shell web interattiva multi-scheda; SSH per collaboratore.</td>
+                <td data-en="Root SSH to the server; one-command shell in the container; JupyterLab online editor on development and staging, with an interactive terminal and notebooks with the Odoo shell; slow-query log and live logs. No editor on production, no profiler.">SSH root al server; shell nel container un comando alla volta; editor online JupyterLab su sviluppo e staging, con terminale interattivo e notebook con la shell di Odoo; log delle query lente e log in diretta. Nessun editor in produzione, nessun profiler.</td>
+                <td><span class="verdict verdict-odoosh" data-en="Odoo.sh +">Odoo.sh +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Monitoring">Monitoraggio</td>
+                <td data-en="Detailed memory, CPU and storage, HTTP requests, concurrency, response times, incoming and outgoing email.">Memoria, CPU e storage dettagliati, richieste HTTP, concorrenza, tempi di risposta, email in entrata e in uscita.</td>
+                <td data-en="CPU and memory per branch and for the server: per minute for 35 days, hourly for 400. Top consumers and slow queries. No HTTP or email metrics.">CPU e memoria per branch e per il server: al minuto per 35 giorni, orarie per 400. Top consumatori e query lente. Niente metriche HTTP o email.</td>
+                <td><span class="verdict verdict-odoosh" data-en="Odoo.sh +">Odoo.sh +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Core updates">Aggiornamenti core</td>
+                <td data-en="Automatic every week for Odoo, Enterprise and themes, production included; extra passes for urgent security fixes.">Automatici ogni settimana su Odoo, Enterprise e temi, produzione compresa; passaggi straordinari per sicurezza urgente.</td>
+                <td data-en="Manual or scheduled per version, with a choice of what to rebuild and a changelog. Production is never rebuilt automatically.">Manuali o pianificati per versione, con scelta di cosa ricostruire e changelog. La produzione non viene mai ricostruita in automatico.</td>
+                <td><span class="verdict verdict-dipende" data-en="It depends">Dipende</span></td>
+              </tr>
+              <tr>
+                <td data-en="Version migration">Migrazione di versione</td>
+                <td data-en="Upgrade tab: production and staging migration with Odoo's service, on the day you choose.">Scheda Upgrade: migrazione di produzione e staging con il servizio Odoo, nel giorno scelto.</td>
+                <td data-en="Test the production migration on a development branch with Odoo's service and download the report; then a guided switch of production to the tested version, with the site stopped, the migration rerun on the latest data and automatic rollback.">Prova la migrazione della produzione su un branch di sviluppo con il servizio Odoo e scarica il rapporto; poi passaggio guidato della produzione alla versione provata, con sito fermo, migrazione rifatta sui dati più recenti e ritorno indietro automatico.</td>
+                <td><span class="verdict verdict-pari" data-en="Tie">Pari</span></td>
+              </tr>
+              <tr>
+                <td data-en="Enterprise modules">Moduli Enterprise</td>
+                <td data-en="Enterprise sources provided and updated by the platform; the licence is not included in hosting.">Sorgenti Enterprise forniti e aggiornati dalla piattaforma; la licenza non è inclusa nell'hosting.</td>
+                <td data-en="Downloaded from the odoo/enterprise GitHub repository with a token that can access it; an Odoo subscription is required.">Scaricati dal repository GitHub odoo/enterprise con un token che vi ha accesso; serve un abbonamento Odoo.</td>
+                <td><span class="verdict verdict-odoosh" data-en="Odoo.sh +">Odoo.sh +</span></td>
+              </tr>
+              <tr>
+                <td data-en="High availability">Alta affidabilità</td>
+                <td data-en="Replicated storage, backups on 3 servers, 24/7 monitoring, servers managed by Odoo.">Storage replicato, backup su 3 server, monitoraggio 24/7, server gestiti da Odoo.</td>
+                <td data-en="Optional standby on a second VPS: streaming replication, file copies, Promote button. Promotion and DNS changes are manual.">Riserva opzionale su una seconda VPS: replica streaming, copia dei file, pulsante Promuovi. Promozione e cambio DNS manuali.</td>
+                <td><span class="verdict verdict-odoosh" data-en="Odoo.sh +">Odoo.sh +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Access and roles">Accesso e ruoli</td>
+                <td data-en="GitHub accounts only; Admin, Tester and Developer per project; only Admins see settings and audit.">Solo account GitHub; Admin, Tester e Developer per progetto; solo gli Admin vedono impostazioni e audit.</td>
+                <td data-en="Local users with TOTP, optional GitHub login, emergency token; the same roles plus a global admin; one-year audit log.">Utenti locali con TOTP, accesso GitHub facoltativo, token di emergenza; gli stessi ruoli più un Admin globale; registro di un anno.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Audit and API">Audit e API</td>
+                <td data-en="Audit log for Admins and web-shell log. No platform API.">Registro di audit per gli Admin e log della webshell. Nessuna API della piattaforma.</td>
+                <td data-en="Audit of sign-ins, commands and actions for one year. Full REST API and WebSocket.">Registro di accessi, comandi e azioni per un anno. API REST completa e WebSocket.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Alerts">Avvisi</td>
+                <td data-en="Email to project Admins, for example an expiring revision or an IP change.">Email agli Admin del progetto, per esempio revisione in scadenza o cambio di IP.</td>
+                <td data-en="Configurable SMTP alerts on failed builds, backups, off-site copies and updates; events, recipients and language of your choice.">Email SMTP configurabili su build, backup, copie fuori sede e aggiornamenti falliti; eventi, destinatari e lingua a scelta.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Language and help">Lingua e help</td>
+                <td data-en="English interface; documentation on the website.">Interfaccia in inglese; documentazione sul sito.</td>
+                <td data-en="Console in Italian, English, Spanish and French; contextual help that opens the PDF manual at the right page.">Console in italiano, inglese, spagnolo e francese; help contestuale che apre il manuale PDF alla pagina giusta.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Manual assistant">Assistente del manuale</td>
+                <td data-en="No built-in assistant: documentation and FAQ on the website.">Nessun assistente integrato: documentazione e FAQ sul sito.</td>
+                <td data-en="In-console assistant that answers only from the Forgia manual, in the console language, citing the sections. Model of your choice: Claude, ChatGPT, Gemini, DeepSeek, OpenRouter, OpenCode, any OpenAI-compatible service or a local Ollama. Needs a provider key; off without one.">Assistente nella console che risponde solo dal manuale di Forgia, nella lingua della console, citando le sezioni. Modello a scelta: Claude, ChatGPT, Gemini, DeepSeek, OpenRouter, OpenCode, qualsiasi servizio compatibile OpenAI o un Ollama locale. Serve la chiave di un fornitore; senza, è spento.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Public access and demo links">Accesso pubblico e link demo</td>
+                <td data-en="Allow public access setting: visitors can open development builds and their logs.">Impostazione Allow public access: i visitatori possono aprire le build di sviluppo e i loro log.</td>
+                <td data-en="Public demo link for customers on development and staging: opens Odoo as the database user you choose, with expiry (1 to 90 days or none), rate limits and every opening in the audit log. Production never has a public link, and build logs stay private.">Link pubblico per i clienti su sviluppo e staging: apre Odoo come l'utente del database che scegli, con scadenza (da 1 a 90 giorni o nessuna), limite di aperture e ogni accesso nel registro. La produzione non ha mai un link pubblico e i log delle build restano privati.</td>
+                <td><span class="verdict verdict-pari" data-en="Tie">Pari</span></td>
+              </tr>
+              <tr>
+                <td data-en="Extensions and system">Estensioni e sistema</td>
+                <td data-en="PostgreSQL extensions are not supported; system packages cannot be installed.">Estensioni PostgreSQL non supportate; pacchetti di sistema non installabili.</td>
+                <td data-en="Your own PostgreSQL, extensions possible (for example pgvector); root access and custom images.">Postgres tuo, estensioni possibili (per esempio pgvector); accesso root e immagini personalizzate.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+              <tr>
+                <td data-en="Version life cycle">Ciclo di vita versioni</td>
+                <td data-en="After three and a half years the subscription costs 25% more; after six years the version is retired and databases are blocked.">Dopo tre anni e mezzo l'abbonamento costa il 25% in più; dopo sei anni la versione è dismessa e i database vengono bloccati.</td>
+                <td data-en="No imposed deadline: keep the version you want, at your own risk.">Nessun blocco imposto: tieni la versione che vuoi, a tuo rischio.</td>
+                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note mt-2" data-en="On mobile, scroll the table horizontally. Verdicts are a summary; read both columns for the details.">Su mobile la tabella scorre in orizzontale. I verdetti sono una sintesi: leggi entrambe le colonne per i dettagli.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></div>
+            <h3 data-en="Where Forgia wins">Dove Forgia vince</h3>
+            <ul class="checklist">
+              <li data-en="Data sovereignty and root access: everything stays on your server.">Sovranità dei dati e accesso root: tutto resta sul tuo server.</li>
+              <li data-en="Predictable cost: no fee per worker, storage or staging branch.">Costo prevedibile: nessun costo per worker, storage o branch di staging.</li>
+              <li data-en="Backup policy: manual backups never expire, off-site copies to multiple targets, staging included.">Politica di backup: i manuali non scadono, copie fuori sede su più destinazioni, staging compreso.</li>
+              <li data-en="Platform API and one-year audit log.">API della piattaforma e registro delle azioni di un anno.</li>
+              <li data-en="No forced version retirement; PostgreSQL extensions and custom images are allowed.">Nessun blocco imposto delle versioni; estensioni PostgreSQL e immagini personalizzate possibili.</li>
+              <li data-en="Four console languages with contextual PDF help and an optional manual assistant.">Quattro lingue nella console con help PDF contestuale e assistente del manuale facoltativo.</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg></div>
+            <h3 data-en="Where Odoo.sh wins">Dove Odoo.sh vince</h3>
+            <ul class="checklist">
+              <li data-en="Zero infrastructure: no server, OS, Docker or DNS to maintain.">Zero infrastruttura: niente server, sistema operativo, Docker o DNS da mantenere.</li>
+              <li data-en="Online editor on production too, profiler, interactive multi-tab shell and SSH for every collaborator.">Editor online anche in produzione, profiler, shell interattiva multi-scheda e SSH per ogni collaboratore.</li>
+              <li data-en="Deeper monitoring: storage, HTTP traffic, response times and email metrics.">Monitoraggio più profondo: storage, traffico HTTP, tempi di risposta e metriche email.</li>
+              <li data-en="Managed high availability, 24/7 monitoring and backups on three servers.">Alta affidabilità gestita, monitoraggio 24/7 e backup su tre server.</li>
+              <li data-en="Automatic weekly core updates, production included.">Aggiornamenti core automatici ogni settimana, produzione compresa.</li>
+              <li data-en="Enterprise sources and subscription management included in the platform.">Sorgenti Enterprise e gestione dell'abbonamento incluse nella piattaforma.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="kicker" data-en="In numbers">In numeri</span>
+          <h2 data-en="A complete platform, on one server.">Una piattaforma completa, su un server.</h2>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><b>3</b><span data-en="environments: production, staging, development">ambienti: produzione, staging, sviluppo</span></div>
+          <div class="stat"><b>4</b><span data-en="console languages, each with its own PDF manual">lingue nella console, ognuna con il suo manuale PDF</span></div>
+          <div class="stat"><b>∞</b><span data-en="staging branches, with no extra fee">branch di staging, senza costi aggiuntivi</span></div>
+          <div class="stat"><b>1</b><span data-en="REST API with WebSocket channels">API REST con canali WebSocket</span></div>
+        </div>
+        <div class="callout mt-3 reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <p><span data-en="Sources: Odoo.sh 20.0 documentation (Getting started, Branches, Builds, Settings, Online editor, Advanced topics) and Odoo.sh pricing/FAQ, checked in December 2026; Forgia source code and manuals. Odoo.sh features and prices can change.">Fonti: documentazione Odoo.sh 20.0 (Getting started, Branches, Builds, Settings, Online editor, Advanced topics) e prezzi/FAQ di Odoo.sh, verificati a dicembre 2026; codice e manuali di Forgia. Funzioni e prezzi di Odoo.sh possono cambiare.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2 data-en="Choose control, or choose zero maintenance.">Scegli il controllo, o scegli zero manutenzione.</h2>
+        <p data-en="Forgia is for teams that know how to run Docker and Odoo and want their data, backups and API on their own terms. Odoo.sh remains the shortest path to a fully managed platform.">Forgia è per team che sanno amministrare Docker e Odoo e vogliono dati, backup e API alle proprie condizioni. Odoo.sh resta la strada più breve verso una piattaforma completamente gestita.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="installazione.html" data-en="Get started with Forgia">Inizia con Forgia</a>
+          <a class="btn btn-ghost" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Forgia — home">
+            <img src="assets/logo.svg" alt="" width="34" height="34">
+            <span><span class="brand-name">Forgia</span><span class="brand-tag" data-en="Odoo hosting">Hosting per Odoo</span></span>
+          </a>
+          <p class="mt-2" data-en="A self-hosted alternative to Odoo.sh: your server, your data, your backups.">Un'alternativa self-hosted a Odoo.sh: il tuo server, i tuoi dati, i tuoi backup.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Product">Prodotto</h4>
+          <ul>
+            <li><a href="funzioni.html" data-en="Features">Funzioni</a></li>
+            <li><a href="confronto.html" data-en="Comparison">Confronto</a></li>
+            <li><a href="installazione.html" data-en="Get started">Installazione</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Resources">Risorse</h4>
+          <ul>
+            <li><a href="manuali/Forgia-Manuale-IT.pdf" data-en="PDF manual">Manuale PDF</a></li>
+            <li><a href="installazione.html#api" data-en="API overview">Panoramica API</a></li>
+            <li><a href="installazione.html#sicurezza" data-en="Security checklist">Checklist di sicurezza</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Note">Nota</h4>
+          <p class="note" data-en="Forgia is an independent project. Odoo is a registered trademark of Odoo S.A. This site is not affiliated with Odoo S.A.">Forgia è un progetto indipendente. Odoo è un marchio registrato di Odoo S.A. Questo sito non è affiliato a Odoo S.A.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Forgia. <span data-en="Built with Docker and Odoo.">Costruito con Docker e Odoo.</span></p>
+        <p><span data-en="Languages">Lingue</span> · <!--LANGLINKS--></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

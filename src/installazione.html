@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="it" data-lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Installazione — Forgia</title>
+  <meta name="description" content="Installa Forgia su una VPS Linux, su un NAS Synology o in locale. Requisiti, primo progetto, webhook GitHub, API e checklist di sicurezza.">
+  <!--SEO-->
+  <meta name="theme-color" content="#ff4a1c">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Forgia — home">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span><span class="brand-name">Forgia</span><span class="brand-tag" data-en="Odoo hosting">Hosting per Odoo</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigazione" data-en-aria-label="Navigation">
+        <a href="index.html" data-en="Home">Home</a>
+        <a href="funzioni.html" data-en="Features">Funzioni</a>
+        <a href="confronto.html" data-en="Comparison">Confronto</a>
+        <a href="installazione.html" aria-current="page" data-en="Get started">Installazione</a>
+      </nav>
+      <div class="nav-right">
+        <!--LANGSWITCH-->
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Apri il menu" data-en-aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumb"><a href="index.html" data-en="Home">Home</a><span>/</span><span data-en="Get started">Installazione</span></div>
+        <span class="kicker" data-en="Get started">Installazione</span>
+        <h1 data-en="From zero to your first build.">Da zero alla prima build.</h1>
+        <p data-en="A Linux machine with Docker, a domain and one command. The console then guides you through projects, branches, backups and users.">Una macchina Linux con Docker, un dominio e un comando. Poi la console ti guida tra progetti, branch, backup e utenti.</p>
+      </div>
+    </section>
+
+    <!-- REQUIREMENTS -->
+    <section class="section" id="requisiti">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker" data-en="Before you start">Prima di iniziare</span>
+          <h2 data-en="What you need.">Cosa serve.</h2>
+        </div>
+        <div class="grid grid-4">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+            <h3 data-en="A server">Un server</h3>
+            <p data-en="Linux with Docker, at least 4 GB of RAM for a few instances. A VPS, a Synology NAS or a local machine.">Linux con Docker, almeno 4 GB di RAM per qualche istanza. Una VPS, un NAS Synology o una macchina locale.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg></div>
+            <h3 data-en="A domain">Un dominio</h3>
+            <p data-en="A wildcard DNS record pointing to the server. Without a domain, sslip.io gives you valid HTTPS based on the IP.">Un record DNS jolly che punta al server. Senza dominio, sslip.io ti dà HTTPS valido usando l'IP.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.5v9"/><path d="M18 9.5c0 5-6 3.5-6 7.5"/></svg></div>
+            <h3 data-en="A GitHub repository">Un repository GitHub</h3>
+            <p data-en="Your Odoo modules, public or private. For private repositories, a fine-grained token with Contents read and write. No repository yet? Forgia can create it for the project, with the production branch and webhook already set up.">I tuoi moduli Odoo, pubblici o privati. Per i repository privati, un token fine-grained con Contents read and write. Non ce l'hai ancora? Forgia può crearlo insieme al progetto, con branch di produzione e webhook già pronti.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3 data-en="Open ports">Porte aperte</h3>
+            <p data-en="22 for SSH, 80 and 443 for Traefik and Let's Encrypt. On a NAS, DSM keeps 80 and 443 and Forgia uses 8000 and 8080.">22 per SSH, 80 e 443 per Traefik e Let's Encrypt. Su NAS, DSM tiene 80 e 443 e Forgia usa 8000 e 8080.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section class="section section-alt" id="installa">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker" data-en="Installation">Installazione</span>
+          <h2 data-en="Choose your path.">Scegli il tuo percorso.</h2>
+        </div>
+
+        <div class="tabs reveal" data-tabs role="tablist" aria-label="Installazione" data-en-aria-label="Installation">
+          <button class="tab-btn is-active" type="button" data-tab="vps" role="tab" aria-selected="true">VPS</button>
+          <button class="tab-btn" type="button" data-tab="manuale" role="tab" aria-selected="false" data-en="Manual">Manuale</button>
+          <button class="tab-btn" type="button" data-tab="nas" role="tab" aria-selected="false">NAS</button>
+          <button class="tab-btn" type="button" data-tab="demo" role="tab" aria-selected="false" data-en="Local demo">Demo locale</button>
+        </div>
+
+        <div class="tab-panel reveal" data-panel="vps">
+          <p data-en="On a Linux VPS with a public IP and ports 22, 80 and 443 open, from your computer:">Su una VPS Linux con IP pubblico e le porte 22, 80 e 443 aperte, dal tuo computer:</p>
+          <div class="code-wrap">
+            <pre class="code" id="codeVps"><code><span class="c"># copy the archive and run the installer</span>
+scp forgia.tar.gz root@IP-DELLA-VPS:/root/
+ssh root@IP-DELLA-VPS
+tar xzf forgia.tar.gz &amp;&amp; cd forgia-backend
+sh install-vps.sh <span class="a">tua@email.it</span>
+
+<span class="c"># with your own domain (create the wildcard DNS record first)</span>
+sh install-vps.sh <span class="a">tua@email.it</span> <span class="g">odoo.tuodominio.it</span></code></pre>
+            <button class="copy-btn" type="button" data-copy="#codeVps" data-copied-it="Copiato" data-copied-en="Copied" data-en="Copy">Copia</button>
+          </div>
+          <p class="note" data-en="Without a domain, the installer uses your-ip.sslip.io with a valid HTTPS certificate. At the end it prints the console address and the admin token.">Senza dominio, l'installer usa il-tuo-ip.sslip.io con certificato HTTPS valido. Alla fine stampa l'indirizzo della console e il token amministratore.</p>
+        </div>
+
+        <div class="tab-panel" data-panel="manuale" hidden>
+          <p data-en="On any Linux server with Docker and a domain, create the folders, edit the settings and start the stack:">Su qualsiasi server Linux con Docker e un dominio, crea le cartelle, modifica le impostazioni e avvia lo stack:</p>
+          <div class="code-wrap">
+            <pre class="code" id="codeManual"><code><span class="c"># DNS: a wildcard record *.odoo.tuodominio.it -> your server IP</span>
+sudo mkdir -p /srv/forgia/backups
+cp .env.example .env      <span class="c"># set token, domain, password, email</span>
+docker compose up -d --build</code></pre>
+            <button class="copy-btn" type="button" data-copy="#codeManual" data-copied-it="Copiato" data-copied-en="Copied" data-en="Copy">Copia</button>
+          </div>
+          <p data-en="The console and API answer on https://console.odoo.tuodominio.it. Sign in with FORGIA_API_TOKEN. Traefik obtains the HTTPS certificates from Let's Encrypt.">La console e l'API rispondono su https://console.odoo.tuodominio.it. Accedi con FORGIA_API_TOKEN. Traefik ottiene i certificati HTTPS da Let's Encrypt.</p>
+          <p class="note" data-en="For a local test without HTTPS, set FORGIA_BASE_DOMAIN=forgia.localhost and leave FORGIA_CERT_RESOLVER empty, then add docker-compose.local.yml.">Per una prova locale senza HTTPS, imposta FORGIA_BASE_DOMAIN=forgia.localhost e lascia vuoto FORGIA_CERT_RESOLVER, poi aggiungi docker-compose.local.yml.</p>
+        </div>
+
+        <div class="tab-panel" data-panel="nas" hidden>
+          <p data-en="Synology with Container Manager, an x86_64 or arm64 processor and at least 4 GB of RAM. Ports 80 and 443 stay with DSM: Forgia uses 8000 for the console and 8080 for Odoo instances.">Synology con Container Manager, processore x86_64 o arm64 e almeno 4 GB di RAM. Le porte 80 e 443 restano a DSM: Forgia usa la 8000 per la console e la 8080 per le istanze Odoo.</p>
+          <div class="code-wrap">
+            <pre class="code" id="codeNas"><code><span class="c"># upload forgia.tar.gz to the docker shared folder first</span>
+ssh tuoutente@IP-DEL-NAS
+cd /volume1/docker &amp;&amp; tar xzf forgia.tar.gz &amp;&amp; cd forgia-backend
+sudo sh install-nas.sh</code></pre>
+            <button class="copy-btn" type="button" data-copy="#codeNas" data-copied-it="Copiato" data-copied-en="Copied" data-en="Copy">Copia</button>
+          </div>
+          <p data-en="The script checks the NAS, creates a .env with random token and password, builds the containers and prints the console address.">Lo script controlla il NAS, crea un .env con token e password casuali, costruisce i container e stampa l'indirizzo della console.</p>
+          <div class="callout mt-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+            <p data-en="GitHub cannot reach a NAS at home, so a push does not start a build by itself. After a push, press Rebuild in the console. Some routers block public names that point to private IPs: add sslip.io to the DNS rebinding exceptions.">GitHub non può raggiungere un NAS in casa, quindi un push non avvia la build da solo. Dopo un push premi Ricostruisci nella console. Alcuni router bloccano i nomi pubblici che puntano a IP privati: aggiungi sslip.io alle eccezioni di DNS rebinding.</p>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="demo" hidden>
+          <p data-en="The simulated mode fakes containers and databases. It is meant to explore the interface or test the API, not for real data.">La modalità simulata finge container e database. Serve per esplorare l'interfaccia o provare le API, non per dati veri.</p>
+          <div class="code-wrap">
+            <pre class="code" id="codeDemo"><code>pip install -r requirements-dev.txt
+
+FORGIA_RUNTIME=fake \
+FORGIA_API_TOKEN=prova \
+FORGIA_DATA_DIR=./data \
+FORGIA_CERT_RESOLVER= \
+  uvicorn app.main:app --reload</code></pre>
+            <button class="copy-btn" type="button" data-copy="#codeDemo" data-copied-it="Copiato" data-copied-en="Copied" data-en="Copy">Copia</button>
+          </div>
+          <p data-en="Open http://localhost:8000 with token prova; the API documentation is at http://localhost:8000/docs. Run the test suite with pytest -q.">Apri http://localhost:8000 con il token prova; la documentazione delle API è su http://localhost:8000/docs. I test si lanciano con pytest -q.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIRST PROJECT -->
+    <section class="section" id="primo-progetto">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker" data-en="First project">Primo progetto</span>
+          <h2 data-en="Create it, connect GitHub, deploy.">Crealo, collega GitHub, deploya.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <h2 data-en="Create the project">Crea il progetto</h2>
+            <p data-en="The production build starts immediately on the main branch. The response contains the webhook secret. If the repository does not exist yet, add &quot;create_repo&quot;: true (or tick Crea il repository su GitHub in the console): Forgia creates it with a first commit, the production branch and the push webhook.">La build di produzione parte subito sul branch main. La risposta contiene il webhook secret. Se il repository non esiste ancora, aggiungi "create_repo": true (oppure spunta Crea il repository su GitHub nella console): Forgia lo crea con un primo commit, il branch di produzione e il webhook dei push.</p>
+            <div class="code-wrap">
+              <pre class="code" id="codeProject"><code>TOKEN=il-tuo-token
+API=https://console.odoo.tuodominio.it/api
+
+curl -X POST $API/projects \
+  -H <span class="a">"Authorization: Bearer $TOKEN"</span> \
+  -H <span class="a">"Content-Type: application/json"</span> \
+  -d <span class="g">'{"name":"acme-erp",
+       "repo":"acme/odoo-addons",
+       "odoo_version":"18.0",
+       "git_token":"ghp_...",
+       "create_repo":true}'</span></code></pre>
+              <button class="copy-btn" type="button" data-copy="#codeProject" data-copied-it="Copiato" data-copied-en="Copied" data-en="Copy">Copia</button>
+            </div>
+          </div>
+          <div class="step reveal">
+            <h2 data-en="Add the GitHub webhook">Aggiungi il webhook GitHub</h2>
+            <p data-en="In the repository: Settings → Webhooks → Add webhook.">Nel repository: Settings → Webhooks → Add webhook.</p>
+            <ul class="checklist">
+              <li><strong>Payload URL:</strong> <code>https://console.odoo.tuodominio.it/api/webhooks/github</code></li>
+              <li><strong>Content type:</strong> <code>application/json</code></li>
+              <li><strong>Secret:</strong> <span data-en="the webhook_secret returned by the API">il webhook_secret restituito dall'API</span></li>
+              <li><strong data-en="Events:">Eventi:</strong> <span data-en="push only">solo push</span></li>
+            </ul>
+            <p class="note" data-en="The token needs Contents read and write for private repositories and merges, and optionally Commit statuses read and write to show build results on GitHub. Webhooks read and write lets Forgia verify and fix the hook.">Il token richiede Contents read and write per repository privati e merge, e facoltativamente Commit statuses read and write per mostrare l'esito delle build su GitHub. Webhooks read and write permette a Forgia di verificare e correggere il webhook.</p>
+          </div>
+          <div class="step reveal">
+            <h2 data-en="Push and watch">Push e osserva</h2>
+            <p data-en="From now on every push starts a build. Its status appears on the commit, and the log streams live in the console. To bring a branch into production, use the merge action or git merge.">Da questo momento ogni push avvia una build. Lo stato compare sul commit e il log scorre in diretta nella console. Per portare un branch in produzione usa l'azione di merge o git merge.</p>
+            <div class="code-wrap">
+              <pre class="code" id="codeCheck"><code><span class="c"># check the project webhook from the API</span>
+curl $API/projects/1/webhook \
+  -H <span class="a">"Authorization: Bearer $TOKEN"</span>
+
+<span class="c"># rebuild a branch</span>
+curl -X POST $API/branches/1/builds \
+  -H <span class="a">"Authorization: Bearer $TOKEN"</span></code></pre>
+              <button class="copy-btn" type="button" data-copy="#codeCheck" data-copied-it="Copiato" data-copied-en="Copied" data-en="Copy">Copia</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY -->
+    <section class="section section-alt" id="sicurezza">
+      <div class="wrap">
+        <div class="split">
+          <div class="split-text reveal">
+            <span class="kicker" data-en="Security">Sicurezza</span>
+            <h2 data-en="Before you put real data in.">Prima di metterci dati veri.</h2>
+            <p data-en="Forgia is meant to be administered by someone who knows Docker and Odoo. The API can reach the Docker socket: treat its token like the root password of the server.">Forgia è pensata per essere amministrata da chi sa usare Docker e Odoo. L'API arriva al socket Docker: tratta il suo token come la password di root del server.</p>
+            <ul class="checklist">
+              <li data-en="Use a long token, keep the API behind HTTPS and restrict source IPs if you can.">Usa un token lungo, tieni l'API dietro HTTPS e limita gli IP di origine se puoi.</li>
+              <li data-en="Create real users with two-step verification and the minimum role.">Crea utenti veri con verifica in due passaggi e il ruolo minimo.</li>
+              <li data-en="Add at least one off-site backup destination, then test a restore.">Aggiungi almeno una destinazione di backup fuori sede, poi prova un ripristino.</li>
+              <li data-en="Configure SMTP alerts for failed builds, backups and off-site copies.">Configura gli avvisi SMTP per build, backup e copie fuori sede falliti.</li>
+              <li data-en="Watch disk space and backup retention; the console has dedicated pages.">Controlla spazio su disco e retention dei backup; la console ha pagine dedicate.</li>
+              <li data-en="If you need continuity, pair a standby VPS and test the promotion.">Se ti serve continuità, collega una VPS di riserva e prova la promozione.</li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <div class="panel-head">
+              <h3 data-en="Go-live checklist">Checklist di go-live</h3>
+              <span class="panel-sub">HTTPS · TOTP · backup</span>
+            </div>
+            <div class="row-list">
+              <div class="row-item"><span><strong data-en="HTTPS certificate">Certificato HTTPS</strong><small data-en="Let's Encrypt or private CA">Let's Encrypt o CA privata</small></span><span class="tag tag-teal" data-en="Ready">Pronto</span></div>
+              <div class="row-item"><span><strong data-en="Admin token">Token admin</strong><small data-en="long, stored in a password manager">lungo, in un password manager</small></span><span class="tag tag-teal" data-en="Ready">Pronto</span></div>
+              <div class="row-item"><span><strong data-en="Users and roles">Utenti e ruoli</strong><small data-en="TOTP enabled, least privilege">TOTP attivo, privilegio minimo</small></span><span class="tag tag-teal" data-en="Ready">Pronto</span></div>
+              <div class="row-item"><span><strong data-en="Off-site backup">Backup fuori sede</strong><small data-en="SFTP or S3, tested restore">SFTP o S3, ripristino provato</small></span><span class="tag tag-teal" data-en="Ready">Pronto</span></div>
+              <div class="row-item"><span><strong data-en="Email alerts">Avvisi email</strong><small data-en="SMTP and recipients">SMTP e destinatari</small></span><span class="tag tag-teal" data-en="Ready">Pronto</span></div>
+              <div class="row-item"><span><strong data-en="Standby">Riserva</strong><small data-en="optional, promotion tested">facoltativa, promozione provata</small></span><span class="tag" data-en="Optional">Facoltativa</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- API -->
+    <section class="section" id="api">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker" data-en="API">API</span>
+          <h2 data-en="A few endpoints to start with.">Qualche endpoint per iniziare.</h2>
+          <p data-en="Every call uses Authorization: Bearer TOKEN. The interactive OpenAPI documentation is at /docs on the console.">Ogni chiamata usa Authorization: Bearer TOKEN. La documentazione OpenAPI interattiva è su /docs della console.</p>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="compare compare-compact">
+            <thead>
+              <tr>
+                <th data-en="Method">Metodo</th>
+                <th data-en="Path">Percorso</th>
+                <th data-en="What it does">Cosa fa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>GET · POST</td><td><code>/api/projects</code></td><td data-en="List and create projects; with create_repo Forgia also creates the GitHub repository">Elenca e crea progetti; con create_repo Forgia crea anche il repository GitHub</td></tr>
+              <tr><td>POST</td><td><code>/api/projects/{id}/branches</code></td><td data-en="Create a development or staging branch">Crea un branch di sviluppo o staging</td></tr>
+              <tr><td>POST</td><td><code>/api/branches/{id}/builds</code></td><td data-en="Rebuild a branch">Ricostruisce un branch</td></tr>
+              <tr><td>POST</td><td><code>/api/branches/{id}/merge</code></td><td data-en="Merge into production and deploy">Merge in produzione e deploy</td></tr>
+              <tr><td>GET · POST</td><td><code>/api/projects/{id}/backups</code></td><td data-en="List and create backups">Elenca e crea backup</td></tr>
+              <tr><td>POST</td><td><code>/api/backups/{id}/restore</code></td><td data-en="Restore a backup, even on another branch">Ripristina un backup, anche su un altro branch</td></tr>
+              <tr><td>POST</td><td><code>/api/branches/{id}/connect</code></td><td data-en="Get a one-minute Connect link">Ottieni un link Apri valido un minuto</td></tr>
+              <tr><td>POST</td><td><code>/api/branches/{id}/connect/warm</code></td><td data-en="Prepare the Odoo session in the background so Apri is instant">Prepara in sottofondo la sessione di Odoo, così Apri è immediato</td></tr>
+              <tr><td>GET · PUT</td><td><code>/api/branches/{id}/public</code></td><td data-en="Public demo link for customers: status, activation, Odoo user, expiry, new link">Link pubblico per i clienti: stato, attivazione, utente di Odoo, scadenza, nuovo link</td></tr>
+              <tr><td>WS</td><td><code>/api/ws/builds/{id}?token=</code></td><td data-en="Live build log">Log della build in diretta</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANUALS -->
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker" data-en="Manuals">Manuali</span>
+          <h2 data-en="The full documentation, in PDF.">La documentazione completa, in PDF.</h2>
+          <p data-en="Installation, projects and branches, builds and logs, backups, monitoring, security, standby and the complete API reference. Four PDF manuals, one per language: Italian, English, Spanish and French.">Installazione, progetti e branch, build e log, backup, monitoraggio, sicurezza, riserva e riferimento completo delle API. Quattro manuali PDF, uno per lingua: italiano, inglese, spagnolo e francese.</p>
+        </div>
+        <div class="grid grid-2">
+          <a class="card reveal" href="manuali/Forgia-Manuale-IT.pdf" data-manual="it">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 7h8M8 11h6"/></svg></div>
+            <h3 data-en="Italian manual">Manuale in italiano</h3>
+            <p data-en="63 pages: from installation to the API reference, with screenshots and troubleshooting.">63 pagine: dall'installazione al riferimento API, con schermate e risoluzione dei problemi.</p>
+            <span class="btn btn-ghost btn-sm mt-2" data-en="Open the PDF">Apri il PDF</span>
+          </a>
+          <a class="card reveal" href="manuali/Forgia-Manual-EN.pdf" data-manual="en">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 7h8M8 11h6"/></svg></div>
+            <h3 data-en="English manual">Manuale in inglese</h3>
+            <p data-en="63 pages: the same content in English, for international teams.">63 pagine: lo stesso contenuto in inglese, per team internazionali.</p>
+            <span class="btn btn-ghost btn-sm mt-2" data-en="Open the PDF">Apri il PDF</span>
+          </a>
+          <a class="card reveal" href="manuali/Forgia-Manual-ES.pdf" data-manual="es">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 7h8M8 11h6"/></svg></div>
+            <h3 data-en="Spanish manual">Manuale in spagnolo</h3>
+            <p data-en="66 pages: the complete manual in Spanish.">66 pagine: il manuale completo in spagnolo.</p>
+            <span class="btn btn-ghost btn-sm mt-2" data-en="Open the PDF">Apri il PDF</span>
+          </a>
+          <a class="card reveal" href="manuali/Forgia-Manuel-FR.pdf" data-manual="fr">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 7h8M8 11h6"/></svg></div>
+            <h3 data-en="French manual">Manuale in francese</h3>
+            <p data-en="67 pages: the complete manual in French.">67 pagine: il manuale completo in francese.</p>
+            <span class="btn btn-ghost btn-sm mt-2" data-en="Open the PDF">Apri il PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2 data-en="One server. Your Odoo. Your rules.">Un server. Il tuo Odoo. Le tue regole.</h2>
+        <p data-en="Install Forgia, create the first project and let the console guide you. If you are still deciding, read the comparison with Odoo.sh first.">Installa Forgia, crea il primo progetto e lascia che la console ti guidi. Se stai ancora decidendo, leggi prima il confronto con Odoo.sh.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
+          <a class="btn btn-ghost" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Forgia — home">
+            <img src="assets/logo.svg" alt="" width="34" height="34">
+            <span><span class="brand-name">Forgia</span><span class="brand-tag" data-en="Odoo hosting">Hosting per Odoo</span></span>
+          </a>
+          <p class="mt-2" data-en="A self-hosted alternative to Odoo.sh: your server, your data, your backups.">Un'alternativa self-hosted a Odoo.sh: il tuo server, i tuoi dati, i tuoi backup.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Product">Prodotto</h4>
+          <ul>
+            <li><a href="funzioni.html" data-en="Features">Funzioni</a></li>
+            <li><a href="confronto.html" data-en="Comparison">Confronto</a></li>
+            <li><a href="installazione.html" data-en="Get started">Installazione</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Resources">Risorse</h4>
+          <ul>
+            <li><a href="manuali/Forgia-Manuale-IT.pdf" data-en="PDF manual">Manuale PDF</a></li>
+            <li><a href="installazione.html#api" data-en="API overview">Panoramica API</a></li>
+            <li><a href="installazione.html#sicurezza" data-en="Security checklist">Checklist di sicurezza</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Note">Nota</h4>
+          <p class="note" data-en="Forgia is an independent project. Odoo is a registered trademark of Odoo S.A. This site is not affiliated with Odoo S.A.">Forgia è un progetto indipendente. Odoo è un marchio registrato di Odoo S.A. Questo sito non è affiliato a Odoo S.A.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Forgia. <span data-en="Built with Docker and Odoo.">Costruito con Docker e Odoo.</span></p>
+        <p><span data-en="Languages">Lingue</span> · <!--LANGLINKS--></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,24 +1,60 @@
 # Sito Forgia
 
-Sito vetrina statico di Forgia: quattro pagine, bilingue italiano/inglese, senza dipendenze esterne né build step. Si apre direttamente dal disco (`index.html`) oppure si pubblica su qualsiasi hosting statico.
+Sito vetrina statico di Forgia: quattro pagine, disponibili in italiano, inglese, francese e spagnolo, senza dipendenze esterne né build a runtime. Le pagine generate si aprono direttamente dal disco (`index.html`) oppure si pubblicano su qualsiasi hosting statico.
 
 ## Struttura
 
 ```
 forgia-site/
-├── index.html           Home (IT/EN)
-├── CNAME                Dominio personalizzato GitHub Pages (forgiash.com)
-├── funzioni.html        Funzioni, con dettagli tecnici
-├── confronto.html       Confronto Forgia vs Odoo.sh
-├── installazione.html   Requisiti, installazione, primo progetto, API, manuali
+├── index.html, funzioni.html, confronto.html, installazione.html   Italiano (lingua predefinita)
+├── en/    index.html, features.html, comparison.html, install.html
+├── fr/    index.html, fonctionnalites.html, comparaison.html, installation.html
+├── es/    index.html, funciones.html, comparacion.html, instalacion.html
+├── sitemap.xml, robots.txt        Indicizzazione (tutte le versioni linguistiche + hreflang)
+├── CNAME                          Dominio personalizzato GitHub Pages (forgiash.com)
 ├── assets/
-│   ├── logo.svg         Logo Forgia
-│   ├── style.css        Tutto lo stile (tema chiaro, accento arancio forgia)
-│   └── app.js           Cambio lingua, menu mobile, copia codice, tab, reveal
-└── manuali/
-    ├── Forgia-Manuale-IT.pdf
-    └── Forgia-Manual-EN.pdf
+│   ├── logo.svg                   Logo Forgia
+│   ├── og-image.png               Immagine di anteprima social (1200×630)
+│   ├── style.css                  Tutto lo stile (tema chiaro, accento arancio forgia)
+│   └── app.js                     Menu mobile, copia codice, tab, reveal, redirect ?lang=
+├── manuali/
+│   ├── Forgia-Manuale-IT.pdf      Italiano, 63 pagine
+│   ├── Forgia-Manual-EN.pdf       Inglese, 63 pagine
+│   ├── Forgia-Manual-ES.pdf       Spagnolo, 66 pagine
+│   └── Forgia-Manuel-FR.pdf       Francese, 67 pagine
+├── src/                           Sorgenti italiani modificabili (con data-en="...")
+└── tools/
+    ├── build.py                   Genera le 16 pagine + sitemap.xml + robots.txt
+    ├── seo.py                     Titoli, descrizioni, parole chiave, dati strutturati
+    ├── i18n/fr.json, es.json      Traduzioni francese e spagnolo (chiave = testo italiano)
+    └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
+
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice sono **generati** da `tools/build.py`: non modificarli a mano.
+
+## Modificare i contenuti
+
+1. Modifica la pagina italiana in `src/*.html`.
+   - Il testo italiano è il contenuto dell'elemento.
+   - Aggiungi o aggiorna `data-en="..."` con la traduzione inglese.
+   - Per attributi tradotti: `data-en-content`, `data-en-placeholder`, `data-en-aria-label`, `data-en-title`.
+   - Il testo traducibile deve stare in un elemento *senza tag interni* (es. `<p data-en="...">...</p>`, `<li data-en="...">...</li>`).
+2. Per francese e spagnolo aggiungi la stessa frase italiana come chiave in `tools/i18n/fr.json` e `tools/i18n/es.json`. Se manca una traduzione il build lo segnala e non scrive nulla di parziale.
+3. Rigenera:
+
+```sh
+python tools/build.py
+```
+
+Il segnale di errore è l'elenco `MISSING fr/es translations`: copia la frase italiana in `src/`, aggiungila ai due JSON e rilancia.
+
+### Elementi speciali nei sorgenti
+
+- `<!--SEO-->`: viene sostituito con canonical, link `hreflang` (it, en, fr, es, x-default), meta keywords/robots, Open Graph, Twitter Card e dati strutturati JSON-LD.
+- `<!--LANGSWITCH-->`: selettore lingua IT · EN · FR · ES nell'intestazione, con link alla stessa pagina nelle altre lingue.
+- `<!--LANGLINKS-->`: link alle versioni linguistiche nel piè di pagina.
+- `data-manual="it|en|es|fr"` su un `<a>`: il link viene puntato al PDF di quella lingua (`href="manuali/..."` viene normalizzato); senza `data-manual`, un link generico a `manuali/Forgia-Manuale-IT.pdf` punta al manuale della lingua corrente.
+- I link interni si scrivono con i nomi italiani (`index.html`, `funzioni.html`, `confronto.html`, `installazione.html`): il build li converte nello slug della lingua (`features.html`, `fonctionnalites.html`, `funciones.html`, ...).
 
 ## Anteprima in locale
 
@@ -37,23 +73,36 @@ DNS del dominio (gestito su Cloudflare): record `A` di `@` verso `185.199.108.15
 
 La copia precedente in `Bardinish/forgia-site` resta come archivio, senza dominio personalizzato.
 
-In alternativa carica l'intera cartella `forgia-site/` su Netlify, Cloudflare Pages, un bucket S3 o qualsiasi web server (Nginx, Apache, IIS). Non servono riscritture di URL né configurazioni particolari: i link sono relativi.
+In alternativa carica l'intera cartella su Netlify, Cloudflare Pages, un bucket S3 o qualsiasi web server (Nginx, Apache, IIS): i link sono relativi e il sito non richiede riscritture di URL.
 
-## Come funziona il bilinguismo
+## URL e lingue
 
-- Ogni elemento traducibile ha `data-en="..."`; il testo italiano è quello scritto nell'HTML.
-- Attributi speciali: `data-en-content` (meta), `data-en-placeholder`, `data-en-aria-label`, `data-en-title`, `data-en-href` (es. link al manuale PDF inglese).
-- `assets/app.js` salva gli originali in `data-it` all'avvio e applica la lingua scelta. La scelta è ricordata in `localStorage` (`forgia.lang`) e si può forzare con `?lang=it` o `?lang=en`.
-- Per aggiungere una stringa: scrivi il testo italiano nell'HTML e aggiungi `data-en="English text"`.
+| Pagina | Italiano | English | Français | Español |
+|---|---|---|---|---|
+| Home | `/` | `/en/` | `/fr/` | `/es/` |
+| Funzioni | `/funzioni.html` | `/en/features.html` | `/fr/fonctionnalites.html` | `/es/funciones.html` |
+| Confronto | `/confronto.html` | `/en/comparison.html` | `/fr/comparaison.html` | `/es/comparacion.html` |
+| Installazione | `/installazione.html` | `/en/install.html` | `/fr/installation.html` | `/es/instalacion.html` |
+
+- Ogni pagina dichiara `<html lang="...">`, `canonical`, `hreflang` verso le altre tre lingue e `x-default` (italiano).
+- Il selettore nell'intestazione è fatto di normali link: la lingua non dipende da JavaScript né da `localStorage`.
+- I vecchi link `?lang=en` (o `fr`, `es`) vengono reindirizzati da `assets/app.js` alla pagina localizzata corrispondente tramite i link `hreflang`.
+
+## SEO
+
+- `tools/seo.py` contiene per ogni lingua e pagina: `<title>`, meta description, meta keywords, Open Graph/Twitter, `og:locale`, e i dati strutturati JSON-LD (`WebSite`, `SoftwareApplication` sulla home, `WebPage` + `BreadcrumbList` nelle altre pagine, `FAQPage` generata dalle domande della home).
+- `sitemap.xml` elenca le 16 pagine con le alternative `xhtml:link`; `robots.txt` punta alla sitemap.
+- Dopo un aggiornamento: invia la sitemap in Google Search Console (<https://search.google.com/search-console>) per la proprietà `forgiash.com` e controlla la sezione "Pagine" / "Sitemap".
 
 ## Manutenzione dei contenuti
 
-- I dati del confronto con Odoo.sh derivano dalla documentazione Odoo.sh 20.0 e dal README/manuale di Forgia (dicembre 2026). Se Odoo.sh cambia prezzi o funzioni, aggiorna la tabella in `confronto.html`.
-- I manuali PDF in `manuali/` sono copie di `c:\odoo\forgia\docs\Forgia-Manuale-IT.pdf` e `Forgia-Manual-EN.pdf`: se rigeneri i manuali, ricopia i PDF qui.
-- Se cambi logo o colori, modifica `assets/logo.svg` e le variabili in cima a `assets/style.css`.
+- I dati del confronto con Odoo.sh derivano dalla documentazione Odoo.sh 20.0 e dal README/manuale di Forgia (dicembre 2026). Se Odoo.sh cambia prezzi o funzioni, aggiorna la tabella in `src/confronto.html`.
+- I manuali PDF in `manuali/` sono copie di `c:\odoo\forgia\docs\Forgia-Manuale-IT.pdf`, `Forgia-Manual-EN.pdf`, `Forgia-Manual-ES.pdf`, `Forgia-Manuel-FR.pdf`: se rigeneri i manuali, ricopia i quattro PDF qui e aggiorna i conteggi pagine nelle schede in `src/installazione.html` (63, 63, 66, 67).
+- Se cambi logo o colori, modifica `assets/logo.svg` e le variabili in cima a `assets/style.css`; per l'immagine social rilancia `python tools/make_og.py`.
+- Se aggiungi una sezione con un nuovo `id`, gli altri linguaggi la ereditano automaticamente (gli `id` restano in italiano in tutte le lingue).
 
 ## Accessibilità e prestazioni
 
-- Skip link, focus visibile, attributi ARIA su menu e tab, rispetto di `prefers-reduced-motion`.
-- Fallback senza JavaScript per le animazioni di ingresso (`<noscript>`), menu e tab restano utilizzabili.
+- Skip link, focus visibile, attributi ARIA su menu e tab, FAQ in `<details>` native, rispetto di `prefers-reduced-motion`.
+- Fallback senza JavaScript per le animazioni di ingresso (`<noscript>`), menu e tab restano utilizzabili; il cambio lingua funziona anche senza JavaScript.
 - Nessuna libreria, nessun font remoto, nessuna richiesta di rete: le uniche risorse esterne sono i link ai PDF.

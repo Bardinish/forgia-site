@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features — Forgia: GitHub deploys, backups, staging and API for Odoo</title>
+  <meta name="description" content="Every Forgia feature: deploys from GitHub, backup and restore, monitoring, security, Odoo updates, standby server, public demo link for customers, JupyterLab editor, manual assistant and API.">
+    <link rel="canonical" href="https://forgiash.com/en/features.html">
+  <link rel="alternate" hreflang="it" href="https://forgiash.com/funzioni.html">
+  <link rel="alternate" hreflang="en" href="https://forgiash.com/en/features.html">
+  <link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/fonctionnalites.html">
+  <link rel="alternate" hreflang="es" href="https://forgiash.com/es/funciones.html">
+  <link rel="alternate" hreflang="x-default" href="https://forgiash.com/funzioni.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Forgia">
+  <meta name="keywords" content="Forgia features, Odoo deploy GitHub, GitHub webhook Odoo, Odoo backup, Odoo restore, Odoo monitoring, Odoo security, Odoo updates, Odoo.sh features, JupyterLab Odoo editor, Odoo manual assistant, public demo link, Odoo standby server, Odoo API, Forgia console themes">
+  <meta property="og:site_name" content="Forgia">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:title" content="Features — Forgia: GitHub deploys, backups, staging and API for Odoo">
+  <meta property="og:description" content="Every Forgia feature: deploys from GitHub, backup and restore, monitoring, security, Odoo updates, standby server, public demo link for customers, JupyterLab editor, manual assistant and API.">
+  <meta property="og:url" content="https://forgiash.com/en/features.html">
+  <meta property="og:image" content="https://forgiash.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Self-hosted Odoo hosting · Odoo.sh alternative">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Features — Forgia: GitHub deploys, backups, staging and API for Odoo">
+  <meta name="twitter:description" content="Every Forgia feature: deploys from GitHub, backup and restore, monitoring, security, Odoo updates, standby server, public demo link for customers, JupyterLab editor, manual assistant and API.">
+  <meta name="twitter:image" content="https://forgiash.com/assets/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://forgiash.com/#website",
+    "name": "Forgia",
+    "url": "https://forgiash.com/",
+    "inLanguage": "en",
+    "description": "Forgia is the self-hosted alternative to Odoo.sh: Odoo instances in Docker connected to GitHub, production, staging and development, backups, public demo links and a REST API. On your own server or NAS."
+  }
+    </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://forgiash.com/en/features.html#webpage",
+    "url": "https://forgiash.com/en/features.html",
+    "name": "Features — Forgia: GitHub deploys, backups, staging and API for Odoo",
+    "description": "Every Forgia feature: deploys from GitHub, backup and restore, monitoring, security, Odoo updates, standby server, public demo link for customers, JupyterLab editor, manual assistant and API.",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    },
+    "breadcrumb": {
+      "@id": "https://forgiash.com/en/features.html#breadcrumb"
+    },
+    "about": {
+      "@id": "https://forgiash.com/#software"
+    }
+  }
+    </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://forgiash.com/en/features.html#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://forgiash.com/en/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Features",
+        "item": "https://forgiash.com/en/features.html"
+      }
+    ]
+  }
+    </script>
+  <meta name="theme-color" content="#ff4a1c">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Forgia — home">
+        <img src="../assets/logo.svg" alt="" width="34" height="34">
+        <span><span class="brand-name">Forgia</span><span class="brand-tag">Odoo hosting</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation">
+        <a href="index.html">Home</a>
+        <a href="features.html" aria-current="page">Features</a>
+        <a href="comparison.html">Comparison</a>
+        <a href="install.html">Get started</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a class="lang-btn" href="../funzioni.html" lang="it" hreflang="it">IT</a>
+          <a class="lang-btn is-active" href="features.html" lang="en" hreflang="en" aria-current="true">EN</a>
+          <a class="lang-btn" href="../fr/fonctionnalites.html" lang="fr" hreflang="fr">FR</a>
+          <a class="lang-btn" href="../es/funciones.html" lang="es" hreflang="es">ES</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Features</span></div>
+        <span class="kicker">Features</span>
+        <h1>Everything you need, from commit to backup.</h1>
+        <p>Forgia is not just a deploy button: it is the whole life cycle of an Odoo instance. Here is what it does, in detail.</p>
+      </div>
+    </section>
+
+    <!-- DEPLOY -->
+    <section class="section" id="deploy">
+      <div class="wrap">
+        <div class="split">
+          <div class="split-text reveal">
+            <span class="kicker">Deploy and environments</span>
+            <h2>One push, one build, one instance.</h2>
+            <p>Forgia listens to GitHub with a signed webhook, checks out the exact revision and rebuilds only what changed. New branches become development branches automatically; merging into production starts the deploy.</p>
+            <ul class="checklist">
+              <li>HMAC SHA-256 signed webhook, one secret per project</li>
+              <li>New pushed branch creates a development branch</li>
+              <li>Build result written on the GitHub commit, with a link to the log</li>
+              <li>Webhook check, ping and one-click fix from the console</li>
+              <li>Merge into production through the API or GitHub</li>
+              <li>Private Git submodules using the project token</li>
+              <li>Repository created by Forgia when it does not exist yet: first commit, production branch and push webhook ready</li>
+            </ul>
+          </div>
+          <div class="panel panel-dark reveal">
+            <div class="panel-head">
+              <h3>Build #128 · main</h3>
+              <span class="panel-sub">8f3c1a2</span>
+            </div>
+            <div class="console-body" style="padding:0">
+              <div class="console-log" style="margin-top:0;padding-top:0;border-top:0"><span class="dim">14:01:58</span> <b>push</b> acme/odoo-addons · main
+<span class="dim">14:02:00</span> <span>webhook signature verified</span>
+<span class="dim">14:02:03</span> <b>clone</b> <span class="dim">--recurse-submodules</span>
+<span class="dim">14:02:11</span> <span>requirements.txt: no changes</span>
+<span class="dim">14:02:19</span> <span>pre-deploy backup completed</span>
+<span class="dim">14:02:44</span> <span>modules touched: acme_sale, acme_report</span>
+<span class="dim">14:03:02</span> <b>-u</b> acme_sale,acme_report
+<span class="dim">14:03:38</span> <span class="ok">Odoo started — https://acme.example.it</span>
+<span class="dim">14:03:39</span> <span class="ok">commit status: success</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACKUP -->
+    <section class="section section-alt" id="backup">
+      <div class="wrap">
+        <div class="split reverse">
+          <div class="split-text reveal">
+            <span class="kicker">Backup and restore</span>
+            <h2>Backups you choose, where you want them.</h2>
+            <p>Every backup contains the database dump and the filestore. Schedule them as you like, keep a safety copy before every production deploy, and copy everything off-site to as many SFTP or S3 destinations as you need.</p>
+            <ul class="checklist">
+              <li>Schedules every 6 or 12 hours, daily or weekly; optional for staging</li>
+              <li>Pre-deploy backup before every production build, with automatic rollback</li>
+              <li>Per-project retention (14 days by default); manual backups are never deleted</li>
+              <li>Unlimited off-site destinations; one failure does not stop the others</li>
+              <li>Restore on the same branch or on another one, for example staging</li>
+              <li>Direct import of Odoo.sh backup zips, with resumable upload</li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <div class="panel-head">
+              <h3>Backups · acme-erp</h3>
+              <span class="panel-sub">last 7 days</span>
+            </div>
+            <div class="row-list">
+              <div class="row-item">
+                <span><strong>pre-deploy</strong><small>main · <span>today, 14:02</span></small></span>
+                <span class="row-meta">412 MB · <span class="tag tag-teal">SFTP ok</span></span>
+              </div>
+              <div class="row-item">
+                <span><strong>scheduled</strong><small>main · <span>today, 03:00</span></small></span>
+                <span class="row-meta">411 MB · <span class="tag tag-teal">S3 ok</span></span>
+              </div>
+              <div class="row-item">
+                <span><strong>manual</strong><small>staging · <span>yesterday, 18:20</span></small></span>
+                <span class="row-meta">398 MB · <span class="tag">kept</span></span>
+              </div>
+              <div class="row-item">
+                <span><strong>scheduled</strong><small>main · <span>yesterday, 03:00</span></small></span>
+                <span class="row-meta">410 MB · <span class="tag tag-teal">SFTP ok</span></span>
+              </div>
+              <div class="row-item">
+                <span><strong>scheduled</strong><small>main · <span>2 days ago</span></small></span>
+                <span class="row-meta">409 MB · <span class="tag tag-amber">partial</span></span>
+              </div>
+            </div>
+            <p class="note mt-2">A destination that fails is reported on the backup; the others still receive the files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MONITORING -->
+    <section class="section" id="monitoraggio">
+      <div class="wrap">
+        <div class="split">
+          <div class="split-text reveal">
+            <span class="kicker">Monitoring and diagnostics</span>
+            <h2>See what is happening, without guessing.</h2>
+            <p>CPU and memory per branch and for the whole server, a slow-query log per branch, live build logs, a shell inside the container, a JupyterLab editor on development and staging and an Email tab backed by Mailpit. Enough to understand a slow page or a failed deploy.</p>
+            <ul class="checklist">
+              <li>Per-minute samples for 35 days, hourly averages and peaks for 400 days</li>
+              <li>Top consumers: which container used the server the most</li>
+              <li>Slow queries with a per-branch threshold, search and summary</li>
+              <li>Live build log over WebSocket, and the server log on demand</li>
+              <li>One-command shell in the container, with psql ready and every command audited</li>
+              <li>JupyterLab editor on development and staging: editable code, interactive terminal with git and notebooks with the Odoo shell</li>
+              <li>Email tab on staging and development: messages caught by Mailpit, readable according to your role</li>
+              <li>System pages for disk, space, cleanup and certificates</li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <div class="panel-head">
+              <h3>CPU · acme-erp / main</h3>
+              <span class="panel-sub">last 60 minutes</span>
+            </div>
+            <div class="chart" aria-hidden="true">
+              <span style="height:24%"></span><span style="height:31%"></span><span style="height:28%"></span><span style="height:42%"></span>
+              <span style="height:38%"></span><span style="height:52%"></span><span style="height:47%"></span><span style="height:61%"></span>
+              <span style="height:55%"></span><span style="height:44%"></span><span style="height:49%"></span><span style="height:67%"></span>
+              <span style="height:58%"></span><span style="height:72%"></span><span style="height:64%"></span><span style="height:53%"></span>
+              <span style="height:46%"></span><span style="height:51%"></span><span style="height:39%"></span><span style="height:43%"></span>
+              <span style="height:34%"></span><span style="height:29%"></span><span style="height:33%"></span><span style="height:26%"></span>
+            </div>
+            <div class="chart-axis"><span>-60 min</span><span>-30 min</span><span>now</span></div>
+            <div class="chart-legend">
+              <span><i></i><span>Odoo workers</span></span>
+              <span><i class="teal"></i><span>PostgreSQL</span></span>
+              <span>peak 72% · average 45%</span>
+            </div>
+            <div class="row-list mt-3">
+              <div class="row-item">
+                <span><strong>Slow queries</strong><small>threshold 800 ms · last 24 h</small></span>
+                <span class="row-meta">3</span>
+              </div>
+              <div class="row-item">
+                <span><strong>Memory</strong><small>main · 1.4 GB / 2.0 GB</small></span>
+                <span class="row-meta">70%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY -->
+    <section class="section section-alt" id="sicurezza">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Security and access</span>
+          <h2>Real roles, a real audit log.</h2>
+          <p>The same three project roles as Odoo.sh, plus a global Forgia admin for the server, users and every project. Access is local by default: no GitHub account required.</p>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="compare compare-compact">
+            <thead>
+              <tr>
+                <th>Role</th>
+                <th>Production</th>
+                <th>Staging</th>
+                <th>Development</th>
+                <th>Settings and audit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Admin</td>
+                <td><span class="tag tag-teal">Full</span></td>
+                <td><span class="tag tag-teal">Full</span></td>
+                <td><span class="tag tag-teal">Full</span></td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td>Tester</td>
+                <td><span class="tag">No</span></td>
+                <td><span class="tag tag-teal">Full</span></td>
+                <td><span class="tag tag-teal">Full</span></td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td>Developer</td>
+                <td><span class="tag">No</span></td>
+                <td><span class="tag">No</span></td>
+                <td><span class="tag tag-teal">Full</span></td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td>Forgia admin</td>
+                <td><span class="tag tag-teal">Every project</span></td>
+                <td><span class="tag tag-teal">Every project</span></td>
+                <td><span class="tag tag-teal">Every project</span></td>
+                <td>Users, system, audit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid grid-3 mt-3">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Sign-in</h3>
+            <p>Local username and password, TOTP two-step verification, optional GitHub login and an emergency token for scripts.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 7h8M8 11h6"/></svg></div>
+            <h3>Audit log</h3>
+            <p>Sign-ins, failed attempts, shell commands, builds, backups, user changes and system actions, kept for one year.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
+            <h3>Database tools</h3>
+            <p>Adminer or pgAdmin behind the Forgia login, plus Connect and Connect as to open Odoo as the admin or any database user.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSOLE -->
+    <section class="section" id="console">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Console</span>
+          <h2>A console that fits the way you work.</h2>
+          <p>Themes, instant sign-in and demo links: three details that make everyday work on Odoo smoother.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>
+            <h3>Console themes</h3>
+            <p>Automatic, dark, light, midnight blue or azure: pick the colour theme next to the language menu. The console changes at once, without reloading, and remembers the choice in the browser; on a phone the selector is in your account, and it is also on the sign-in page.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div>
+            <h3>Instant sign-in</h3>
+            <p>Apri and Apri come… open Odoo as the database admin or as any database user. Forgia prepares the Odoo session in advance, so sign-in usually takes less than a second; if a new branch's certificate is still being issued, the console says so instead of showing a certificate error.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7L12 19"/></svg></div>
+            <h3>Public demo link for customers</h3>
+            <p>Project Admins can turn on a public link on a development or staging branch: the visitor enters Odoo as the database user you pick, with an expiry of 1, 7, 30 or 90 days (or none). A new link invalidates the previous one, every opening is logged with the visitor's IP and openings are limited to 20 every 10 minutes. Production never has a public link.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPDATES -->
+    <section class="section section-alt" id="aggiornamenti">
+      <div class="wrap">
+        <div class="split reverse">
+          <div class="split-text reveal">
+            <span class="kicker">Updates and migrations</span>
+            <h2>Update when you decide, knowing what changes.</h2>
+            <p>Odoo sources move every week. Forgia lets you choose when to align, per Odoo version, and shows what changed before rebuilding anything. Production is never rebuilt automatically: moving it to a new version is an explicit, guided action.</p>
+            <ul class="checklist">
+              <li>Manual, daily or weekly schedule, off by default</li>
+              <li>Choose Enterprise modules, the Community image, or both</li>
+              <li>Rebuild development and staging, never production</li>
+              <li>Changelog split into security, bug fixes, improvements and other, with the important ones highlighted</li>
+              <li>Pin an Odoo revision for three months on a development branch</li>
+              <li>Test a version migration with Odoo's upgrade service and download the report</li>
+              <li>Guided switch of production to the tested version: site stopped, migration rerun on the latest data, automatic rollback if something fails</li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <div class="panel-head">
+              <h3>What changed · Odoo 18.0</h3>
+              <span class="panel-sub">this week</span>
+            </div>
+            <div class="row-list">
+              <div class="row-item">
+                <span><strong>Security</strong><small>2 commits</small></span>
+                <span class="verdict verdict-forgia">Important</span>
+              </div>
+              <div class="row-item">
+                <span><strong>Bug fixes</strong><small>14 commits</small></span>
+                <span class="row-meta">14</span>
+              </div>
+              <div class="row-item">
+                <span><strong>Improvements</strong><small>6 commits</small></span>
+                <span class="row-meta">6</span>
+              </div>
+              <div class="row-item">
+                <span><strong>Other</strong><small>9 commits</small></span>
+                <span class="row-meta">9</span>
+              </div>
+            </div>
+            <div class="callout mt-3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+              <p>Security fixes arrive when you schedule an update or run it yourself: that is the price of deciding the timing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITOR & ASSISTANT -->
+    <section class="section" id="editor">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Editor and assistant</span>
+          <h2>Write code, ask the manual.</h2>
+          <p>Two extras that live in the console: a JupyterLab editor on development and staging, and an assistant that answers from the Forgia manual only.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <div class="icon icon-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></div>
+            <h3>Editor JupyterLab</h3>
+            <p>On development and staging branches: editable code, an interactive terminal with git and notebooks with the Odoo shell, plus a Restart Odoo button. Production has no online editor: changes go through Git.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/><path d="M8 11h8M8 15h5"/></svg></div>
+            <h3>Manual assistant</h3>
+            <p>Ask a question in plain language: it answers from the manual only, in the console language, and cites the sections, opening the PDF at the right page. The model is up to you — Claude, ChatGPT, Gemini, DeepSeek, OpenRouter, OpenCode, any OpenAI-compatible service or a local Ollama. Without a key it stays off.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HA -->
+    <section class="section section-alt" id="riserva">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Standby server</span>
+          <h2>A standby, when you need one.</h2>
+          <p>A second VPS, preferably in another data centre, keeps a streaming replica of PostgreSQL and a copy of the files. If the primary stops, the standby can take over.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="icon icon-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+            <h3>Streaming replication</h3>
+            <p>PostgreSQL replicates through an SSH tunnel; the database port stays closed to the internet.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg></div>
+            <h3>File copies</h3>
+            <p>Every 2 to 60 minutes rsync copies the Forgia folder, the console database and every instance filestore.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 5v5h5"/><path d="M4 13a8 8 0 0 0 14.5 4M20 19v-5h-5"/></svg></div>
+            <h3>Promote</h3>
+            <p>One button promotes PostgreSQL and restarts every instance. Then you move DNS to the new IP.</p>
+          </article>
+        </div>
+        <div class="callout mt-3 reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <p>This is not active-active high availability: it is a warm standby with a manual promotion. Use a low-TTL domain and test the failover before you need it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- API -->
+    <section class="section section-alt" id="api">
+      <div class="wrap">
+        <div class="split">
+          <div class="split-text reveal">
+            <span class="kicker">API and integrations</span>
+            <h2>The platform is an API.</h2>
+            <p>Everything the console does can be scripted: create projects and branches, start builds, merge into production, back up, restore, open Odoo, read metrics. A bearer token is enough.</p>
+            <ul class="checklist">
+              <li>REST endpoints for projects, branches, builds, backups and system</li>
+              <li>WebSocket for live build logs and one-command shell sessions</li>
+              <li>One-minute Connect links, also as another database user</li>
+              <li>Test migrations and the production upgrade can be started from the API too</li>
+              <li>Public demo link and session pre-warming are available from the API too: /branches/{id}/public and /branches/{id}/connect/warm</li>
+              <li>Machine-readable errors and OpenAPI documentation at /docs</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <div class="code-wrap">
+              <pre class="code" id="apiExample"><code><span class="c"># create a project and start its first build</span>
+curl -X POST https://console.example/api/projects \
+  -H <span class="a">"Authorization: Bearer $TOKEN"</span> \
+  -H <span class="a">"Content-Type: application/json"</span> \
+  -d <span class="g">'{"name":"acme-erp",
+       "repo":"acme/odoo-addons",
+       "odoo_version":"18.0",
+       "git_token":"ghp_..."}'</span>
+
+<span class="c"># live build log</span>
+wss://console.example/api/ws/builds/128?token=$TOKEN
+
+<span class="c"># merge a branch into production</span>
+curl -X POST https://console.example/api/branches/42/merge \
+  -H <span class="a">"Authorization: Bearer $TOKEN"</span></code></pre>
+              <button class="copy-btn" type="button" data-copy="#apiExample" data-copied="Copied" data-copy-fail="Press Ctrl+C">Copy</button>
+            </div>
+            <p class="note mt-2">The full endpoint list is in chapter 10 of the manual.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="band">
+      <div class="wrap">
+        <h2>See how it compares with Odoo.sh.</h2>
+        <p>Same workflow, different ownership. The comparison page puts the two platforms side by side, including what Forgia does not do.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="comparison.html">Open the comparison</a>
+          <a class="btn btn-ghost" href="install.html">Installation guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Forgia — home">
+            <img src="../assets/logo.svg" alt="" width="34" height="34">
+            <span><span class="brand-name">Forgia</span><span class="brand-tag">Odoo hosting</span></span>
+          </a>
+          <p class="mt-2">A self-hosted alternative to Odoo.sh: your server, your data, your backups.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="comparison.html">Comparison</a></li>
+            <li><a href="install.html">Get started</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="../manuali/Forgia-Manual-EN.pdf">PDF manual</a></li>
+            <li><a href="install.html#api">API overview</a></li>
+            <li><a href="install.html#sicurezza">Security checklist</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Note</h4>
+          <p class="note">Forgia is an independent project. Odoo is a registered trademark of Odoo S.A. This site is not affiliated with Odoo S.A.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Forgia. <span>Built with Docker and Odoo.</span></p>
+        <p><span>Languages</span> · <a href="../funzioni.html" lang="it" hreflang="it">IT</a> · <a href="features.html" lang="en" hreflang="en" aria-current="true">EN</a> · <a href="../fr/fonctionnalites.html" lang="fr" hreflang="fr">FR</a> · <a href="../es/funciones.html" lang="es" hreflang="es">ES</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>
