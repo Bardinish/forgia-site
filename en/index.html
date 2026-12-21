@@ -82,6 +82,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/en/#video",
+    "name": "Install Forgia in 4 commands — Forgia tutorial, Episode 1",
+    "description": "A two-minute English tutorial: how to install Forgia, free open source Odoo hosting, on a Linux VPS in four commands. Requirements, commands, domain or sslip.io, and the first sign-in to the Forgia console. Subtitles in Italian, English, French and Spanish.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep01-poster.jpg"
+    ],
+    "uploadDate": "2026-12-21T14:30:00+01:00",
+    "duration": "PT1M51S",
+    "contentUrl": "https://forgiash.com/assets/video/ep01-install-forgia.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -500,8 +520,39 @@
       </div>
     </section>
 
+    <!-- VIDEO -->
+    <section class="section" id="video">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Video</span>
+          <h2>Watch how Forgia is installed, in under two minutes.</h2>
+          <p>The official video tutorial: requirements, the four commands for your VPS, domain or sslip.io and the first sign-in to the console. Subtitles in Italian, English, French and Spanish: pick your language under the player.</p>
+        </div>
+        <div class="video-wrap reveal">
+          <video id="ep01Video" class="video-player" controls preload="metadata" poster="../assets/video/ep01-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: installing Forgia">
+            <source src="../assets/video/ep01-install-forgia.mp4" type="video/mp4">
+            <track kind="subtitles" src="../assets/video/ep01-install-forgia.en.vtt" srclang="en" label="English" default>
+            <track kind="subtitles" src="../assets/video/ep01-install-forgia.it.vtt" srclang="it" label="Italiano">
+            <track kind="subtitles" src="../assets/video/ep01-install-forgia.fr.vtt" srclang="fr" label="Français">
+            <track kind="subtitles" src="../assets/video/ep01-install-forgia.es.vtt" srclang="es" label="Español">
+            <p><span>Your browser cannot play the video. You can download it from this link:</span> <a href="../assets/video/ep01-install-forgia.mp4" download>ep01-install-forgia.mp4</a></p>
+          </video>
+          <div class="video-sub-bar">
+            <label class="video-sub-label" for="ep01Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Subtitles</span></label>
+            <select id="ep01Subs" class="video-sub-select" aria-label="Subtitle language">
+              <option value="off">Off</option>
+              <option value="it">Italiano</option>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="es">Español</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- COMPARISON TEASER -->
-    <section class="section">
+    <section class="section section-alt">
       <div class="wrap split">
         <div class="split-text reveal">
           <span class="kicker">Comparison</span>
@@ -539,7 +590,7 @@
     </section>
 
     <!-- HONESTY -->
-    <section class="section section-alt">
+    <section class="section">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">Straight talk</span>
@@ -575,7 +626,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section section-alt" id="faq">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">Questions and answers</span>
@@ -663,6 +714,7 @@ sh install-vps.sh <span class="a">tua@email.it</span></code></pre>
           <ul>
             <li><a href="../manuali/Forgia-Manual-EN.pdf">PDF manual</a></li>
             <li><a href="install.html#api">API overview</a></li>
+            <li><a href="install.html#video">Video tutorial</a></li>
             <li><a href="https://github.com/gm139/Forgia" target="_blank" rel="noopener">Source code on GitHub</a></li>
             <li><a href="install.html#sicurezza">Security checklist</a></li>
           </ul>

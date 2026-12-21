@@ -340,22 +340,23 @@ def seo_block(page: str, lang: str) -> str:
             ],
         }
         lines.append("  " + json_ld_script(crumbs).replace("\n", "\n  "))
-        if page == "installazione" and "video_name" in pm:
-            video_ld = {
-                "@context": "https://schema.org",
-                "@type": "VideoObject",
-                "@id": seo.SITE + "/installazione.html#video",
-                "name": pm["video_name"],
-                "description": pm["video_description"],
-                "thumbnailUrl": [seo.SITE + "/assets/video/ep01-poster.jpg"],
-                "uploadDate": "2026-12-21T14:30:00+01:00",
-                "duration": "PT1M51S",
-                "contentUrl": seo.SITE + "/assets/video/ep01-install-forgia.mp4",
-                "encodingFormat": "video/mp4",
-                "inLanguage": "en",
-                "isPartOf": {"@id": website["@id"]},
-            }
-            lines.append("  " + json_ld_script(video_ld).replace("\n", "\n  "))
+    vsrc = pm if "video_name" in pm else (meta["pages"]["installazione"] if page == "index" else None)
+    if vsrc and "video_name" in vsrc:
+        video_ld = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "@id": canonical + "#video",
+            "name": vsrc["video_name"],
+            "description": vsrc["video_description"],
+            "thumbnailUrl": [seo.SITE + "/assets/video/ep01-poster.jpg"],
+            "uploadDate": "2026-12-21T14:30:00+01:00",
+            "duration": "PT1M51S",
+            "contentUrl": seo.SITE + "/assets/video/ep01-install-forgia.mp4",
+            "encodingFormat": "video/mp4",
+            "inLanguage": "en",
+            "isPartOf": {"@id": website["@id"]},
+        }
+        lines.append("  " + json_ld_script(video_ld).replace("\n", "\n  "))
     return "\n".join(lines)
 
 

@@ -478,5 +478,8 @@
  "Spenti": "Désactivés",
  "Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:": "Votre navigateur ne peut pas lire la vidéo. Vous pouvez la télécharger depuis ce lien :",
  "Tutorial: installazione di Forgia": "Tutoriel : installation de Forgia",
- "Lingua dei sottotitoli": "Langue des sous-titres"
+ "Lingua dei sottotitoli": "Langue des sous-titres",
+ "Guarda come si installa Forgia, in meno di due minuti.": "Regardez comment installer Forgia, en moins de deux minutes.",
+ "Il video tutorial ufficiale: requisiti, i quattro comandi per la VPS, dominio o sslip.io e il primo accesso alla console. Sottotitoli in italiano, inglese, francese e spagnolo: scegli la lingua sotto il video.": "Le tutoriel vidéo officiel : prérequis, les quatre commandes pour votre VPS, domaine ou sslip.io et la première connexion à la console. Sous-titres en italien, anglais, français et espagnol : choisissez la langue sous la vidéo.",
+ "Video tutorial": "Tutoriel vidéo"
 }
