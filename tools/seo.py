@@ -32,6 +32,10 @@ META = {
             "name": "Monitoring and diagnostics — Forgia tutorial, Episode 6",
             "description": "Tutorial in inglese: monitoraggio di CPU e memoria, query lente raggruppate, log di build e server, shell nel container ed email catturate. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video7": {
+            "name": "Themes, roles and audit log — Forgia tutorial, Episode 7",
+            "description": "Tutorial in inglese: i cinque temi della console, verifica in due passaggi con codice QR, ruoli di progetto, Apri come e registro delle attività. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -109,6 +113,10 @@ META = {
         "video6": {
             "name": "Monitoring and diagnostics — Forgia tutorial, Episode 6",
             "description": "English tutorial: CPU and memory monitoring, grouped slow queries, build and server logs, a shell inside the container and caught emails. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video7": {
+            "name": "Themes, roles and audit log — Forgia tutorial, Episode 7",
+            "description": "English tutorial: the five console themes, two-step verification with a QR code, project roles, Open as and the activity log. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -188,6 +196,10 @@ META = {
             "name": "Monitoring and diagnostics — tutoriel Forgia, épisode 6",
             "description": "Tutoriel en anglais : supervision du CPU et de la mémoire, requêtes lentes regroupées, journaux de build et du serveur, shell dans le conteneur et e-mails capturés. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video7": {
+            "name": "Themes, roles and audit log — tutoriel Forgia, épisode 7",
+            "description": "Tutoriel en anglais : les cinq thèmes de la console, vérification en deux étapes avec code QR, rôles du projet, Ouvrir en tant que et journal des activités. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -265,6 +277,10 @@ META = {
         "video6": {
             "name": "Monitoring and diagnostics — tutorial de Forgia, episodio 6",
             "description": "Tutorial en inglés: monitorización de CPU y memoria, consultas lentas agrupadas, registros de build y del servidor, shell dentro del contenedor y correos capturados. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video7": {
+            "name": "Themes, roles and audit log — tutorial de Forgia, episodio 7",
+            "description": "Tutorial en inglés: los cinco temas de la consola, verificación en dos pasos con código QR, roles del proyecto, Abrir como y registro de actividad. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

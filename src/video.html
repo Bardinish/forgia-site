@@ -290,24 +290,46 @@
       </div>
     </section>
 
-    <!-- NEXT EPISODES -->
-    <section class="section" id="prossimi">
+    <!-- EPISODE 7 -->
+    <section class="section" id="ep07">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker" data-en="The series">La serie</span>
-          <h2 data-en="Next episodes.">I prossimi episodi.</h2>
-          <p data-en="The Forgia tutorial series, one function at a time. New episodes are published here and on the YouTube channel.">La serie di tutorial Forgia, una funzione alla volta. I nuovi episodi escono qui e sul canale YouTube.</p>
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 07</span>
+            <div>
+              <h2 data-en="Themes, roles and audit log">Temi, ruoli e registro delle azioni</h2>
+              <p class="video-ep-meta">1:12 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep07Video" class="video-player" controls preload="metadata" poster="assets/video/ep07-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: temi, ruoli e registro delle azioni" data-en-aria-label="Tutorial: themes, roles and audit log">
+              <source src="assets/video/ep07-themes-roles-audit-log.mp4" type="video/mp4">
+              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.es.vtt" srclang="es" label="Español">
+              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep07-themes-roles-audit-log.mp4" download>ep07-themes-roles-audit-log.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep07Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
+              <select id="ep07Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
+                <option value="off" data-en="Off">Spenti</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc" data-en="Five console themes, two-step verification, project roles, Open as and the activity log: a real recording of the Forgia console, in English.">Cinque temi per la console, verifica in due passaggi, ruoli di progetto, Apri come e registro delle attività: registrazione reale della console Forgia, in inglese.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
+            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
+          </div>
         </div>
-        <div class="grid grid-3">
-          <article class="card video-card reveal">
-            <span class="video-tag">Ep. 07 · <span data-en="Coming soon">In arrivo</span></span>
-            <h3 data-en="Themes, roles and audit log">Temi, ruoli e registro delle azioni</h3>
-            <p data-en="The five console themes, sign-in with two-step verification, project roles, the audit log and Open as.">I cinque temi della console, accesso con verifica in due passaggi, ruoli di progetto, registro e Apri come.</p>
-          </article>
-        </div>
-        <p class="note mt-3" data-en="Videos are in English with subtitles in four languages: Italian, English, French and Spanish.">I video sono in inglese con sottotitoli in quattro lingue: italiano, inglese, francese e spagnolo.</p>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
