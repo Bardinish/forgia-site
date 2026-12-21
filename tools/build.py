@@ -34,13 +34,15 @@ sys.path.insert(0, str(TOOLS))
 import seo  # noqa: E402
 
 LANGS = ["it", "en", "fr", "es"]
+# Formspree form that receives the registrations (same address as FORGIA_REGISTER_URL in the console)
+REGISTER_URL = "https://formspree.io/f/xaejpand"
 GITHUB_URL = "https://github.com/Forgiash/Forgia"
 
 SLUGS = {
-    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html", "video": "video.html", "licenza": "licenza.html"},
-    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html", "video": "videos.html", "licenza": "license.html"},
-    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html", "video": "videos.html", "licenza": "licence.html"},
-    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html", "video": "videos.html", "licenza": "licencia.html"},
+    "it": {"index": "index.html", "funzioni": "funzioni.html", "confronto": "confronto.html", "installazione": "installazione.html", "video": "video.html", "licenza": "licenza.html", "registrati": "registrati.html", "privacy": "privacy.html"},
+    "en": {"index": "index.html", "funzioni": "features.html", "confronto": "comparison.html", "installazione": "install.html", "video": "videos.html", "licenza": "license.html", "registrati": "register.html", "privacy": "privacy.html"},
+    "fr": {"index": "index.html", "funzioni": "fonctionnalites.html", "confronto": "comparaison.html", "installazione": "installation.html", "video": "videos.html", "licenza": "licence.html", "registrati": "inscription.html", "privacy": "confidentialite.html"},
+    "es": {"index": "index.html", "funzioni": "funciones.html", "confronto": "comparacion.html", "installazione": "instalacion.html", "video": "videos.html", "licenza": "licencia.html", "registrati": "registro.html", "privacy": "privacidad.html"},
 }
 
 SRC_PAGES = {
@@ -50,6 +52,8 @@ SRC_PAGES = {
     "installazione.html": "installazione",
     "video.html": "video",
     "licenza.html": "licenza",
+    "registrati.html": "registrati",
+    "privacy.html": "privacy",
 }
 
 MANUALS = {
@@ -525,6 +529,7 @@ def build_page(page: str, lang: str) -> str:
     )
     s = s.replace("<!--LANGSWITCH-->", lang_switch(page, lang))
     s = s.replace("<!--LANGLINKS-->", footer_lang_links(page, lang))
+    s = s.replace("{{REGISTER_URL}}", REGISTER_URL)
     s = s.replace("<!--SEO-->", seo_block(page, lang))
     if page == "index":
         s = add_faq_ld(s, lang)
@@ -542,7 +547,7 @@ def build_sitemap() -> str:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for page in ["index", "funzioni", "confronto", "installazione", "video", "licenza"]:
+    for page in ["index", "funzioni", "confronto", "installazione", "video", "licenza", "registrati", "privacy"]:
         for lang in LANGS:
             out.append("  <url>")
             out.append(f"    <loc>{page_url(page, lang)}</loc>")

@@ -264,4 +264,92 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/licencia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/licenza.html"/>
   </url>
+  <url>
+    <loc>https://forgiash.com/registrati.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/registrati.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/inscription.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/registro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/registrati.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/en/register.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/registrati.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/inscription.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/registro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/registrati.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/fr/inscription.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/registrati.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/inscription.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/registro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/registrati.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/es/registro.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/registrati.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/inscription.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/registro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/registrati.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/en/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/fr/confidentialite.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://forgiash.com/es/privacidad.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://forgiash.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forgiash.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://forgiash.com/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://forgiash.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forgiash.com/privacy.html"/>
+  </url>
 </urlset>

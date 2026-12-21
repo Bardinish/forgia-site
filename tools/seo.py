@@ -50,6 +50,18 @@ META = {
             "API REST e WebSocket",
         ],
         "pages": {
+            "registrati": {
+                "nav": "Registrati",
+                "title": "Registrati per gli aggiornamenti — Forgia",
+                "description": "Lascia la tua email per sapere quando esce una nuova versione di Forgia, una correzione importante o una funzione nuova. Facoltativo, gratuito, con consenso esplicito.",
+                "keywords": "Forgia aggiornamenti, newsletter Forgia, novità Forgia, registrazione Forgia, hosting Odoo open source",
+            },
+            "privacy": {
+                "nav": "Privacy",
+                "title": "Informativa privacy — Forgia",
+                "description": "Informativa privacy della registrazione facoltativa agli aggiornamenti di Forgia: quali dati, perché, dove finiscono, per quanto tempo e come cancellarli.",
+                "keywords": "privacy Forgia, informativa privacy, GDPR, cancellazione dati",
+            },
             "index": {
                 "nav": "Home",
                 "title": "Forgia — hosting Odoo open source e 100% gratuito, alternativa a Odoo.sh",
@@ -132,6 +144,18 @@ META = {
             "REST and WebSocket API",
         ],
         "pages": {
+            "registrati": {
+                "nav": "Register",
+                "title": "Register for updates — Forgia",
+                "description": "Leave your email to hear when a new version of Forgia, an important fix or a new feature comes out. Optional, free, with explicit consent.",
+                "keywords": "Forgia updates, Forgia newsletter, Forgia news, Forgia registration, open source Odoo hosting",
+            },
+            "privacy": {
+                "nav": "Privacy",
+                "title": "Privacy notice — Forgia",
+                "description": "Privacy notice for the optional registration to Forgia updates: which data, why, where it goes, how long it is kept and how to delete it.",
+                "keywords": "Forgia privacy, privacy notice, GDPR, data deletion",
+            },
             "index": {
                 "nav": "Home",
                 "title": "Forgia — free open source Odoo hosting on Docker, an Odoo.sh alternative",
@@ -214,6 +238,18 @@ META = {
             "API REST et WebSocket",
         ],
         "pages": {
+            "registrati": {
+                "nav": "Inscription",
+                "title": "Inscription aux mises à jour — Forgia",
+                "description": "Laissez votre e-mail pour savoir quand sort une nouvelle version de Forgia, une correction importante ou une nouvelle fonction. Facultatif, gratuit, avec consentement explicite.",
+                "keywords": "mises à jour Forgia, newsletter Forgia, nouveautés Forgia, inscription Forgia, hébergement Odoo open source",
+            },
+            "privacy": {
+                "nav": "Confidentialité",
+                "title": "Information sur la confidentialité — Forgia",
+                "description": "Information sur la confidentialité de l'inscription facultative aux mises à jour de Forgia : quelles données, pourquoi, où elles vont, combien de temps et comment les supprimer.",
+                "keywords": "confidentialité Forgia, RGPD, suppression des données",
+            },
             "index": {
                 "nav": "Accueil",
                 "title": "Forgia — hébergement Odoo open source et 100 % gratuit, alternative à Odoo.sh",
@@ -296,6 +332,18 @@ META = {
             "API REST y WebSocket",
         ],
         "pages": {
+            "registrati": {
+                "nav": "Registro",
+                "title": "Registro para las actualizaciones — Forgia",
+                "description": "Deja tu correo para saber cuándo sale una nueva versión de Forgia, una corrección importante o una función nueva. Opcional, gratuito, con consentimiento explícito.",
+                "keywords": "actualizaciones Forgia, boletín Forgia, novedades Forgia, registro Forgia, hosting Odoo open source",
+            },
+            "privacy": {
+                "nav": "Privacidad",
+                "title": "Aviso de privacidad — Forgia",
+                "description": "Aviso de privacidad del registro opcional a las actualizaciones de Forgia: qué datos, por qué, dónde terminan, cuánto tiempo y cómo borrarlos.",
+                "keywords": "privacidad Forgia, aviso de privacidad, RGPD, eliminación de datos",
+            },
             "index": {
                 "nav": "Inicio",
                 "title": "Forgia — hosting Odoo open source y 100 % gratuito, alternativa a Odoo.sh",

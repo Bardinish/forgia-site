@@ -154,6 +154,53 @@
     });
   }
 
+  /* registration and deletion forms (registrati / privacy): one JSON POST to Formspree, only on submit */
+  function setupRegForms() {
+    var EMAIL = /^[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+$/;
+    document.querySelectorAll("form.reg-form").forEach(function (form) {
+      function show(which) {
+        form.querySelectorAll(".reg-msg").forEach(function (m) { m.hidden = m.getAttribute("data-msg") !== which; });
+      }
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var email = (form.elements.email.value || "").trim();
+        if (!EMAIL.test(email)) { show("email"); form.elements.email.focus(); return; }
+        var consent = form.elements.consent;
+        if (consent && !consent.checked) { show("consent"); consent.focus(); return; }
+        var request = form.getAttribute("data-request") || "register";
+        var now = new Date().toISOString();
+        var data = { email: email, language: pageLang, request: request, source: "site", _gotcha: form.elements._gotcha.value };
+        if (request === "register") {
+          data.name = (form.elements.name.value || "").trim();
+          data.company = (form.elements.company.value || "").trim();
+          data.consent = "yes";
+          data.consent_at = now;
+          data._subject = "Forgia: nuova registrazione (sito)";
+        } else {
+          data.requested_at = now;
+          data._subject = "Forgia: richiesta di cancellazione (sito)";
+        }
+        var btn = form.querySelector("button[type=submit]");
+        if (btn) btn.disabled = true;
+        show("");
+        fetch(form.getAttribute("action"), {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(data)
+        }).then(function (r) {
+          if (!r.ok) throw new Error(String(r.status));
+          show("ok");
+          form.querySelectorAll("input").forEach(function (i) { if (i.type === "checkbox") i.checked = false; else i.value = ""; });
+        }).catch(function () {
+          show("error");
+        }).then(function () {
+          if (btn) btn.disabled = false;
+        });
+      });
+    });
+  }
+
+
   document.addEventListener("DOMContentLoaded", function () {
     forwardLangQuery();
     setupNav();
@@ -162,5 +209,6 @@
     setupVideoSubtitles();
     setupReveal();
     setupYear();
+    setupRegForms();
   });
 })();

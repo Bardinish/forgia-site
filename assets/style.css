@@ -1155,3 +1155,31 @@ code, pre, kbd { font-family: var(--font-mono); }
   body { background: #fff; }
   .card, .panel, .table-wrap { box-shadow: none; }
 }
+
+/* ---------------- registration and privacy ---------------- */
+
+.reg-form { display: grid; gap: 16px; max-width: 620px; padding: 28px; }
+.reg-form:hover { transform: none; }
+.reg-field { display: grid; gap: 6px; }
+.reg-field label { font-size: .88rem; font-weight: 600; color: var(--ink); }
+.reg-field input {
+  font: inherit;
+  padding: 11px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+}
+.reg-field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.reg-check { display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; line-height: 1.5; }
+.reg-check input { margin-top: 4px; width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
+.reg-check a { text-decoration: underline; }
+.reg-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.reg-actions { display: flex; gap: 12px; }
+.reg-msg { margin: 0; font-weight: 600; }
+.reg-ok { color: #1c7c54; }
+.reg-bad { color: #c0341d; }
+.prose { max-width: 760px; }
+.prose h2 { font-size: 1.35rem; margin: 30px 0 10px; }
+.prose h2:first-child { margin-top: 0; }
+.prose p { margin: 0 0 12px; }
