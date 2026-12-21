@@ -20,6 +20,10 @@ META = {
             "name": "Backups and restore — Forgia tutorial, Episode 3",
             "description": "Tutorial in inglese: backup manuali e automatici, copie fuori sede SFTP o S3, ripristino in un clic e import da Odoo.sh. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video4": {
+            "name": "Odoo updates and version migration — Forgia tutorial, Episode 4",
+            "description": "Tutorial in inglese: pianificazione degli aggiornamenti Odoo, changelog delle novità, prova di migrazione a Odoo 19.0 su un branch di sviluppo e passaggio guidato della produzione. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -85,6 +89,10 @@ META = {
         "video3": {
             "name": "Backups and restore — Forgia tutorial, Episode 3",
             "description": "English tutorial: manual and automatic backups, off-site copies over SFTP or S3, a one-click restore and import from Odoo.sh. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video4": {
+            "name": "Odoo updates and version migration — Forgia tutorial, Episode 4",
+            "description": "English tutorial: Odoo update schedule, changelog of what changed, testing an Odoo 19.0 migration on a development branch and the guided production upgrade. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -152,6 +160,10 @@ META = {
             "name": "Backups and restore — tutoriel Forgia, épisode 3",
             "description": "Tutoriel en anglais : sauvegardes manuelles et automatiques, copies hors site SFTP ou S3, restauration en un clic et import depuis Odoo.sh. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video4": {
+            "name": "Odoo updates and version migration — tutoriel Forgia, épisode 4",
+            "description": "Tutoriel en anglais : planification des mises à jour Odoo, journal des nouveautés, test d'une migration vers Odoo 19.0 sur une branche de développement et migration guidée de la production. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -217,6 +229,10 @@ META = {
         "video3": {
             "name": "Backups and restore — tutorial de Forgia, episodio 3",
             "description": "Tutorial en inglés: copias manuales y automáticas, copias fuera del sitio SFTP o S3, restauración en un clic e importación desde Odoo.sh. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video4": {
+            "name": "Odoo updates and version migration — tutorial de Forgia, episodio 4",
+            "description": "Tutorial en inglés: programación de actualizaciones de Odoo, registro de novedades, prueba de migración a Odoo 19.0 en una rama de desarrollo y migración guiada de producción. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
