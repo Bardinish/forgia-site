@@ -95,9 +95,7 @@ python -m http.server 8099 --directory forgia-site
 
 Sito online: <https://forgiash.com/> — sorgente nella branch `gh-pages` del repository **`Forgiash/Forgia`** (<https://github.com/Forgiash/Forgia>, remote `forgiash`, upstream della branch locale `gh-pages`), pubblicato con GitHub Pages con dominio personalizzato `forgiash.com`. Per aggiornare il sito: commit e `git push` (va su `forgiash`). L'eventuale URL `https://forgiash.github.io/Forgia/` reindirizza a `forgiash.com`.
 
-DNS del dominio (gestito su Cloudflare): record `A` di `@` verso `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` e record `CNAME` di `www` verso `forgiash.github.io`, tutti con proxy **DNS only**.
-
-**Stato `www`**: il dominio personalizzato è stato spostato su `Forgiash/Forgia` il 21/12/2026; il record `CNAME` di `www` va aggiornato su Cloudflare da `gm139.github.io` a `forgiash.github.io`. Finché non viene aggiornato, `https://www.forgiash.com` non funziona (certificato) e GitHub Pages non può emettere il certificato per `www` (`https_certificate.state=dns_changed`); `https://forgiash.com` funziona regolarmente.
+DNS del dominio (gestito su Cloudflare): record `A` di `@` verso `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` con proxy **DNS only** (l'apex `https://forgiash.com` è servito da GitHub Pages con certificato GitHub/Let's Encrypt). Il record `CNAME` di `www` punta a `forgiash.github.io` con proxy Cloudflare **attivo** (nuvola arancione): Cloudflare termina TLS con il certificato Universal SSL (`forgiash.com`, `*.forgiash.com`), modalità SSL/TLS `Full`, e una regola **Single Redirect** (`http_request_dynamic_redirect`) reindirizza con 301 `www.forgiash.com` → `https://forgiash.com` preservando percorso e query string (sia per HTTP sia per HTTPS). In questo modo `https://www.forgiash.com` funziona senza dipendere dal certificato GitHub Pages per `www`.
 
 La copia precedente in `Bardinish/forgia-site` resta come archivio, senza dominio personalizzato.
 
