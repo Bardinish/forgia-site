@@ -223,6 +223,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/es/videos.html#ep08",
+    "name": "Staging, branches and promotion to production — tutorial de Forgia, episodio 8",
+    "description": "Tutorial en inglés: ramas de staging y de desarrollo, copia neutralizada de la base de datos de producción, Pasar a producción con fusión en GitHub y copia de seguridad automática previa al despliegue. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep08-poster.jpg"
+    ],
+    "uploadDate": "2026-12-22T12:00:00+01:00",
+    "duration": "PT1M19S",
+    "contentUrl": "https://forgiash.com/assets/video/ep08-staging-branches-promotion.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -545,6 +565,46 @@
             </div>
           </div>
           <p class="video-ep-desc">Cinco temas para la consola, verificación en dos pasos, roles del proyecto, Abrir como y registro de actividad: grabación real de la consola Forgia, en inglés.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="funciones.html">Descubre las funciones</a>
+            <a class="btn btn-ghost" href="comparacion.html">Comparar con Odoo.sh</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EPISODE 8 -->
+    <section class="section section-alt" id="ep08">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 08</span>
+            <div>
+              <h2>Staging, ramas y promoción a producción</h2>
+              <p class="video-ep-meta">1:19 · <span>audio en inglés</span> · <span>subtítulos IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep08Video" class="video-player" controls preload="metadata" poster="../assets/video/ep08-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: staging, ramas y promoción a producción">
+              <source src="../assets/video/ep08-staging-branches-promotion.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep08-staging-branches-promotion.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep08-staging-branches-promotion.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep08-staging-branches-promotion.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep08-staging-branches-promotion.es.vtt" srclang="es" label="Español">
+              <p><span>Tu navegador no puede reproducir el vídeo. Puedes descargarlo desde este enlace:</span> <a href="../assets/video/ep08-staging-branches-promotion.mp4" download>ep08-staging-branches-promotion.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep08Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Subtítulos</span></label>
+              <select id="ep08Subs" class="video-sub-select" aria-label="Idioma de los subtítulos">
+                <option value="off">Desactivados</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">Crea una rama de staging y una de desarrollo, observa la copia neutralizada de la producción y promueve un cambio con Pasar a producción y su copia de seguridad automática: grabación real de la consola Forgia, en inglés.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="funciones.html">Descubre las funciones</a>
             <a class="btn btn-ghost" href="comparacion.html">Comparar con Odoo.sh</a>

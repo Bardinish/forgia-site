@@ -36,6 +36,10 @@ META = {
             "name": "Themes, roles and audit log — Forgia tutorial, Episode 7",
             "description": "Tutorial in inglese: i cinque temi della console, verifica in due passaggi con codice QR, ruoli di progetto, Apri come e registro delle attività. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video8": {
+            "name": "Staging, branches and promotion to production — Forgia tutorial, Episode 8",
+            "description": "Tutorial in inglese: branch di staging e di sviluppo, copia neutralizzata del database di produzione, Deploy to production con merge su GitHub e backup pre-deploy automatico. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -129,6 +133,10 @@ META = {
         "video7": {
             "name": "Themes, roles and audit log — Forgia tutorial, Episode 7",
             "description": "English tutorial: the five console themes, two-step verification with a QR code, project roles, Open as and the activity log. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video8": {
+            "name": "Staging, branches and promotion to production — Forgia tutorial, Episode 8",
+            "description": "English tutorial: staging and development branches, the neutralized copy of the production database, Deploy to production with the GitHub merge and an automatic pre-deploy backup. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -224,6 +232,10 @@ META = {
             "name": "Themes, roles and audit log — tutoriel Forgia, épisode 7",
             "description": "Tutoriel en anglais : les cinq thèmes de la console, vérification en deux étapes avec code QR, rôles du projet, Ouvrir en tant que et journal des activités. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video8": {
+            "name": "Staging, branches and promotion to production — tutoriel Forgia, épisode 8",
+            "description": "Tutoriel en anglais : branches de staging et de développement, copie neutralisée de la base de données de production, Mettre en production avec fusion sur GitHub et sauvegarde automatique avant déploiement. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -317,6 +329,10 @@ META = {
         "video7": {
             "name": "Themes, roles and audit log — tutorial de Forgia, episodio 7",
             "description": "Tutorial en inglés: los cinco temas de la consola, verificación en dos pasos con código QR, roles del proyecto, Abrir como y registro de actividad. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video8": {
+            "name": "Staging, branches and promotion to production — tutorial de Forgia, episodio 8",
+            "description": "Tutorial en inglés: ramas de staging y de desarrollo, copia neutralizada de la base de datos de producción, Pasar a producción con fusión en GitHub y copia de seguridad automática previa al despliegue. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
