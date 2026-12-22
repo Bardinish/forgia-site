@@ -60,6 +60,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
             "description": "Tutorial in inglese: domini personalizzati su un branch, record DNS CNAME o A, verifica DNS con esito, certificato Let's Encrypt automatico, redirect HTTP-HTTPS, verifica con curl e openssl, problemi comuni su DNS e porta 80. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video14": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 14",
+            "description": "Tutorial in inglese: Forgia su NAS Synology con install-nas.sh o su un server con Docker e Docker Compose, requisiti, porte 8000 e 8080, volumi, file .env, compose principale e variante locale, console dopo l'installazione. Registrazione della console Forgia e passi da terminale, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -177,6 +181,10 @@ META = {
         "video13": {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
             "description": "English tutorial: custom domains on a branch, CNAME or A DNS records, DNS check with results, automatic Let's Encrypt certificate, HTTP-to-HTTPS redirect, verification with curl and openssl, common DNS and port 80 issues. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video14": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 14",
+            "description": "English tutorial: Forgia on a Synology NAS with install-nas.sh or on a server with Docker and Docker Compose, requirements, ports 8000 and 8080, volumes, .env file, main compose file and local override, console after installation. A recording of the Forgia console and terminal steps, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -296,6 +304,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 13",
             "description": "Tutoriel en anglais : domaines personnalisés sur une branche, enregistrements DNS CNAME ou A, vérification DNS avec résultat, certificat Let's Encrypt automatique, redirection HTTP-HTTPS, vérification avec curl et openssl, problèmes courants de DNS et de port 80. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video14": {
+            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 14",
+            "description": "Tutoriel en anglais : Forgia sur un NAS Synology avec install-nas.sh ou sur un serveur avec Docker et Docker Compose, prérequis, ports 8000 et 8080, volumes, fichier .env, compose principal et variante locale, console après l'installation. Capture de la console Forgia et étapes en terminal, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -413,6 +425,10 @@ META = {
         "video13": {
             "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 13",
             "description": "Tutorial en inglés: dominios personalizados en una rama, registros DNS CNAME o A, comprobación DNS con resultado, certificado Let's Encrypt automático, redirección HTTP-HTTPS, verificación con curl y openssl, problemas comunes de DNS y puerto 80. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video14": {
+            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 14",
+            "description": "Tutorial en inglés: Forgia en un NAS Synology con install-nas.sh o en un servidor con Docker y Docker Compose, requisitos, puertos 8000 y 8080, volúmenes, archivo .env, compose principal y variante local, consola tras la instalación. Grabación de la consola Forgia y pasos de terminal, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
