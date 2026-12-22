@@ -80,6 +80,10 @@ META = {
             "name": "Da Odoo.sh a Forgia: codice, database e file — tutorial Forgia, episodio 17",
             "description": "Tutorial in inglese: passare da Odoo.sh a Forgia, nuovo progetto dallo stesso repository GitHub, creazione del branch di staging, zip di Odoo.sh scaricato da Backups con Download, import in Sistema → Importa da Odoo.sh con upload a blocchi da 8 MB, conferma, log della build con ripristino del dump, copia degli allegati, neutralizzazione e avvio del servizio, controllo della copia e passaggio in produzione. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video18": {
+            "name": "La build è fallita, e adesso? Leggi il log, copialo, correggi e ricostruisci — tutorial Forgia, episodio 18",
+            "description": "Tutorial in inglese: cosa fare quando una build di Forgia fallisce, lettura del log dal fondo con errori in rosso, avvisi in giallo e comandi in azzurro, Copia tutto il log negli appunti, tre errori tipici su un branch di sviluppo (libreria Python mancante in requirements.txt, campo sbagliato in una vista con ParseError, dipendenza Odoo mancante nel manifest), la correzione e Ricostruisci fino alla build riuscita. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -217,6 +221,10 @@ META = {
         "video17": {
             "name": "From Odoo.sh to Forgia: code, database and files — Forgia tutorial, Episode 17",
             "description": "English tutorial: moving from Odoo.sh to Forgia, a new project from the same GitHub repository, a staging branch, the Odoo.sh zip downloaded from Backups with Download, import in System → Import from Odoo.sh with 8 MB chunks, confirmation, build log with dump restore, attachments copy, neutralization and service start, then checking the copy and moving production. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video18": {
+            "name": "The build failed, now what? Read the log, copy it, fix and rebuild — Forgia tutorial, Episode 18",
+            "description": "English tutorial: what to do when a Forgia build fails, reading the log from the bottom with errors in red, warnings in yellow and commands in light blue, Copy the whole log to the clipboard, three classic errors on a development branch (missing Python library in requirements.txt, wrong field in a view with a ParseError, missing Odoo dependency in the manifest), the fix and Rebuild until the build succeeds. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -356,6 +364,10 @@ META = {
             "name": "D'Odoo.sh à Forgia : code, base de données et fichiers — tutoriel Forgia, épisode 17",
             "description": "Tutoriel en anglais : passer d'Odoo.sh à Forgia, nouveau projet depuis le même dépôt GitHub, branche staging, zip d'Odoo.sh téléchargé depuis Backups avec Download, import dans Système → Importer depuis Odoo.sh avec envoi par blocs de 8 Mo, confirmation, journal de la build avec restauration du dump, copie des pièces jointes, neutralisation et démarrage du service, puis vérification de la copie et passage en production. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video18": {
+            "name": "La build a échoué, et maintenant ? Lire le journal, le copier, corriger et relancer — tutoriel Forgia, épisode 18",
+            "description": "Tutoriel en anglais : que faire quand une build de Forgia échoue, lire le journal par le bas avec les erreurs en rouge, les avertissements en jaune et les commandes en bleu clair, Copier tout le log dans le presse-papiers, trois erreurs classiques sur une branche de développement (bibliothèque Python manquante dans requirements.txt, champ erroné dans une vue avec ParseError, dépendance Odoo manquante dans le manifeste), la correction et Reconstruire jusqu'à la build réussie. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -493,6 +505,10 @@ META = {
         "video17": {
             "name": "De Odoo.sh a Forgia: código, base de datos y archivos — tutorial de Forgia, episodio 17",
             "description": "Tutorial en inglés: pasar de Odoo.sh a Forgia, proyecto nuevo desde el mismo repositorio de GitHub, rama de staging, zip de Odoo.sh descargado desde Backups con Download, importación en Sistema → Importar desde Odoo.sh con subida en bloques de 8 MB, confirmación, log de la build con restauración del dump, copia de los adjuntos, neutralización e inicio del servicio, y comprobación de la copia y paso a producción. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video18": {
+            "name": "¿La build ha fallado y ahora? Leer el log, copiarlo, corregir y reconstruir — tutorial de Forgia, episodio 18",
+            "description": "Tutorial en inglés: qué hacer cuando una build de Forgia falla, lectura del log desde abajo con errores en rojo, avisos en amarillo y comandos en azul claro, Copiar todo el log al portapapeles, tres errores típicos en una rama de desarrollo (librería Python que falta en requirements.txt, campo equivocado en una vista con ParseError, dependencia de Odoo que falta en el manifest), la corrección y Reconstruir hasta la build correcta. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

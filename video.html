@@ -443,6 +443,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/video.html#ep18",
+    "name": "La build è fallita, e adesso? Leggi il log, copialo, correggi e ricostruisci — tutorial Forgia, episodio 18",
+    "description": "Tutorial in inglese: cosa fare quando una build di Forgia fallisce, lettura del log dal fondo con errori in rosso, avvisi in giallo e comandi in azzurro, Copia tutto il log negli appunti, tre errori tipici su un branch di sviluppo (libreria Python mancante in requirements.txt, campo sbagliato in una vista con ParseError, dipendenza Odoo mancante nel manifest), la correzione e Ricostruisci fino alla build riuscita. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep18-poster.jpg"
+    ],
+    "uploadDate": "2026-12-23T13:00:00+01:00",
+    "duration": "PT1M51S",
+    "contentUrl": "https://forgiash.com/assets/video/ep18-build-failed.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -514,6 +534,7 @@
               <li><a href="#ep05"><span class="ep-index-num">05</span><span class="ep-index-title">Link pubblico per i clienti</span><span class="ep-index-time">1:10</span></a></li>
               <li><a href="#ep09"><span class="ep-index-num">09</span><span class="ep-index-title">Editor JupyterLab e assistente del manuale</span><span class="ep-index-time">1:43</span></a></li>
               <li><a href="#ep06"><span class="ep-index-num">06</span><span class="ep-index-title">Monitoraggio e diagnostica</span><span class="ep-index-time">1:18</span></a></li>
+              <li><a href="#ep18"><span class="ep-index-num">18</span><span class="ep-index-title">La build è fallita, e adesso? Leggi il log, copialo, correggi e ricostruisci</span><span class="ep-index-time">1:51</span></a></li>
             </ol>
           </div>
           <div class="ep-index-group">
@@ -712,6 +733,16 @@
             <div class="ep-card-more" hidden>
               <p>Spostare un'istanza Odoo da Odoo.sh a Forgia: crea il progetto dallo stesso repository GitHub, importa lo zip che Odoo.sh esporta (dump del database e allegati) in un branch di staging, segui il log della build e controlla la copia neutralizzata prima del passaggio.</p>
               <a class="btn btn-ghost btn-sm" href="confronto.html">Confronta con Odoo.sh</a>
+            </div>
+          </article>
+          <article class="ep-card" id="ep18">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep18-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 18 · <span>audio inglese</span></span><span class="ep-card-time">1:51</span></p>
+            <h3><a href="assets/video/ep18-build-failed.mp4">La build è fallita, e adesso? Leggi il log, copialo, correggi e ricostruisci</a></h3>
+            <p class="ep-card-text">Leggi il log, copialo, correggi e ricostruisci: tre errori tipici.</p>
+            <div class="ep-card-more" hidden>
+              <p>Tre errori tipici su un branch di sviluppo: una libreria Python mancante (requirements.txt), un campo sbagliato in una vista (ParseError), una dipendenza Odoo mancante nel manifest; per ognuno il log, il pulsante Copia tutto il log, la correzione e la Ricostruzione che torna verde.</p>
+              <a class="btn btn-ghost btn-sm" href="video.html#ep08">Rivedi staging e promozione</a>
             </div>
           </article>
         </div>
