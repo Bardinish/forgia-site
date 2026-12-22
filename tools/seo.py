@@ -48,6 +48,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 10",
             "description": "Tutorial in inglese: server di riserva su una seconda VPS con replica in streaming del database e copia dei file, Promuovi con conferma PROMOTE, isolamento del vecchio principale, riavvio delle istanze come build failover e spostamento del DNS. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video11": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 11",
+            "description": "Tutorial in inglese: API REST di Forgia con token, elenco progetti, creazione di un branch, build in coda, log in diretta via WebSocket, shell del branch via WebSocket, documentazione interattiva /docs e registro attività. Registrazione reale dell'API e della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -153,6 +157,10 @@ META = {
         "video10": {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 10",
             "description": "English tutorial: standby server on a second VPS with streaming database replication and file copy, Promote with PROMOTE confirmation, isolation of the old primary, instances restarted as failover builds and the DNS move. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video11": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 11",
+            "description": "English tutorial: the Forgia REST API with a bearer token, listing projects, creating a branch, a queued build, the live build log over WebSocket, the branch shell over WebSocket, the interactive /docs and the activity log. A real recording of the Forgia API and console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -260,6 +268,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 10",
             "description": "Tutoriel en anglais : serveur de secours sur un second VPS avec réplique en streaming de la base de données et copie des fichiers, Promouvoir avec confirmation PROMOTE, isolement de l'ancien principal, redémarrage des instances en builds failover et déplacement du DNS. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video11": {
+            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 11",
+            "description": "Tutoriel en anglais : l'API REST de Forgia avec un jeton, la liste des projets, la création d'une branche, une build en file, le journal de build en direct par WebSocket, le shell de la branche par WebSocket, la documentation interactive /docs et le journal d'activité. De vraies captures de l'API et de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -365,6 +377,10 @@ META = {
         "video10": {
             "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 10",
             "description": "Tutorial en inglés: servidor de reserva en una segunda VPS con réplica en streaming de la base de datos y copia de archivos, Promover con confirmación PROMOTE, aislamiento del antiguo principal, reinicio de las instancias como builds failover y cambio del DNS. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video11": {
+            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 11",
+            "description": "Tutorial en inglés: la API REST de Forgia con token, lista de proyectos, creación de una rama, build en cola, log en directo por WebSocket, shell de la rama por WebSocket, documentación interactiva /docs y registro de actividad. Grabación real de la API y la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
