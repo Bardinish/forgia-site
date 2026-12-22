@@ -22,7 +22,7 @@ META = {
         },
         "video4": {
             "name": "Odoo updates and version migration — Forgia tutorial, Episode 4",
-            "description": "Tutorial in inglese: pianificazione degli aggiornamenti Odoo, changelog delle novità, prova di migrazione a Odoo 19.0 su un branch di sviluppo e passaggio guidato della produzione. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+            "description": "Tutorial in inglese: pianificazione degli aggiornamenti Odoo, changelog delle novità, prova di migrazione a Odoo 19.0 su un branch di sviluppo e passaggio guidato della produzione. Registrazione reale della console Forgia, sottotitoli in quattro lingue. La migrazione mostrata è simulata, con dati dimostrativi: non passa dal servizio di Odoo.",
         },
         "video5": {
             "name": "Public demo link for customers — Forgia tutorial, Episode 5",
@@ -148,7 +148,7 @@ META = {
         },
         "video4": {
             "name": "Odoo updates and version migration — Forgia tutorial, Episode 4",
-            "description": "English tutorial: Odoo update schedule, changelog of what changed, testing an Odoo 19.0 migration on a development branch and the guided production upgrade. A real recording of the Forgia console, subtitles in four languages.",
+            "description": "English tutorial: Odoo update schedule, changelog of what changed, testing an Odoo 19.0 migration on a development branch and the guided production upgrade. A real recording of the Forgia console, subtitles in four languages. The migration shown is simulated, with demo data: it does not go through Odoo's service.",
         },
         "video5": {
             "name": "Public demo link for customers — Forgia tutorial, Episode 5",
@@ -274,7 +274,7 @@ META = {
         },
         "video4": {
             "name": "Odoo updates and version migration — tutoriel Forgia, épisode 4",
-            "description": "Tutoriel en anglais : planification des mises à jour Odoo, journal des nouveautés, test d'une migration vers Odoo 19.0 sur une branche de développement et migration guidée de la production. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+            "description": "Tutoriel en anglais : planification des mises à jour Odoo, journal des nouveautés, test d'une migration vers Odoo 19.0 sur une branche de développement et migration guidée de la production. De vraies captures de la console Forgia, sous-titres en quatre langues. La migration montrée est simulée, avec des données de démonstration : elle ne passe pas par le service d'Odoo.",
         },
         "video5": {
             "name": "Public demo link for customers — tutoriel Forgia, épisode 5",
@@ -400,7 +400,7 @@ META = {
         },
         "video4": {
             "name": "Odoo updates and version migration — tutorial de Forgia, episodio 4",
-            "description": "Tutorial en inglés: programación de actualizaciones de Odoo, registro de novedades, prueba de migración a Odoo 19.0 en una rama de desarrollo y migración guiada de producción. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+            "description": "Tutorial en inglés: programación de actualizaciones de Odoo, registro de novedades, prueba de migración a Odoo 19.0 en una rama de desarrollo y migración guiada de producción. Grabación real de la consola Forgia, subtítulos en cuatro idiomas. La migración que se muestra es simulada, con datos de demostración: no pasa por el servicio de Odoo.",
         },
         "video5": {
             "name": "Public demo link for customers — tutorial de Forgia, episodio 5",
