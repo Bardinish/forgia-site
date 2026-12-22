@@ -323,6 +323,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/fr/videos.html#ep13",
+    "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 13",
+    "description": "Tutoriel en anglais : domaines personnalisés sur une branche, enregistrements DNS CNAME ou A, vérification DNS avec résultat, certificat Let's Encrypt automatique, redirection HTTP-HTTPS, vérification avec curl et openssl, problèmes courants de DNS et de port 80. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep13-poster.jpg"
+    ],
+    "uploadDate": "2026-12-23T02:00:00+01:00",
+    "duration": "PT1M58S",
+    "contentUrl": "https://forgiash.com/assets/video/ep13-custom-domains-https.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -848,6 +868,46 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="comparaison.html">Lire la comparaison complète</a>
             <a class="btn btn-ghost" href="installation.html">Commencer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EPISODE 13 -->
+    <section class="section" id="ep13">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 13</span>
+            <div>
+              <h2>Domaines personnalisés et HTTPS</h2>
+              <p class="video-ep-meta">1:58 · <span>audio en anglais</span> · <span>sous-titres IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep13Video" class="video-player" controls preload="metadata" poster="../assets/video/ep13-poster.jpg" width="1600" height="900" playsinline aria-label="Tutoriel : domaines personnalisés et HTTPS">
+              <source src="../assets/video/ep13-custom-domains-https.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep13-custom-domains-https.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep13-custom-domains-https.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep13-custom-domains-https.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep13-custom-domains-https.es.vtt" srclang="es" label="Español">
+              <p><span>Votre navigateur ne peut pas lire la vidéo. Vous pouvez la télécharger depuis ce lien :</span> <a href="../assets/video/ep13-custom-domains-https.mp4" download>ep13-custom-domains-https.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep13Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Sous-titres</span></label>
+              <select id="ep13Subs" class="video-sub-select" aria-label="Langue des sous-titres">
+                <option value="off">Désactivés</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">Ajoutez un domaine personnalisé à une branche, configurez le CNAME ou l'enregistrement A, vérifiez le DNS, obtenez le certificat Let's Encrypt, contrôlez la redirection HTTP → HTTPS et le certificat et résolvez les problèmes les plus courants : une vraie capture de la console Forgia, en anglais.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="installation.html">Commencer</a>
+            <a class="btn btn-ghost" href="comparaison.html">Comparer avec Odoo.sh</a>
           </div>
         </div>
       </div>

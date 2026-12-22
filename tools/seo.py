@@ -56,6 +56,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 12",
             "description": "Tutorial in inglese: confronto onesto funzione per funzione tra Forgia e Odoo.sh, costo, backup, ambienti, strumenti di sviluppo, monitoraggio, aggiornamenti, alta affidabilità, API, dove vince Forgia, dove vince Odoo.sh, cosa dipende e limiti dichiarati. Registrazione della pagina di confronto di forgiash.com, sottotitoli in quattro lingue.",
         },
+        "video13": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
+            "description": "Tutorial in inglese: domini personalizzati su un branch, record DNS CNAME o A, verifica DNS con esito, certificato Let's Encrypt automatico, redirect HTTP-HTTPS, verifica con curl e openssl, problemi comuni su DNS e porta 80. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -169,6 +173,10 @@ META = {
         "video12": {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 12",
             "description": "English tutorial: an honest, feature-by-feature comparison of Forgia and Odoo.sh, cost, backups, environments, developer tools, monitoring, updates, high availability, API, where Forgia wins, where Odoo.sh wins, what depends and the stated limits. A recording of the forgiash.com comparison page, subtitles in four languages.",
+        },
+        "video13": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
+            "description": "English tutorial: custom domains on a branch, CNAME or A DNS records, DNS check with results, automatic Let's Encrypt certificate, HTTP-to-HTTPS redirect, verification with curl and openssl, common DNS and port 80 issues. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -284,6 +292,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 12",
             "description": "Tutoriel en anglais : comparaison honnête fonction par fonction entre Forgia et Odoo.sh, coût, sauvegardes, environnements, outils de développement, supervision, mises à jour, haute disponibilité, API, où Forgia gagne, où Odoo.sh gagne, ce qui dépend et les limites annoncées. Capture de la page de comparaison de forgiash.com, sous-titres en quatre langues.",
         },
+        "video13": {
+            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 13",
+            "description": "Tutoriel en anglais : domaines personnalisés sur une branche, enregistrements DNS CNAME ou A, vérification DNS avec résultat, certificat Let's Encrypt automatique, redirection HTTP-HTTPS, vérification avec curl et openssl, problèmes courants de DNS et de port 80. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -397,6 +409,10 @@ META = {
         "video12": {
             "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 12",
             "description": "Tutorial en inglés: comparación honesta función por función entre Forgia y Odoo.sh, coste, copias de seguridad, entornos, herramientas de desarrollo, monitorización, actualizaciones, alta disponibilidad, API, dónde gana Forgia, dónde gana Odoo.sh, qué depende y los límites declarados. Grabación de la página de comparación de forgiash.com, subtítulos en cuatro idiomas.",
+        },
+        "video13": {
+            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 13",
+            "description": "Tutorial en inglés: dominios personalizados en una rama, registros DNS CNAME o A, comprobación DNS con resultado, certificado Let's Encrypt automático, redirección HTTP-HTTPS, verificación con curl y openssl, problemas comunes de DNS y puerto 80. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

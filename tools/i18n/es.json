@@ -587,5 +587,8 @@
  "Tutorial: Forgia contro Odoo.sh": "Tutorial: Forgia frente a Odoo.sh",
  "Confronto onesto funzione per funzione tra Forgia e Odoo.sh: dove vince Forgia, dove vince Odoo.sh, cosa dipende dalle esigenze e i limiti dichiarati, dalla tabella di forgiash.com: registrazione della pagina di confronto, in inglese.": "Comparación honesta función por función entre Forgia y Odoo.sh: dónde gana Forgia, dónde gana Odoo.sh, qué depende de tus necesidades y los límites declarados, de la tabla de forgiash.com: grabación de la página de comparación, en inglés.",
  "Leggi il confronto completo": "Leer la comparación completa",
- "Inizia": "Empezar"
+ "Inizia": "Empezar",
+ "Domini personalizzati e HTTPS": "Dominios personalizados y HTTPS",
+ "Tutorial: domini personalizzati e HTTPS": "Tutorial: dominios personalizados y HTTPS",
+ "Aggiungi un dominio personalizzato a un branch, configura il CNAME o il record A, verifica il DNS, ottieni il certificato Let's Encrypt, controlla il redirect HTTP → HTTPS e il certificato e risolvi i problemi più comuni: registrazione reale della console Forgia, in inglese.": "Añade un dominio personalizado a una rama, configura el CNAME o el registro A, comprueba el DNS, obtén el certificado Let's Encrypt, verifica la redirección HTTP → HTTPS y el certificado y resuelve los problemas más comunes: grabación real de la consola Forgia, en inglés."
 }
