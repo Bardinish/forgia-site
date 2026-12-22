@@ -62,7 +62,10 @@ forgia-site/
 │       ├── ep14-nas-docker-compose.{it,en,fr,es}.vtt  Sottotitoli selezionabili Ep. 14 (WebVTT)
 │       ├── ep15-advanced-backups.mp4  Tutorial Ep. 15 (inglese, 1:54, 5,6 MB)
 │       ├── ep15-poster.jpg                Anteprima del player Ep. 15 (1600×900)
-│       └── ep15-advanced-backups.{it,en,fr,es}.vtt  Sottotitoli selezionabili Ep. 15 (WebVTT)
+│       ├── ep15-advanced-backups.{it,en,fr,es}.vtt  Sottotitoli selezionabili Ep. 15 (WebVTT)
+│       ├── ep16-turn-on-the-ai-assistant.mp4  Tutorial Ep. 16 (inglese, 1:47, 5,6 MB)
+│       ├── ep16-poster.jpg                Anteprima del player Ep. 16 (1600×900)
+│       └── ep16-turn-on-the-ai-assistant.{it,en,fr,es}.vtt  Sottotitoli selezionabili Ep. 16 (WebVTT)
 ├── manuali/
 │   ├── Forgia-Manuale-IT.pdf      Italiano, 64 pagine
 │   ├── Forgia-Manual-EN.pdf       Inglese, 64 pagine
@@ -76,7 +79,7 @@ forgia-site/
     └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
 
-Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video elenca tutti e quindici gli episodi (Ep. 01-15) con player e sottotitoli selezionabili; il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`Forgiash/Forgia`, branch `main`).
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video elenca tutti e sedici gli episodi (Ep. 01-16) con player e sottotitoli selezionabili; il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`Forgiash/Forgia`, branch `main`).
 
 ## Modificare i contenuti
 

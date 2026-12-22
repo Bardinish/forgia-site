@@ -68,6 +68,10 @@ META = {
             "name": "Backup avanzati: S3/SFTP, retention e prova di ripristino — tutorial Forgia, episodio 15",
             "description": "Tutorial in inglese: backup avanzati in Forgia, frequenza ogni 6 o 12 ore, giornaliera o settimanale, orario e conservazione, copie fuori dalla VPS su NAS SFTP e bucket S3 con prova di connessione, backup manuale con barra di avanzamento ed esito per destinazione, retention e ripristino di prova in staging con database neutralizzato. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video16": {
+            "name": "Attiva l'assistente AI: fornitore, chiave e modello — tutorial Forgia, episodio 16",
+            "description": "Tutorial in inglese: come attivare l'assistente del manuale di Forgia, Sistema → Assistente, scelta del fornitore tra OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode o servizio compatibile, creazione e salvataggio della chiave API, scelta del modello dal catalogo con filtro free, Salva e prova, domanda dalla console con risposta citata e apertura del PDF del manuale, spegnimento rimuovendo la chiave. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -193,6 +197,10 @@ META = {
         "video15": {
             "name": "Advanced backups: S3/SFTP, retention and restore test — Forgia tutorial, Episode 15",
             "description": "English tutorial: advanced backups in Forgia, frequency every 6 or 12 hours, daily or weekly, time and retention, copies off the VPS to an SFTP NAS and an S3 bucket with connection tests, manual backup with progress bar and per-destination outcome, retention and a restore test into staging with a neutralized database. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video16": {
+            "name": "Turn on the AI assistant: provider, key and model — Forgia tutorial, Episode 16",
+            "description": "English tutorial: how to turn on Forgia's manual assistant, System → Assistant, choosing the provider among OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode or any OpenAI-compatible service, creating and saving the API key, picking a model from the catalogue with the free filter, Save and test, asking a question from the console with a cited answer that opens the manual PDF, and switching it off by removing the key. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -320,6 +328,10 @@ META = {
             "name": "Sauvegardes avancées : S3/SFTP, rétention et test de restauration — tutoriel Forgia, épisode 15",
             "description": "Tutoriel en anglais : sauvegardes avancées dans Forgia, fréquence toutes les 6 ou 12 heures, quotidienne ou hebdomadaire, heure et rétention, copies hors du VPS vers un NAS SFTP et un bucket S3 avec test de connexion, sauvegarde manuelle avec barre de progression et résultat par destination, rétention et restauration de test dans staging avec base neutralisée. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video16": {
+            "name": "Activer l'assistant IA : fournisseur, clé et modèle — tutoriel Forgia, épisode 16",
+            "description": "Tutoriel en anglais : comment activer l'assistant du manuel de Forgia, Système → Assistant, choix du fournisseur parmi OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode ou un service compatible OpenAI, création et enregistrement de la clé API, choix du modèle dans le catalogue avec le filtre free, Enregistrer et tester, question depuis la console avec une réponse citée qui ouvre le PDF du manuel, extinction en retirant la clé. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -445,6 +457,10 @@ META = {
         "video15": {
             "name": "Copias de seguridad avanzadas: S3/SFTP, retención y prueba de restauración — tutorial de Forgia, episodio 15",
             "description": "Tutorial en inglés: copias de seguridad avanzadas en Forgia, frecuencia cada 6 o 12 horas, diaria o semanal, hora y retención, copias fuera de la VPS a un NAS SFTP y un bucket S3 con prueba de conexión, copia manual con barra de progreso y resultado por destino, retención y restauración de prueba en staging con base neutralizada. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video16": {
+            "name": "Activa el asistente de IA: proveedor, clave y modelo — tutorial de Forgia, episodio 16",
+            "description": "Tutorial en inglés: cómo activar el asistente del manual de Forgia, Sistema → Asistente, elección del proveedor entre OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode o un servicio compatible con OpenAI, creación y guardado de la clave API, elección del modelo del catálogo con el filtro free, Guardar y probar, pregunta desde la consola con respuesta citada que abre el PDF del manual, y apagado quitando la clave. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
