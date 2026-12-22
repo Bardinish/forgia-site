@@ -574,5 +574,8 @@
  "Chiedi la cancellazione": "Solicitar la eliminación",
  "Richiesta inviata: i tuoi dati verranno cancellati.": "Solicitud enviada: tus datos se borrarán.",
  "Registrati per gli aggiornamenti": "Registrarse para las actualizaciones",
- "Nuove versioni, correzioni importanti e funzioni nuove: lascia la tua email e ti avvisiamo. Facoltativo, gratuito, e puoi cancellarti quando vuoi.": "Nuevas versiones, correcciones importantes y funciones nuevas: deja tu correo y te avisamos. Opcional, gratuito, y puedes darte de baja cuando quieras."
+ "Nuove versioni, correzioni importanti e funzioni nuove: lascia la tua email e ti avvisiamo. Facoltativo, gratuito, e puoi cancellarti quando vuoi.": "Nuevas versiones, correcciones importantes y funciones nuevas: deja tu correo y te avisamos. Opcional, gratuito, y puedes darte de baja cuando quieras.",
+ "Editor JupyterLab e assistente del manuale": "Editor JupyterLab y asistente del manual",
+ "Tutorial: editor JupyterLab e assistente del manuale": "Tutorial: editor JupyterLab y asistente del manual",
+ "Apri l'editor online su un branch di sviluppo, esegui un notebook con la shell di Odoo, riavvia Odoo dopo una modifica e chiedi all'assistente del manuale, che risponde solo dal manuale: registrazione reale della console Forgia e di JupyterLab, in inglese.": "Abre el editor en línea en una rama de desarrollo, ejecuta un notebook con la shell de Odoo, reinicia Odoo tras un cambio y pregunta al asistente del manual, que responde solo con el manual: grabación real de la consola Forgia y de JupyterLab, en inglés."
 }

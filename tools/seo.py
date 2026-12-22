@@ -40,6 +40,10 @@ META = {
             "name": "Staging, branches and promotion to production — Forgia tutorial, Episode 8",
             "description": "Tutorial in inglese: branch di staging e di sviluppo, copia neutralizzata del database di produzione, Deploy to production con merge su GitHub e backup pre-deploy automatico. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video9": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 9",
+            "description": "Tutorial in inglese: editor JupyterLab su un branch di sviluppo con codice, terminale e notebook sulla shell di Odoo, Restart Odoo, odoo-update e assistente del manuale che risponde solo dal manuale e apre il PDF. Registrazione reale della console Forgia e di JupyterLab, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -137,6 +141,10 @@ META = {
         "video8": {
             "name": "Staging, branches and promotion to production — Forgia tutorial, Episode 8",
             "description": "English tutorial: staging and development branches, the neutralized copy of the production database, Deploy to production with the GitHub merge and an automatic pre-deploy backup. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video9": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 9",
+            "description": "English tutorial: the JupyterLab editor on a development branch with code, terminal and notebooks on the Odoo shell, Restart Odoo, odoo-update and the manual assistant that answers only from the manual and opens the PDF. A real recording of the Forgia console and JupyterLab, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -236,6 +244,10 @@ META = {
             "name": "Staging, branches and promotion to production — tutoriel Forgia, épisode 8",
             "description": "Tutoriel en anglais : branches de staging et de développement, copie neutralisée de la base de données de production, Mettre en production avec fusion sur GitHub et sauvegarde automatique avant déploiement. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video9": {
+            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 9",
+            "description": "Tutoriel en anglais : l'éditeur JupyterLab sur une branche de développement avec code, terminal et notebooks sur le shell Odoo, Restart Odoo, odoo-update et l'assistant du manuel qui répond uniquement à partir du manuel et ouvre le PDF. De vraies captures de la console Forgia et de JupyterLab, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -333,6 +345,10 @@ META = {
         "video8": {
             "name": "Staging, branches and promotion to production — tutorial de Forgia, episodio 8",
             "description": "Tutorial en inglés: ramas de staging y de desarrollo, copia neutralizada de la base de datos de producción, Pasar a producción con fusión en GitHub y copia de seguridad automática previa al despliegue. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video9": {
+            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 9",
+            "description": "Tutorial en inglés: el editor JupyterLab en una rama de desarrollo con código, terminal y notebooks sobre la shell de Odoo, Restart Odoo, odoo-update y el asistente del manual que responde solo con el manual y abre el PDF. Grabación real de la consola Forgia y de JupyterLab, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
