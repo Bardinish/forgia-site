@@ -84,6 +84,10 @@ META = {
             "name": "La build è fallita, e adesso? Leggi il log, copialo, correggi e ricostruisci — tutorial Forgia, episodio 18",
             "description": "Tutorial in inglese: cosa fare quando una build di Forgia fallisce, lettura del log dal fondo con errori in rosso, avvisi in giallo e comandi in azzurro, Copia tutto il log negli appunti, tre errori tipici su un branch di sviluppo (libreria Python mancante in requirements.txt, campo sbagliato in una vista con ParseError, dipendenza Odoo mancante nel manifest), la correzione e Ricostruisci fino alla build riuscita. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video19": {
+            "name": "Build di sviluppo su misura: dati tra le build, moduli e test, un'altra versione di Odoo per branch — tutorial Forgia, episodio 19",
+            "description": "Tutorial in inglese: le opzioni della scheda Branch di Forgia per i branch di sviluppo, Database tra una build e l'altra per mantenere i dati, Moduli da installare da un elenco, Test e Test tag, versione di Odoo diversa per branch con conferma e ricreazione del database (Odoo 20.0), log della build con moduli scelti e test. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -225,6 +229,10 @@ META = {
         "video18": {
             "name": "The build failed, now what? Read the log, copy it, fix and rebuild — Forgia tutorial, Episode 18",
             "description": "English tutorial: what to do when a Forgia build fails, reading the log from the bottom with errors in red, warnings in yellow and commands in light blue, Copy the whole log to the clipboard, three classic errors on a development branch (missing Python library in requirements.txt, wrong field in a view with a ParseError, missing Odoo dependency in the manifest), the fix and Rebuild until the build succeeds. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video19": {
+            "name": "Development builds on your terms: keep the data between builds, choose modules and tests, another Odoo version per branch — Forgia tutorial, Episode 19",
+            "description": "English tutorial: the Branch tab options that Forgia gives to every development branch, Database between builds to keep the data, Modules to install from a list, Tests and Test tags, a different Odoo version per branch with confirmation and database recreated (Odoo 20.0), build log with chosen modules and tests. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -368,6 +376,10 @@ META = {
             "name": "La build a échoué, et maintenant ? Lire le journal, le copier, corriger et relancer — tutoriel Forgia, épisode 18",
             "description": "Tutoriel en anglais : que faire quand une build de Forgia échoue, lire le journal par le bas avec les erreurs en rouge, les avertissements en jaune et les commandes en bleu clair, Copier tout le log dans le presse-papiers, trois erreurs classiques sur une branche de développement (bibliothèque Python manquante dans requirements.txt, champ erroné dans une vue avec ParseError, dépendance Odoo manquante dans le manifeste), la correction et Reconstruire jusqu'à la build réussie. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video19": {
+            "name": "Builds de développement sur mesure : garder les données entre builds, choisir modules et tests, une autre version d'Odoo par branche — tutoriel Forgia, épisode 19",
+            "description": "Tutoriel en anglais : les options de l'onglet Branch de Forgia pour chaque branche de développement, Base de données entre les builds pour garder les données, Modules à installer depuis une liste, Tests et Test tags, une autre version d'Odoo par branche avec confirmation et base recréée (Odoo 20.0), journal de la build avec modules choisis et tests. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -509,6 +521,10 @@ META = {
         "video18": {
             "name": "¿La build ha fallado y ahora? Leer el log, copiarlo, corregir y reconstruir — tutorial de Forgia, episodio 18",
             "description": "Tutorial en inglés: qué hacer cuando una build de Forgia falla, lectura del log desde abajo con errores en rojo, avisos en amarillo y comandos en azul claro, Copiar todo el log al portapapeles, tres errores típicos en una rama de desarrollo (librería Python que falta en requirements.txt, campo equivocado en una vista con ParseError, dependencia de Odoo que falta en el manifest), la corrección y Reconstruir hasta la build correcta. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video19": {
+            "name": "Builds de desarrollo a medida: conservar los datos entre builds, elegir módulos y tests, otra versión de Odoo por rama — tutorial de Forgia, episodio 19",
+            "description": "Tutorial en inglés: las opciones de la pestaña Branch de Forgia para cada rama de desarrollo, Base de datos entre builds para conservar los datos, Módulos a instalar desde una lista, Tests y Test tags, otra versión de Odoo por rama con confirmación y base recreada (Odoo 20.0), log de la build con módulos elegidos y tests. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
