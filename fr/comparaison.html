@@ -152,19 +152,19 @@
               <tr>
                 <td>Coût</td>
                 <td>Licence Odoo par utilisateur plus hébergement à la consommation : workers, stockage, staging supplémentaires, serveur dédié.</td>
-                <td>Aucun abonnement d'hébergement : vous ne payez que le serveur. La licence Enterprise par utilisateur reste due ; avec Community, aucune licence.</td>
+                <td>Aucun abonnement d'hébergement : vous payez le serveur, plus un second VPS si vous voulez le serveur de secours, et vous y consacrez le temps de gestion. La licence Enterprise par utilisateur reste due ; avec Community, aucune licence.</td>
                 <td><span class="verdict verdict-forgia">Forgia +</span></td>
               </tr>
               <tr>
                 <td>Sauvegardes</td>
-                <td>Production quotidienne : 7 quotidiennes, 4 hebdomadaires, 3 mensuelles sur 3 serveurs. Manuelles 3 jours, max 5 par jour. Staging manuel seulement, développement jamais.</td>
-                <td>Fréquence et rétention au choix, pré-déploiement avant chaque build de production, sauvegardes manuelles jamais supprimées, copies vers plusieurs destinations SFTP/S3, sauvegardes automatiques du staging aussi.</td>
+                <td>Production quotidienne : 7 quotidiennes, 4 hebdomadaires, 3 mensuelles, avec copies sur 3 serveurs déjà incluses. Sauvegarde automatique aussi avant la mise à jour de modules ou de dépendances Python. Manuelles 3 jours, max 5 par jour. Staging manuel seulement, développement jamais.</td>
+                <td>Fréquence et rétention au choix, pré-déploiement avant chaque build de production, sauvegardes manuelles jamais supprimées, sauvegardes automatiques du staging aussi. Copies externes vers plusieurs destinations SFTP/S3, à configurer : sans elles, les sauvegardes restent sur le même serveur.</td>
                 <td><span class="verdict verdict-forgia">Forgia +</span></td>
               </tr>
               <tr>
                 <td>Environnements et déploiements</td>
                 <td>Production, staging neutralisé, développement avec démo et tests. Staging supplémentaire payant ; bases de staging supprimées après un mois, de développement après environ 3 jours.</td>
-                <td>Les mêmes trois environnements, staging illimité et gratuit, bases de données persistantes, et pour chaque branche le choix entre une nouvelle base, une base conservée ou une copie neutralisée de la production.</td>
+                <td>Les mêmes trois environnements, staging gratuit et sans limite de nombre (la RAM et le disque de votre serveur comptent), bases de données persistantes. Pour chaque branche de développement, vous choisissez entre une nouvelle base, une base conservée ou une copie neutralisée de la production.</td>
                 <td><span class="verdict verdict-forgia">Forgia +</span></td>
               </tr>
               <tr>
@@ -175,8 +175,8 @@
               </tr>
               <tr>
                 <td>Outils de développement</td>
-                <td>Éditeur en ligne avec terminaux, consoles Python et Odoo, Jupyter, même en production ; profiler ; shell web interactif multi-onglets ; SSH par collaborateur.</td>
-                <td>SSH root au serveur ; shell dans le conteneur une commande à la fois ; éditeur en ligne JupyterLab sur développement et staging, avec terminal interactif et notebooks avec le shell Odoo ; journal des requêtes lentes et journaux en direct. Aucun éditeur en production, aucun profiler.</td>
+                <td>Éditeur en ligne avec terminaux, consoles Python et Odoo, Jupyter, même en production, où le code est en lecture seule ; profiler ; shell web interactif multi-onglets ; SSH par collaborateur ; journal des requêtes lentes et journaux en direct.</td>
+                <td>SSH par collaborateur, avec sa propre clé et les permissions de son rôle ; SSH root au serveur ; shell dans la console une commande à la fois ; éditeur en ligne JupyterLab sur développement et staging, avec terminal interactif et notebooks avec le shell Odoo ; journal des requêtes lentes et journaux en direct. Aucun éditeur en production, aucun profiler.</td>
                 <td><span class="verdict verdict-odoosh">Odoo.sh +</span></td>
               </tr>
               <tr>
@@ -194,7 +194,7 @@
               <tr>
                 <td>Migration de version</td>
                 <td>Onglet Upgrade : migration de production et de staging avec le service Odoo, le jour choisi.</td>
-                <td>Testez la migration de la production sur une branche de développement avec le service Odoo et téléchargez le rapport ; ensuite passage guidé de la production à la version testée, avec site arrêté, migration refaite sur les données les plus récentes et retour arrière automatique.</td>
+                <td>Testez la migration de la production sur une branche de développement avec le même service Odoo (un abonnement Enterprise est requis) et téléchargez le rapport ; ensuite passage guidé de la production à la version testée, avec site arrêté, migration refaite sur les données les plus récentes et retour arrière automatique. Le verdict compare les fonctions : le résultat dépend de vos données et de vos modules.</td>
                 <td><span class="verdict verdict-pari">Égalité</span></td>
               </tr>
               <tr>
@@ -212,7 +212,7 @@
               <tr>
                 <td>Accès et rôles</td>
                 <td>Comptes GitHub uniquement ; Admin, Tester et Developer par projet ; seuls les Admin voient les paramètres et l'audit.</td>
-                <td>Utilisateurs locaux avec TOTP, connexion GitHub facultative, jeton d'urgence ; les mêmes rôles plus un Admin global ; journal d'un an.</td>
+                <td>Utilisateurs locaux avec TOTP, connexion GitHub facultative, jeton d'urgence ; les mêmes rôles plus un Admin global.</td>
                 <td><span class="verdict verdict-forgia">Forgia +</span></td>
               </tr>
               <tr>
@@ -241,9 +241,9 @@
               </tr>
               <tr>
                 <td>Accès public et liens de démonstration</td>
-                <td>Réglage Allow public access : les visiteurs peuvent ouvrir les builds de développement et leurs journaux.</td>
+                <td>Réglage Allow public access : la page des builds devient publique et les visiteurs peuvent ouvrir les builds de développement avec leurs journaux, leur shell et leurs e-mails. Pour la production et le staging, ils ne voient que le statut.</td>
                 <td>Lien public pour les clients sur développement et staging : ouvre Odoo comme l'utilisateur de la base de données que vous choisissez, avec expiration (de 1 à 90 jours ou aucune), limite d'ouvertures et chaque accès dans le journal. La production n'a jamais de lien public et les journaux des builds restent privés.</td>
-                <td><span class="verdict verdict-pari">Égalité</span></td>
+                <td><span class="verdict verdict-dipende">Cela dépend</span></td>
               </tr>
               <tr>
                 <td>Extensions et système</td>
@@ -253,9 +253,9 @@
               </tr>
               <tr>
                 <td>Cycle de vie des versions</td>
-                <td>Au bout de trois ans et demi, l'abonnement coûte 25 % de plus ; au bout de six ans, la version est retirée et les bases de données sont bloquées.</td>
-                <td>Aucune échéance imposée : gardez la version que vous voulez, à vos risques.</td>
-                <td><span class="verdict verdict-forgia">Forgia +</span></td>
+                <td>Correctifs de sécurité pendant environ trois ans (support standard). Au bout de trois ans et demi, l'abonnement coûte 25 % de plus ; au bout de six ans, la version est retirée et les bases de données sont bloquées.</td>
+                <td>Aucune échéance imposée : gardez la version que vous voulez, à vos risques, car une fois le support standard terminé, Odoo ne publie plus de correctifs de sécurité. Avec un abonnement Enterprise, le supplément de 25 % d'Odoo s'applique aussi sur votre propre serveur.</td>
+                <td><span class="verdict verdict-dipende">Cela dépend</span></td>
               </tr>
             </tbody>
           </table>
@@ -272,10 +272,10 @@
             <h3>Où Forgia gagne</h3>
             <ul class="checklist">
               <li>Souveraineté des données et accès root : tout reste sur votre serveur.</li>
-              <li>Coût prévisible : aucun coût par worker, stockage ou branche de staging.</li>
-              <li>Politique de sauvegarde : les manuelles n'expirent pas, copies hors site vers plusieurs destinations, staging compris.</li>
+              <li>Coût prévisible : aucun abonnement par worker, stockage ou branche de staging. Le serveur et sa gestion restent à votre charge.</li>
+              <li>Politique de sauvegarde : les manuelles n'expirent pas, staging compris, copies hors site vers les destinations que vous configurez.</li>
               <li>API de la plateforme et journal des actions d'un an.</li>
-              <li>Aucun blocage imposé des versions ; extensions PostgreSQL et images personnalisées possibles.</li>
+              <li>Extensions PostgreSQL et images personnalisées possibles ; aucun blocage imposé des versions, mais celles hors support ne reçoivent plus de correctifs de sécurité.</li>
               <li>Quatre langues dans la console avec aide PDF contextuelle et assistant du manuel facultatif.</li>
             </ul>
           </article>
@@ -284,9 +284,9 @@
             <h3>Où Odoo.sh gagne</h3>
             <ul class="checklist">
               <li>Zéro infrastructure : ni serveur, ni système d'exploitation, ni Docker, ni DNS à maintenir.</li>
-              <li>Éditeur en ligne même en production, profiler, shell interactif multi-onglets et SSH pour chaque collaborateur.</li>
+              <li>Éditeur en ligne même en production (avec le code en lecture seule), profiler et shell web interactif multi-onglets.</li>
               <li>Surveillance plus poussée : stockage, trafic HTTP, temps de réponse et métriques e-mail.</li>
-              <li>Haute disponibilité gérée, surveillance 24/7 et sauvegardes sur trois serveurs.</li>
+              <li>Haute disponibilité gérée, surveillance 24/7 et sauvegardes sur trois serveurs déjà incluses, sans rien configurer.</li>
               <li>Mises à jour du cœur automatiques chaque semaine, production comprise.</li>
               <li>Sources Enterprise et gestion de l'abonnement incluses dans la plateforme.</li>
             </ul>
@@ -304,12 +304,12 @@
         <div class="stats reveal">
           <div class="stat"><b>3</b><span>environnements : production, staging, développement</span></div>
           <div class="stat"><b>4</b><span>langues dans la console, chacune avec son manuel PDF</span></div>
-          <div class="stat"><b>∞</b><span>branches de staging, sans frais supplémentaires</span></div>
+          <div class="stat"><b>∞</b><span>branches de staging sans frais supplémentaires, tant que la RAM et le disque suffisent</span></div>
           <div class="stat"><b>1</b><span>API REST avec canaux WebSocket</span></div>
         </div>
         <div class="callout mt-3 reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-          <p><span>Sources : documentation Odoo.sh 20.0 (Getting started, Branches, Builds, Settings, Online editor, Advanced topics) et tarifs/FAQ d'Odoo.sh vérifiés en décembre 2026 ; code et manuels de Forgia. Les fonctions et les prix d'Odoo.sh peuvent changer.</span></p>
+          <p><span>Sources : documentation Odoo.sh 20.0 (Getting started, Branches, Builds, Settings, Online editor, Advanced topics), tarifs/FAQ d'Odoo.sh, page Standard and extended support et contrat Odoo Enterprise, vérifiés en décembre 2026 ; code et manuels de Forgia. Les fonctions et les prix d'Odoo.sh peuvent changer.</span></p>
         </div>
       </div>
     </section>

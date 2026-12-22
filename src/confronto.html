@@ -70,19 +70,19 @@
               <tr>
                 <td data-en="Cost">Costo</td>
                 <td data-en="Odoo licence per user plus usage-based hosting: workers, storage, extra staging, dedicated server.">Licenza Odoo per utente più hosting a consumo: worker, storage, staging extra, server dedicato.</td>
-                <td data-en="No hosting fee: you only pay for the server. The Enterprise licence per user still applies; Community needs no licence.">Nessun canone di hosting: paghi solo il server. La licenza Enterprise per utente resta dovuta; con Community nessuna licenza.</td>
+                <td data-en="No hosting fee: you pay for the server, plus a second VPS if you want a standby, and you put in the time to run it. The Enterprise licence per user still applies; Community needs no licence.">Nessun canone di hosting: paghi il server, più una seconda VPS se vuoi la riserva, e ci metti il tempo per gestirlo. La licenza Enterprise per utente resta dovuta; con Community nessuna licenza.</td>
                 <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
               </tr>
               <tr>
                 <td data-en="Backups">Backup</td>
-                <td data-en="Daily production backups: 7 daily, 4 weekly, 3 monthly on 3 servers. Manual backups last 3 days, at most 5 a day. Staging manual only, development never.">Produzione giornaliera: 7 giornalieri, 4 settimanali, 3 mensili su 3 server. Manuali 3 giorni, max 5 al giorno. Staging solo manuale, sviluppo mai.</td>
-                <td data-en="Your own frequency and retention, a pre-deploy backup before every production build, manual backups never deleted, copies to several SFTP/S3 targets, automatic staging backups too.">Frequenza e retention a scelta, pre-deploy prima di ogni build di produzione, manuali mai cancellati, copie su più destinazioni SFTP/S3, backup automatici anche dello staging.</td>
+                <td data-en="Daily production backups: 7 daily, 4 weekly, 3 monthly, with copies on 3 servers already included. Automatic backup before module or Python dependency updates too. Manual backups last 3 days, at most 5 a day. Staging manual only, development never.">Produzione giornaliera: 7 giornalieri, 4 settimanali, 3 mensili, con copie su 3 server già incluse. Backup automatico anche prima di aggiornare moduli o dipendenze Python. Manuali 3 giorni, max 5 al giorno. Staging solo manuale, sviluppo mai.</td>
+                <td data-en="Your own frequency and retention, a pre-deploy backup before every production build, manual backups never deleted, automatic staging backups too. Off-site copies to several SFTP/S3 targets, which you have to set up: without them, backups stay on the same server.">Frequenza e retention a scelta, pre-deploy prima di ogni build di produzione, manuali mai cancellati, backup automatici anche dello staging. Copie esterne su più destinazioni SFTP/S3, da configurare: senza, i backup restano sullo stesso server.</td>
                 <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
               </tr>
               <tr>
                 <td data-en="Environments and deploys">Ambienti e deploy</td>
                 <td data-en="Production, neutralized staging, development with demo data and tests. Extra staging is paid; staging databases are deleted after one month, development after about 3 days.">Produzione, staging neutralizzato, sviluppo con demo e test. Staging extra a pagamento; database di staging cancellati dopo un mese, di sviluppo dopo circa 3 giorni.</td>
-                <td data-en="The same three environments, unlimited free staging, persistent databases, and per-branch choice between a fresh database, a kept one or a neutralized production copy.">Stessi tre ambienti, staging illimitati e gratuiti, database persistenti, e per ogni branch la scelta tra database nuovo, mantenuto o copia neutralizzata della produzione.</td>
+                <td data-en="The same three environments, free staging with no set number (your server's RAM and disk are the limit), persistent databases. For each development branch you choose a fresh database, a kept one or a neutralized production copy.">Stessi tre ambienti, staging gratuiti e senza limite di numero (contano RAM e disco del tuo server), database persistenti. Per ogni branch di sviluppo scegli tra database nuovo, mantenuto o copia neutralizzata della produzione.</td>
                 <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
               </tr>
               <tr>
@@ -93,8 +93,8 @@
               </tr>
               <tr>
                 <td data-en="Developer tools">Strumenti di sviluppo</td>
-                <td data-en="Online editor with terminals, Python and Odoo consoles, Jupyter, on production too; profiler; multi-tab interactive web shell; SSH per collaborator.">Editor online con terminali, console Python e Odoo, Jupyter, anche in produzione; profiler; shell web interattiva multi-scheda; SSH per collaboratore.</td>
-                <td data-en="Root SSH to the server; one-command shell in the container; JupyterLab online editor on development and staging, with an interactive terminal and notebooks with the Odoo shell; slow-query log and live logs. No editor on production, no profiler.">SSH root al server; shell nel container un comando alla volta; editor online JupyterLab su sviluppo e staging, con terminale interattivo e notebook con la shell di Odoo; log delle query lente e log in diretta. Nessun editor in produzione, nessun profiler.</td>
+                <td data-en="Online editor with terminals, Python and Odoo consoles, Jupyter, on production too, where the code is read-only; profiler; multi-tab interactive web shell; SSH per collaborator; slow-query log and live logs.">Editor online con terminali, console Python e Odoo, Jupyter, anche in produzione, dove il codice è in sola lettura; profiler; shell web interattiva multi-scheda; SSH per collaboratore; log delle query lente e log in diretta.</td>
+                <td data-en="SSH per collaborator, with their own key and their role's permissions; root SSH to the server; one-command shell in the console; JupyterLab online editor on development and staging, with an interactive terminal and notebooks with the Odoo shell; slow-query log and live logs. No editor on production, no profiler.">SSH per collaboratore, con la sua chiave e i permessi del suo ruolo; SSH root al server; shell nella console un comando alla volta; editor online JupyterLab su sviluppo e staging, con terminale interattivo e notebook con la shell di Odoo; log delle query lente e log in diretta. Nessun editor in produzione, nessun profiler.</td>
                 <td><span class="verdict verdict-odoosh" data-en="Odoo.sh +">Odoo.sh +</span></td>
               </tr>
               <tr>
@@ -112,7 +112,7 @@
               <tr>
                 <td data-en="Version migration">Migrazione di versione</td>
                 <td data-en="Upgrade tab: production and staging migration with Odoo's service, on the day you choose.">Scheda Upgrade: migrazione di produzione e staging con il servizio Odoo, nel giorno scelto.</td>
-                <td data-en="Test the production migration on a development branch with Odoo's service and download the report; then a guided switch of production to the tested version, with the site stopped, the migration rerun on the latest data and automatic rollback.">Prova la migrazione della produzione su un branch di sviluppo con il servizio Odoo e scarica il rapporto; poi passaggio guidato della produzione alla versione provata, con sito fermo, migrazione rifatta sui dati più recenti e ritorno indietro automatico.</td>
+                <td data-en="Test the production migration on a development branch with the same Odoo service (an Enterprise subscription is required) and download the report; then a guided switch of production to the tested version, with the site stopped, the migration rerun on the latest data and automatic rollback. The verdict compares features: the outcome depends on your data and modules.">Prova la migrazione della produzione su un branch di sviluppo con lo stesso servizio Odoo (serve un abbonamento Enterprise) e scarica il rapporto; poi passaggio guidato della produzione alla versione provata, con sito fermo, migrazione rifatta sui dati più recenti e ritorno indietro automatico. Il verdetto confronta le funzioni: l'esito dipende dai tuoi dati e moduli.</td>
                 <td><span class="verdict verdict-pari" data-en="Tie">Pari</span></td>
               </tr>
               <tr>
@@ -130,7 +130,7 @@
               <tr>
                 <td data-en="Access and roles">Accesso e ruoli</td>
                 <td data-en="GitHub accounts only; Admin, Tester and Developer per project; only Admins see settings and audit.">Solo account GitHub; Admin, Tester e Developer per progetto; solo gli Admin vedono impostazioni e audit.</td>
-                <td data-en="Local users with TOTP, optional GitHub login, emergency token; the same roles plus a global admin; one-year audit log.">Utenti locali con TOTP, accesso GitHub facoltativo, token di emergenza; gli stessi ruoli più un Admin globale; registro di un anno.</td>
+                <td data-en="Local users with TOTP, optional GitHub login, emergency token; the same roles plus a global admin.">Utenti locali con TOTP, accesso GitHub facoltativo, token di emergenza; gli stessi ruoli più un Admin globale.</td>
                 <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
               </tr>
               <tr>
@@ -159,9 +159,9 @@
               </tr>
               <tr>
                 <td data-en="Public access and demo links">Accesso pubblico e link demo</td>
-                <td data-en="Allow public access setting: visitors can open development builds and their logs.">Impostazione Allow public access: i visitatori possono aprire le build di sviluppo e i loro log.</td>
+                <td data-en="Allow public access setting: the builds page becomes public and visitors can open development builds with their logs, shell and emails. For production and staging they only see the status.">Impostazione Allow public access: la pagina delle build diventa pubblica e i visitatori possono aprire le build di sviluppo con log, shell ed email. Di produzione e staging vedono solo lo stato.</td>
                 <td data-en="Public demo link for customers on development and staging: opens Odoo as the database user you choose, with expiry (1 to 90 days or none), rate limits and every opening in the audit log. Production never has a public link, and build logs stay private.">Link pubblico per i clienti su sviluppo e staging: apre Odoo come l'utente del database che scegli, con scadenza (da 1 a 90 giorni o nessuna), limite di aperture e ogni accesso nel registro. La produzione non ha mai un link pubblico e i log delle build restano privati.</td>
-                <td><span class="verdict verdict-pari" data-en="Tie">Pari</span></td>
+                <td><span class="verdict verdict-dipende" data-en="It depends">Dipende</span></td>
               </tr>
               <tr>
                 <td data-en="Extensions and system">Estensioni e sistema</td>
@@ -171,9 +171,9 @@
               </tr>
               <tr>
                 <td data-en="Version life cycle">Ciclo di vita versioni</td>
-                <td data-en="After three and a half years the subscription costs 25% more; after six years the version is retired and databases are blocked.">Dopo tre anni e mezzo l'abbonamento costa il 25% in più; dopo sei anni la versione è dismessa e i database vengono bloccati.</td>
-                <td data-en="No imposed deadline: keep the version you want, at your own risk.">Nessun blocco imposto: tieni la versione che vuoi, a tuo rischio.</td>
-                <td><span class="verdict verdict-forgia" data-en="Forgia +">Forgia +</span></td>
+                <td data-en="Security fixes for about three years (standard support). After three and a half years the subscription costs 25% more; after six years the version is retired and databases are blocked.">Correzioni di sicurezza per circa tre anni (supporto standard). Dopo tre anni e mezzo l'abbonamento costa il 25% in più; dopo sei anni la versione è dismessa e i database vengono bloccati.</td>
+                <td data-en="No imposed deadline: keep the version you want, at your own risk, because once standard support ends Odoo no longer releases security fixes. With an Enterprise subscription, Odoo's 25% surcharge applies on your own server too.">Nessun blocco imposto: tieni la versione che vuoi, a tuo rischio, perché finito il supporto standard Odoo non pubblica più correzioni di sicurezza. Con un abbonamento Enterprise il supplemento del 25% di Odoo vale anche sul tuo server.</td>
+                <td><span class="verdict verdict-dipende" data-en="It depends">Dipende</span></td>
               </tr>
             </tbody>
           </table>
@@ -190,10 +190,10 @@
             <h3 data-en="Where Forgia wins">Dove Forgia vince</h3>
             <ul class="checklist">
               <li data-en="Data sovereignty and root access: everything stays on your server.">Sovranità dei dati e accesso root: tutto resta sul tuo server.</li>
-              <li data-en="Predictable cost: no fee per worker, storage or staging branch.">Costo prevedibile: nessun costo per worker, storage o branch di staging.</li>
-              <li data-en="Backup policy: manual backups never expire, off-site copies to multiple targets, staging included.">Politica di backup: i manuali non scadono, copie fuori sede su più destinazioni, staging compreso.</li>
+              <li data-en="Predictable cost: no fee per worker, storage or staging branch. The server and its upkeep are on you.">Costo prevedibile: nessun canone per worker, storage o branch di staging. Restano a tuo carico il server e la sua gestione.</li>
+              <li data-en="Backup policy: manual backups never expire, staging included, off-site copies to the targets you set up.">Politica di backup: i manuali non scadono, staging compreso, copie fuori sede sulle destinazioni che configuri tu.</li>
               <li data-en="Platform API and one-year audit log.">API della piattaforma e registro delle azioni di un anno.</li>
-              <li data-en="No forced version retirement; PostgreSQL extensions and custom images are allowed.">Nessun blocco imposto delle versioni; estensioni PostgreSQL e immagini personalizzate possibili.</li>
+              <li data-en="PostgreSQL extensions and custom images are allowed; no forced version retirement, but unsupported versions get no security fixes.">Estensioni PostgreSQL e immagini personalizzate possibili; nessun blocco imposto delle versioni, ma quelle fuori supporto restano senza correzioni di sicurezza.</li>
               <li data-en="Four console languages with contextual PDF help and an optional manual assistant.">Quattro lingue nella console con help PDF contestuale e assistente del manuale facoltativo.</li>
             </ul>
           </article>
@@ -202,9 +202,9 @@
             <h3 data-en="Where Odoo.sh wins">Dove Odoo.sh vince</h3>
             <ul class="checklist">
               <li data-en="Zero infrastructure: no server, OS, Docker or DNS to maintain.">Zero infrastruttura: niente server, sistema operativo, Docker o DNS da mantenere.</li>
-              <li data-en="Online editor on production too, profiler, interactive multi-tab shell and SSH for every collaborator.">Editor online anche in produzione, profiler, shell interattiva multi-scheda e SSH per ogni collaboratore.</li>
+              <li data-en="Online editor on production too (with read-only code), profiler and interactive multi-tab web shell.">Editor online anche in produzione (con il codice in sola lettura), profiler e shell web interattiva multi-scheda.</li>
               <li data-en="Deeper monitoring: storage, HTTP traffic, response times and email metrics.">Monitoraggio più profondo: storage, traffico HTTP, tempi di risposta e metriche email.</li>
-              <li data-en="Managed high availability, 24/7 monitoring and backups on three servers.">Alta affidabilità gestita, monitoraggio 24/7 e backup su tre server.</li>
+              <li data-en="Managed high availability, 24/7 monitoring and backups on three servers already included, with nothing to set up.">Alta affidabilità gestita, monitoraggio 24/7 e backup su tre server già inclusi, senza configurare nulla.</li>
               <li data-en="Automatic weekly core updates, production included.">Aggiornamenti core automatici ogni settimana, produzione compresa.</li>
               <li data-en="Enterprise sources and subscription management included in the platform.">Sorgenti Enterprise e gestione dell'abbonamento incluse nella piattaforma.</li>
             </ul>
@@ -222,12 +222,12 @@
         <div class="stats reveal">
           <div class="stat"><b>3</b><span data-en="environments: production, staging, development">ambienti: produzione, staging, sviluppo</span></div>
           <div class="stat"><b>4</b><span data-en="console languages, each with its own PDF manual">lingue nella console, ognuna con il suo manuale PDF</span></div>
-          <div class="stat"><b>∞</b><span data-en="staging branches, with no extra fee">branch di staging, senza costi aggiuntivi</span></div>
+          <div class="stat"><b>∞</b><span data-en="staging branches with no extra fee, as long as RAM and disk allow">branch di staging senza costi aggiuntivi, finché bastano RAM e disco</span></div>
           <div class="stat"><b>1</b><span data-en="REST API with WebSocket channels">API REST con canali WebSocket</span></div>
         </div>
         <div class="callout mt-3 reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-          <p><span data-en="Sources: Odoo.sh 20.0 documentation (Getting started, Branches, Builds, Settings, Online editor, Advanced topics) and Odoo.sh pricing/FAQ, checked in December 2026; Forgia source code and manuals. Odoo.sh features and prices can change.">Fonti: documentazione Odoo.sh 20.0 (Getting started, Branches, Builds, Settings, Online editor, Advanced topics) e prezzi/FAQ di Odoo.sh, verificati a dicembre 2026; codice e manuali di Forgia. Funzioni e prezzi di Odoo.sh possono cambiare.</span></p>
+          <p><span data-en="Sources: Odoo.sh 20.0 documentation (Getting started, Branches, Builds, Settings, Online editor, Advanced topics), Odoo.sh pricing/FAQ, the Standard and extended support page and the Odoo Enterprise agreement, checked in December 2026; Forgia source code and manuals. Odoo.sh features and prices can change.">Fonti: documentazione Odoo.sh 20.0 (Getting started, Branches, Builds, Settings, Online editor, Advanced topics), prezzi/FAQ di Odoo.sh, pagina Standard and extended support e contratto Odoo Enterprise, verificati a dicembre 2026; codice e manuali di Forgia. Funzioni e prezzi di Odoo.sh possono cambiare.</span></p>
         </div>
       </div>
     </section>
