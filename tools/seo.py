@@ -44,6 +44,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 9",
             "description": "Tutorial in inglese: editor JupyterLab su un branch di sviluppo con codice, terminale e notebook sulla shell di Odoo, Restart Odoo, odoo-update e assistente del manuale che risponde solo dal manuale e apre il PDF. Registrazione reale della console Forgia e di JupyterLab, sottotitoli in quattro lingue.",
         },
+        "video10": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 10",
+            "description": "Tutorial in inglese: server di riserva su una seconda VPS con replica in streaming del database e copia dei file, Promuovi con conferma PROMOTE, isolamento del vecchio principale, riavvio delle istanze come build failover e spostamento del DNS. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -145,6 +149,10 @@ META = {
         "video9": {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 9",
             "description": "English tutorial: the JupyterLab editor on a development branch with code, terminal and notebooks on the Odoo shell, Restart Odoo, odoo-update and the manual assistant that answers only from the manual and opens the PDF. A real recording of the Forgia console and JupyterLab, subtitles in four languages.",
+        },
+        "video10": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 10",
+            "description": "English tutorial: standby server on a second VPS with streaming database replication and file copy, Promote with PROMOTE confirmation, isolation of the old primary, instances restarted as failover builds and the DNS move. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -248,6 +256,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 9",
             "description": "Tutoriel en anglais : l'éditeur JupyterLab sur une branche de développement avec code, terminal et notebooks sur le shell Odoo, Restart Odoo, odoo-update et l'assistant du manuel qui répond uniquement à partir du manuel et ouvre le PDF. De vraies captures de la console Forgia et de JupyterLab, sous-titres en quatre langues.",
         },
+        "video10": {
+            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 10",
+            "description": "Tutoriel en anglais : serveur de secours sur un second VPS avec réplique en streaming de la base de données et copie des fichiers, Promouvoir avec confirmation PROMOTE, isolement de l'ancien principal, redémarrage des instances en builds failover et déplacement du DNS. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -349,6 +361,10 @@ META = {
         "video9": {
             "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 9",
             "description": "Tutorial en inglés: el editor JupyterLab en una rama de desarrollo con código, terminal y notebooks sobre la shell de Odoo, Restart Odoo, odoo-update y el asistente del manual que responde solo con el manual y abre el PDF. Grabación real de la consola Forgia y de JupyterLab, subtítulos en cuatro idiomas.",
+        },
+        "video10": {
+            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 10",
+            "description": "Tutorial en inglés: servidor de reserva en una segunda VPS con réplica en streaming de la base de datos y copia de archivos, Promover con confirmación PROMOTE, aislamiento del antiguo principal, reinicio de las instancias como builds failover y cambio del DNS. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

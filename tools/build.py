@@ -500,6 +500,23 @@ def seo_block(page: str, lang: str) -> str:
                 "isPartOf": {"@id": website["@id"]},
             }
             lines.append("  " + json_ld_script(video9_ld).replace("\n", "\n  "))
+        if page == "video" and "video10" in meta:
+            v10 = meta["video10"]
+            video10_ld = {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                "@id": canonical + "#ep10",
+                "name": v10["name"],
+                "description": v10["description"],
+                "thumbnailUrl": [seo.SITE + "/assets/video/ep10-poster.jpg"],
+                "uploadDate": "2026-12-22T20:00:00+01:00",
+                "duration": "PT1M48S",
+                "contentUrl": seo.SITE + "/assets/video/ep10-standby-server-promote.mp4",
+                "encodingFormat": "video/mp4",
+                "inLanguage": "en",
+                "isPartOf": {"@id": website["@id"]},
+            }
+            lines.append("  " + json_ld_script(video10_ld).replace("\n", "\n  "))
     return "\n".join(lines)
 
 
