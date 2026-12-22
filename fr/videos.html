@@ -423,6 +423,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/fr/videos.html#ep17",
+    "name": "D'Odoo.sh à Forgia : code, base de données et fichiers — tutoriel Forgia, épisode 17",
+    "description": "Tutoriel en anglais : passer d'Odoo.sh à Forgia, nouveau projet depuis le même dépôt GitHub, branche staging, zip d'Odoo.sh téléchargé depuis Backups avec Download, import dans Système → Importer depuis Odoo.sh avec envoi par blocs de 8 Mo, confirmation, journal de la build avec restauration du dump, copie des pièces jointes, neutralisation et démarrage du service, puis vérification de la copie et passage en production. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep17-poster.jpg"
+    ],
+    "uploadDate": "2026-12-23T11:00:00+01:00",
+    "duration": "PT2M0S",
+    "contentUrl": "https://forgiash.com/assets/video/ep17-odoosh-to-forgia.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -484,6 +504,7 @@
               <li><a href="#ep14"><span class="ep-index-num">14</span><span class="ep-index-title">Forgia sur un NAS ou avec Docker Compose</span><span class="ep-index-time">2:09</span></a></li>
               <li><a href="#ep02"><span class="ep-index-num">02</span><span class="ep-index-title">Premier projet et déploiement depuis GitHub</span><span class="ep-index-time">1:47</span></a></li>
               <li><a href="#ep12"><span class="ep-index-num">12</span><span class="ep-index-title">Forgia face à Odoo.sh : la comparaison honnête</span><span class="ep-index-time">1:58</span></a></li>
+              <li><a href="#ep17"><span class="ep-index-num">17</span><span class="ep-index-title">D'Odoo.sh à Forgia : code, base de données et fichiers</span><span class="ep-index-time">2:00</span></a></li>
             </ol>
           </div>
           <div class="ep-index-group">
@@ -681,6 +702,16 @@
             <p class="ep-card-text">Choisissez fournisseur et modèle, enregistrez la clé et posez une question.</p>
             <div class="ep-card-more" hidden>
               <p>L'assistant du manuel reste désactivé tant que vous n'ajoutez pas de clé : dans Système → Assistant, choisissez le fournisseur, créez et enregistrez une clé API, choisissez un modèle (les gratuits aussi avec free), appuyez sur Enregistrer et tester, posez une question depuis la console et ouvrez la section citée du manuel.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep17">
+            <div class="ep-card-cover"><img src="../assets/video/covers/ep17-fr.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 17 · <span>audio en anglais</span></span><span class="ep-card-time">2:00</span></p>
+            <h3><a href="../assets/video/ep17-odoosh-to-forgia.mp4">D'Odoo.sh à Forgia : code, base de données et fichiers</a></h3>
+            <p class="ep-card-text">Nouveau projet depuis GitHub, zip d'Odoo.sh, import dans staging et journal de la build.</p>
+            <div class="ep-card-more" hidden>
+              <p>Déplacer une instance Odoo d'Odoo.sh vers Forgia : créez le projet depuis le même dépôt GitHub, importez le zip qu'Odoo.sh exporte (dump de la base de données et pièces jointes) dans une branche staging, suivez le journal de la build et vérifiez la copie neutralisée avant le passage.</p>
+              <a class="btn btn-ghost btn-sm" href="comparaison.html">Comparer avec Odoo.sh</a>
             </div>
           </article>
         </div>

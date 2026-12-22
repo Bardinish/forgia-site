@@ -617,5 +617,8 @@
  "Forgia in 60 secondi": "Forgia en 60 segundos",
  "Tutta la piattaforma in un minuto: deploy da GitHub, staging, backup, assistente AI, HTTPS e API.": "Toda la plataforma en un minuto: despliegues desde GitHub, staging, copias, asistente de IA, HTTPS y API.",
  "Il trailer: deploy da GitHub, staging e produzione, backup fuori sede, assistente AI, HTTPS, monitoraggio e API.": "El tráiler: despliegues desde GitHub, staging y producción, copias fuera de la VPS, asistente de IA, HTTPS, monitorización y API.",
- "Inizia": "Empezar"
+ "Inizia": "Empezar",
+ "Da Odoo.sh a Forgia: codice, database e file": "De Odoo.sh a Forgia: código, base de datos y archivos",
+ "Progetto nuovo da GitHub, zip di Odoo.sh, import in staging e log della build.": "Proyecto nuevo desde GitHub, zip de Odoo.sh, importación en staging y log de la build.",
+ "Spostare un'istanza Odoo da Odoo.sh a Forgia: crea il progetto dallo stesso repository GitHub, importa lo zip che Odoo.sh esporta (dump del database e allegati) in un branch di staging, segui il log della build e controlla la copia neutralizzata prima del passaggio.": "Mover una instancia de Odoo de Odoo.sh a Forgia: crea el proyecto desde el mismo repositorio de GitHub, importa el zip que exporta Odoo.sh (dump de la base de datos y adjuntos) en una rama de staging, sigue el log de la build y comprueba la copia neutralizada antes del traslado."
 }

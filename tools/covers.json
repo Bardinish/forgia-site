@@ -80,6 +80,7 @@
      "title": {"it": ["Attiva l'assistente AI,", "scegli tu il modello."], "en": ["Turn on the AI assistant,", "pick your model."], "fr": ["Activez l'assistant IA,", "choisissez le modèle."], "es": ["Activa el asistente de IA,", "elige tú el modelo."]},
      "rows": [
        {"it": ["Chiave API", "salvata"], "en": ["API key", "saved"], "fr": ["Clé API", "enregistrée"], "es": ["Clave API", "guardada"]},
-       {"it": ["Salva e prova", "ok"], "en": ["Save and test", "ok"], "fr": ["Enregistrer et tester", "ok"], "es": ["Guardar y probar", "ok"]}]}
+       {"it": ["Salva e prova", "ok"], "en": ["Save and test", "ok"], "fr": ["Enregistrer et tester", "ok"], "es": ["Guardar y probar", "ok"]}]},
+    {"n": "17", "bar": "acme-erp / import", "title": {"it": ["Da Odoo.sh a Forgia,", "senza ricominciare."], "en": ["From Odoo.sh to Forgia,", "without starting over."], "fr": ["D'Odoo.sh à Forgia,", "sans repartir de zéro."], "es": ["De Odoo.sh a Forgia,", "sin empezar de cero."]}, "rows": [{"it": ["Importa da Odoo.sh", "riuscito"], "en": ["Import from Odoo.sh", "succeeded"], "fr": ["Import depuis Odoo.sh", "réussi"], "es": ["Importación desde Odoo.sh", "correcta"]}, {"it": ["Database e allegati", "caricati"], "en": ["Database and files", "restored"], "fr": ["Base et fichiers", "restaurés"], "es": ["Base de datos y archivos", "restaurados"]}]}
   ]
 }

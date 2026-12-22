@@ -76,6 +76,10 @@ META = {
             "name": "Attiva l'assistente AI: fornitore, chiave e modello — tutorial Forgia, episodio 16",
             "description": "Tutorial in inglese: come attivare l'assistente del manuale di Forgia, Sistema → Assistente, scelta del fornitore tra OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode o servizio compatibile, creazione e salvataggio della chiave API, scelta del modello dal catalogo con filtro free, Salva e prova, domanda dalla console con risposta citata e apertura del PDF del manuale, spegnimento rimuovendo la chiave. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video17": {
+            "name": "Da Odoo.sh a Forgia: codice, database e file — tutorial Forgia, episodio 17",
+            "description": "Tutorial in inglese: passare da Odoo.sh a Forgia, nuovo progetto dallo stesso repository GitHub, creazione del branch di staging, zip di Odoo.sh scaricato da Backups con Download, import in Sistema → Importa da Odoo.sh con upload a blocchi da 8 MB, conferma, log della build con ripristino del dump, copia degli allegati, neutralizzazione e avvio del servizio, controllo della copia e passaggio in produzione. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -209,6 +213,10 @@ META = {
         "video16": {
             "name": "Turn on the AI assistant: provider, key and model — Forgia tutorial, Episode 16",
             "description": "English tutorial: how to turn on Forgia's manual assistant, System → Assistant, choosing the provider among OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode or any OpenAI-compatible service, creating and saving the API key, picking a model from the catalogue with the free filter, Save and test, asking a question from the console with a cited answer that opens the manual PDF, and switching it off by removing the key. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video17": {
+            "name": "From Odoo.sh to Forgia: code, database and files — Forgia tutorial, Episode 17",
+            "description": "English tutorial: moving from Odoo.sh to Forgia, a new project from the same GitHub repository, a staging branch, the Odoo.sh zip downloaded from Backups with Download, import in System → Import from Odoo.sh with 8 MB chunks, confirmation, build log with dump restore, attachments copy, neutralization and service start, then checking the copy and moving production. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -344,6 +352,10 @@ META = {
             "name": "Activer l'assistant IA : fournisseur, clé et modèle — tutoriel Forgia, épisode 16",
             "description": "Tutoriel en anglais : comment activer l'assistant du manuel de Forgia, Système → Assistant, choix du fournisseur parmi OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode ou un service compatible OpenAI, création et enregistrement de la clé API, choix du modèle dans le catalogue avec le filtre free, Enregistrer et tester, question depuis la console avec une réponse citée qui ouvre le PDF du manuel, extinction en retirant la clé. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video17": {
+            "name": "D'Odoo.sh à Forgia : code, base de données et fichiers — tutoriel Forgia, épisode 17",
+            "description": "Tutoriel en anglais : passer d'Odoo.sh à Forgia, nouveau projet depuis le même dépôt GitHub, branche staging, zip d'Odoo.sh téléchargé depuis Backups avec Download, import dans Système → Importer depuis Odoo.sh avec envoi par blocs de 8 Mo, confirmation, journal de la build avec restauration du dump, copie des pièces jointes, neutralisation et démarrage du service, puis vérification de la copie et passage en production. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -477,6 +489,10 @@ META = {
         "video16": {
             "name": "Activa el asistente de IA: proveedor, clave y modelo — tutorial de Forgia, episodio 16",
             "description": "Tutorial en inglés: cómo activar el asistente del manual de Forgia, Sistema → Asistente, elección del proveedor entre OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, OpenCode o un servicio compatible con OpenAI, creación y guardado de la clave API, elección del modelo del catálogo con el filtro free, Guardar y probar, pregunta desde la consola con respuesta citada que abre el PDF del manual, y apagado quitando la clave. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video17": {
+            "name": "De Odoo.sh a Forgia: código, base de datos y archivos — tutorial de Forgia, episodio 17",
+            "description": "Tutorial en inglés: pasar de Odoo.sh a Forgia, proyecto nuevo desde el mismo repositorio de GitHub, rama de staging, zip de Odoo.sh descargado desde Backups con Download, importación en Sistema → Importar desde Odoo.sh con subida en bloques de 8 MB, confirmación, log de la build con restauración del dump, copia de los adjuntos, neutralización e inicio del servicio, y comprobación de la copia y paso a producción. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
