@@ -1,4 +1,5 @@
 {
+  "trailer": {"kind": "trailer", "badge": "Trailer", "bar": "forgia · 60 seconds", "title": {"it": ["Odoo.sh ha aperto la strada.", "Forgia lo fa sul tuo server."], "en": ["Odoo.sh showed the way.", "Forgia does it on yours."], "fr": ["Odoo.sh a montré la voie.", "Forgia le fait chez vous."], "es": ["Odoo.sh marcó el camino.", "Forgia lo hace en tu servidor."]}, "rows": [{"it": ["Deploy in produzione", "riuscito"], "en": ["Deploy to production", "succeeded"], "fr": ["Déploiement en production", "réussi"], "es": ["Despliegue en producción", "correcto"]}, {"it": ["Backup fuori sede · 2/2", "ok"], "en": ["Off-site backup · 2/2", "ok"], "fr": ["Sauvegarde hors site · 2/2", "ok"], "es": ["Copia fuera de la VPS · 2/2", "ok"]}]},
   "episodes": [
     {"n": "01", "bar": "root@vps ~",
      "title": {"it": ["Installare Forgia", "in 4 comandi"], "en": ["Install Forgia", "in 4 commands"], "fr": ["Installer Forgia", "en 4 commandes"], "es": ["Instalar Forgia", "en 4 comandos"]},

@@ -75,7 +75,7 @@ def cover(ep: dict, lang: str) -> str:
     first, second = ep["title"][lang]
     return (
         f'<div class="c"><i class="a"></i><i class="b"></i><div class="logo">{LOGO}Forgia</div>'
-        f'<div class="ep">Ep. {ep["n"]}</div>'
+        f'<div class="ep">{esc(ep.get("badge") or ("Ep. " + ep["n"]))}</div>'
         f'<div class="t"><span>{esc(first)}</span><span>{esc(second)}</span></div>'
         f'<div class="w"><div class="bar"><b style="background:#ff5f57"></b><b style="background:#febc2e"></b>'
         f'<b style="background:#28c840"></b><span>{esc(ep["bar"])}</span></div>{rows}</div></div>'
@@ -96,27 +96,32 @@ def find_browser() -> str:
 
 
 def main() -> None:
-    episodes = json.loads((TOOLS / "covers.json").read_text(encoding="utf-8"))["episodes"]
+    data = json.loads((TOOLS / "covers.json").read_text(encoding="utf-8"))
+    episodes = data["episodes"]
+    items = []
+    if data.get("trailer"):
+        items.append(dict(data["trailer"], _kind="trailer"))
+    items += [dict(e, _kind="ep") for e in episodes]
     browser = find_browser()
     OUT.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         for lang in LANGS:
             page, shot = Path(tmp) / f"{lang}.html", Path(tmp) / f"{lang}.png"
-            body = "".join(cover(ep, lang) for ep in episodes)
+            body = "".join(cover(ep, lang) for ep in items)
             page.write_text(
                 f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}</style><body>{body}<script>{FIT}</script>',
                 encoding="utf-8",
             )
             subprocess.run(
                 [browser, "--headless", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={tmp}/profile",
-                 f"--window-size={W},{H * len(episodes)}", f"--screenshot={shot}", page.as_uri()],
+                 f"--window-size={W},{H * len(items)}", f"--screenshot={shot}", page.as_uri()],
                 check=True, stderr=subprocess.DEVNULL,
             )
             sheet = Image.open(shot).convert("RGB")
-            for i, ep in enumerate(episodes):
-                target = OUT / f"ep{ep['n']}-{lang}.jpg"
+            for i, ep in enumerate(items):
+                target = OUT / (f"trailer-{lang}.jpg" if ep["_kind"] == "trailer" else f"ep{ep['n']}-{lang}.jpg")
                 sheet.crop((0, i * H, W, (i + 1) * H)).save(target, quality=84, progressive=True)
-            print(lang, len(episodes), "covers")
+            print(lang, len(items), "covers")
 
 
 if __name__ == "__main__":

@@ -608,5 +608,14 @@
  "Tutti i video": "Todos los vídeos",
  "Chiudi": "Cerrar",
  "Precedente": "Anterior",
- "Successivo": "Siguiente"
+ "Successivo": "Siguiente",
+ "Video · 60 secondi": "Vídeo · 60 segundos",
+ "Forgia in 60 secondi.": "Forgia en 60 segundos.",
+ "Il trailer: deploy da GitHub, staging e produzione, backup fuori sede, assistente AI, HTTPS, monitoraggio e API. Sottotitoli in italiano, inglese, francese e spagnolo: scegli la lingua sotto il video. Poi i tutorial passo passo, episodio per episodio.": "El tráiler: despliegues desde GitHub, staging y producción, copias fuera de la VPS, asistente de IA, HTTPS, monitorización y API. Subtítulos en italiano, inglés, francés y español: elige tu idioma bajo el reproductor. Después, los tutoriales paso a paso, episodio por episodio.",
+ "Trailer: Forgia in 60 secondi": "Tráiler: Forgia en 60 segundos",
+ "Guarda tutti i tutorial": "Ver todos los tutoriales",
+ "Forgia in 60 secondi": "Forgia en 60 segundos",
+ "Tutta la piattaforma in un minuto: deploy da GitHub, staging, backup, assistente AI, HTTPS e API.": "Toda la plataforma en un minuto: despliegues desde GitHub, staging, copias, asistente de IA, HTTPS y API.",
+ "Il trailer: deploy da GitHub, staging e produzione, backup fuori sede, assistente AI, HTTPS, monitoraggio e API.": "El tráiler: despliegues desde GitHub, staging y producción, copias fuera de la VPS, asistente de IA, HTTPS, monitorización y API.",
+ "Inizia": "Empezar"
 }
