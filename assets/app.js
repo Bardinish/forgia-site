@@ -130,6 +130,122 @@
     });
   }
 
+  /* Video page: the index and the cards open one shared player, and #epNN links open it too. */
+  function setupEpisodes() {
+    var dialog = document.getElementById("epPlayer");
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".ep-card"));
+    if (!dialog || !dialog.showModal || !cards.length) return;
+    var video = dialog.querySelector("video");
+    var steps = dialog.querySelectorAll("[data-ep-step]");
+    var trackNames = { en: "English", it: "Italiano", fr: "Français", es: "Español" };
+    var current = -1;
+    var pushed = false; /* true when opening the player added a history entry */
+
+    function indexOf(hash) {
+      return cards.findIndex(function (c) { return "#" + c.id === hash; });
+    }
+
+    function show(i, play) {
+      var card = cards[i];
+      var link = card.querySelector("h3 a");
+      var file = link.getAttribute("href");
+      current = i;
+      document.getElementById("epPlayerTitle").textContent = link.textContent;
+      document.getElementById("epPlayerMeta").textContent =
+        card.querySelector(".ep-card-meta > span").textContent + " · " + card.querySelector(".ep-card-time").textContent;
+      var text = document.getElementById("epPlayerText");
+      text.textContent = "";
+      Array.prototype.forEach.call(card.querySelector(".ep-card-more").children, function (el) {
+        text.appendChild(el.cloneNode(true));
+      });
+      steps[0].disabled = i === 0;
+      steps[1].disabled = i === cards.length - 1;
+
+      video.textContent = "";
+      Object.keys(trackNames).forEach(function (code) {
+        var track = document.createElement("track");
+        track.kind = "subtitles";
+        track.srclang = code;
+        track.label = trackNames[code];
+        track.src = file.replace(/\.mp4$/, "." + code + ".vtt");
+        video.appendChild(track);
+      });
+      video.poster = card.querySelector("img").src;
+      video.src = file;
+      if (!dialog.open) {
+        dialog.showModal();
+        document.documentElement.classList.add("has-player");
+      }
+      dialog.scrollTop = 0;
+      if (play) {
+        var started = video.play();
+        if (started && started.catch) started.catch(function () { /* the visitor presses play */ });
+      }
+    }
+
+    function open(i) {
+      history.pushState(null, "", "#" + cards[i].id);
+      pushed = true;
+      show(i, true);
+    }
+
+    function onClick(link, i) {
+      link.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        open(i);
+      });
+    }
+
+    cards.forEach(function (card, i) { onClick(card.querySelector("h3 a"), i); });
+    document.querySelectorAll(".ep-index a").forEach(function (link) {
+      var i = indexOf(link.getAttribute("href"));
+      if (i !== -1) onClick(link, i);
+    });
+
+    steps.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var i = current + Number(btn.getAttribute("data-ep-step"));
+        if (!cards[i]) return;
+        history.replaceState(null, "", "#" + cards[i].id);
+        show(i, true);
+      });
+    });
+
+    dialog.querySelector("[data-ep-close]").addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("click", function (e) {
+      if (e.target !== dialog) return;
+      var box = dialog.getBoundingClientRect();
+      var inside = e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom;
+      if (!inside) dialog.close();
+    });
+    dialog.addEventListener("close", function () {
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+      document.documentElement.classList.remove("has-player");
+      if (pushed) {
+        pushed = false;
+        history.back();
+      } else if (indexOf(window.location.hash) !== -1) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+
+    window.addEventListener("popstate", function () {
+      var i = indexOf(window.location.hash);
+      if (i !== -1) {
+        show(i, false);
+      } else if (dialog.open) {
+        pushed = false;
+        dialog.close();
+      }
+    });
+
+    var first = indexOf(window.location.hash);
+    if (first !== -1) show(first, false);
+  }
+
   function setupReveal() {
     var items = document.querySelectorAll(".reveal");
     if (!items.length) return;
@@ -207,6 +323,7 @@
     setupCopy();
     setupTabs();
     setupVideoSubtitles();
+    setupEpisodes();
     setupReveal();
     setupYear();
     setupRegForms();

@@ -42,655 +42,251 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero page-hero-compact">
       <div class="wrap">
         <div class="breadcrumb"><a href="index.html" data-en="Home">Home</a><span>/</span><span data-en="Videos">Video</span></div>
-        <span class="kicker" data-en="Video tutorial">Video tutorial</span>
         <h1 data-en="Forgia, shown step by step.">Forgia, spiegata passo per passo.</h1>
-        <p data-en="Short tutorials in English with subtitles in Italian, English, French and Spanish. Real recordings of the Forgia console: installation first, then projects, deploys, backups and updates.">Tutorial brevi in inglese con sottotitoli in italiano, inglese, francese e spagnolo. Registrazioni vere della console Forgia: prima l'installazione, poi progetti, deploy, backup e aggiornamenti.</p>
+        <p data-en="Short tutorials, with real recordings of the Forgia console. The audio is in English, with subtitles in Italian, English, French and Spanish.">Tutorial brevi, con registrazioni reali della console Forgia. L'audio è in inglese, i sottotitoli sono in italiano, inglese, francese e spagnolo.</p>
       </div>
     </section>
 
-    <!-- EPISODE 1 -->
-    <section class="section" id="ep01">
+    <section class="ep-section" aria-labelledby="epIndexTitle">
       <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 01</span>
-            <div>
-              <h2 data-en="Install Forgia in 4 commands">Installare Forgia in 4 comandi</h2>
-              <p class="video-ep-meta">1:51 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
+        <h2 id="epIndexTitle" data-en="Video index">Indice dei video</h2>
+        <div class="ep-index">
+          <div class="ep-index-group">
+            <h3 data-en="Getting started">Iniziare</h3>
+            <ol>
+              <li><a href="#ep01"><span class="ep-index-num">01</span><span class="ep-index-title" data-en="Install Forgia in 4 commands">Installare Forgia in 4 comandi</span><span class="ep-index-time">1:51</span></a></li>
+              <li><a href="#ep14"><span class="ep-index-num">14</span><span class="ep-index-title" data-en="Forgia on a NAS or with Docker Compose">Forgia su un NAS o con Docker Compose</span><span class="ep-index-time">2:09</span></a></li>
+              <li><a href="#ep02"><span class="ep-index-num">02</span><span class="ep-index-title" data-en="Your first project and deploy from GitHub">Primo progetto e deploy da GitHub</span><span class="ep-index-time">1:47</span></a></li>
+              <li><a href="#ep12"><span class="ep-index-num">12</span><span class="ep-index-title" data-en="Forgia vs Odoo.sh: the honest comparison">Forgia contro Odoo.sh: il confronto onesto</span><span class="ep-index-time">1:58</span></a></li>
+            </ol>
           </div>
-          <div class="video-wrap">
-            <video id="ep01Video" class="video-player" controls preload="metadata" poster="assets/video/ep01-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: installazione di Forgia" data-en-aria-label="Tutorial: installing Forgia">
-              <source src="assets/video/ep01-install-forgia.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep01-install-forgia.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep01-install-forgia.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep01-install-forgia.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep01-install-forgia.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep01-install-forgia.mp4" download>ep01-install-forgia.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep01Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep01Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
+          <div class="ep-index-group">
+            <h3 data-en="Everyday work">Lavorare ogni giorno</h3>
+            <ol>
+              <li><a href="#ep08"><span class="ep-index-num">08</span><span class="ep-index-title" data-en="Staging, branches and promotion to production">Staging, branch e promozione in produzione</span><span class="ep-index-time">1:19</span></a></li>
+              <li><a href="#ep05"><span class="ep-index-num">05</span><span class="ep-index-title" data-en="Public demo link for customers">Link pubblico per i clienti</span><span class="ep-index-time">1:10</span></a></li>
+              <li><a href="#ep09"><span class="ep-index-num">09</span><span class="ep-index-title" data-en="JupyterLab editor and manual assistant">Editor JupyterLab e assistente del manuale</span><span class="ep-index-time">1:43</span></a></li>
+              <li><a href="#ep06"><span class="ep-index-num">06</span><span class="ep-index-title" data-en="Monitoring and diagnostics">Monitoraggio e diagnostica</span><span class="ep-index-time">1:18</span></a></li>
+            </ol>
           </div>
-          <p class="video-ep-desc" data-en="Requirements, the four commands for a Linux VPS, domain or sslip.io and the first sign-in to the real Forgia console. Subtitles: pick your language under the player.">Requisiti, i quattro comandi per una VPS Linux, dominio o sslip.io e il primo accesso alla console Forgia reale. Sottotitoli: scegli la lingua sotto il video.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="installazione.html" data-en="Installation guide">Guida all'installazione</a>
-            <a class="btn btn-ghost" href="https://github.com/Forgiash/Forgia" target="_blank" rel="noopener" data-en="Source code on GitHub">Codice su GitHub</a>
+          <div class="ep-index-group">
+            <h3 data-en="Backups and security">Backup e sicurezza</h3>
+            <ol>
+              <li><a href="#ep03"><span class="ep-index-num">03</span><span class="ep-index-title" data-en="Backups and restore">Backup e ripristino</span><span class="ep-index-time">1:40</span></a></li>
+              <li><a href="#ep15"><span class="ep-index-num">15</span><span class="ep-index-title" data-en="Advanced backups: S3/SFTP, retention and restore test">Backup avanzati: S3/SFTP, retention e prova di ripristino</span><span class="ep-index-time">1:54</span></a></li>
+              <li><a href="#ep10"><span class="ep-index-num">10</span><span class="ep-index-title" data-en="Standby server and promote">Server di riserva e promozione</span><span class="ep-index-time">1:48</span></a></li>
+              <li><a href="#ep07"><span class="ep-index-num">07</span><span class="ep-index-title" data-en="Themes, roles and audit log">Temi, ruoli e registro delle azioni</span><span class="ep-index-time">1:12</span></a></li>
+            </ol>
+          </div>
+          <div class="ep-index-group">
+            <h3 data-en="Advanced features">Funzioni avanzate</h3>
+            <ol>
+              <li><a href="#ep04"><span class="ep-index-num">04</span><span class="ep-index-title" data-en="Odoo updates and version migration">Aggiornamenti Odoo e migrazione di versione</span><span class="ep-index-time">1:51</span></a></li>
+              <li><a href="#ep13"><span class="ep-index-num">13</span><span class="ep-index-title" data-en="Custom domains and HTTPS">Domini personalizzati e HTTPS</span><span class="ep-index-time">1:58</span></a></li>
+              <li><a href="#ep11"><span class="ep-index-num">11</span><span class="ep-index-title" data-en="API and automation">API e automazione</span><span class="ep-index-time">1:41</span></a></li>
+              <li><a href="#ep16"><span class="ep-index-num">16</span><span class="ep-index-title" data-en="Turn on the AI assistant: provider, key and model">Attiva l'assistente AI: fornitore, chiave e modello</span><span class="ep-index-time">1:47</span></a></li>
+            </ol>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- EPISODE 2 -->
-    <section class="section section-alt" id="ep02">
+    <!-- One card per episode. The link opens the player below (assets/app.js); without JavaScript it opens the video file. -->
+    <section class="ep-section ep-section-alt" aria-labelledby="epListTitle">
       <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 02</span>
-            <div>
-              <h2 data-en="Your first project and deploy from GitHub">Primo progetto e deploy da GitHub</h2>
-              <p class="video-ep-meta">1:47 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
+        <h2 id="epListTitle" data-en="All videos">Tutti i video</h2>
+        <div class="ep-grid">
+          <article class="ep-card" id="ep01">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep01-it.jpg" alt="" width="960" height="540"></div>
+            <p class="ep-card-meta"><span>Ep. 01 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:51</span></p>
+            <h3><a href="assets/video/ep01-install-forgia.mp4" data-en="Install Forgia in 4 commands">Installare Forgia in 4 comandi</a></h3>
+            <p class="ep-card-text" data-en="Requirements, four commands and the first sign-in to the console.">Requisiti, quattro comandi e primo accesso alla console.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Requirements, the four commands for a Linux VPS, domain or sslip.io and the first sign-in to the real Forgia console.">Requisiti, i quattro comandi per una VPS Linux, dominio o sslip.io e il primo accesso alla console Forgia reale.</p>
+              <a class="btn btn-ghost btn-sm" href="installazione.html" data-en="Installation guide">Guida all'installazione</a>
             </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep02Video" class="video-player" controls preload="metadata" poster="assets/video/ep02-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: primo progetto e deploy da GitHub" data-en-aria-label="Tutorial: your first project and deploy from GitHub">
-              <source src="assets/video/ep02-first-project.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep02-first-project.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep02-first-project.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep02-first-project.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep02-first-project.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep02-first-project.mp4" download>ep02-first-project.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep02Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep02Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
+          </article>
+          <article class="ep-card" id="ep02">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep02-it.jpg" alt="" width="960" height="540"></div>
+            <p class="ep-card-meta"><span>Ep. 02 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:47</span></p>
+            <h3><a href="assets/video/ep02-first-project.mp4" data-en="Your first project and deploy from GitHub">Primo progetto e deploy da GitHub</a></h3>
+            <p class="ep-card-text" data-en="Create the project, connect GitHub and read the first build.">Crea il progetto, collega GitHub e leggi la prima build.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Create the project, connect GitHub, read the first build and open a development branch.">Crea il progetto, collega GitHub, leggi la prima build e apri un branch di sviluppo.</p>
             </div>
-          </div>
-          <p class="video-ep-desc" data-en="Create the project, connect GitHub, read the first build and open a development branch: a real recording of the Forgia console, in English.">Crea il progetto, collega GitHub, leggi la prima build e apri un branch di sviluppo: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
+          </article>
+          <article class="ep-card" id="ep03">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep03-it.jpg" alt="" width="960" height="540"></div>
+            <p class="ep-card-meta"><span>Ep. 03 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:40</span></p>
+            <h3><a href="assets/video/ep03-backups-restore.mp4" data-en="Backups and restore">Backup e ripristino</a></h3>
+            <p class="ep-card-text" data-en="Manual and automatic backups, off-site copies and restore.">Backup manuali e automatici, copie fuori sede e ripristino.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Manual and automatic backups, off-site copies over SFTP or S3 and a one-click restore.">Backup manuali e automatici, copie fuori sede via SFTP o S3 e ripristino in un clic.</p>
+              <a class="btn btn-ghost btn-sm" href="funzioni.html#backup" data-en="Explore the features">Scopri le funzioni</a>
+            </div>
+          </article>
+          <article class="ep-card" id="ep04">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep04-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 04 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:51</span></p>
+            <h3><a href="assets/video/ep04-odoo-updates-migration.mp4" data-en="Odoo updates and version migration">Aggiornamenti Odoo e migrazione di versione</a></h3>
+            <p class="ep-card-text" data-en="Schedule updates and test the move to Odoo 19.0.">Pianifica gli aggiornamenti e prova il passaggio a Odoo 19.0.</p>
+            <p class="ep-card-note" data-en="The migration shown is simulated, with demo data: it does not go through Odoo's service.">La migrazione mostrata è simulata, con dati dimostrativi: non passa dal servizio di Odoo.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Update schedule, changelog, testing an Odoo 19.0 migration on a development branch and the production upgrade. The migration shown is simulated, with demo data: it does not go through Odoo's service.">Pianificazione degli aggiornamenti, changelog, prova di migrazione a Odoo 19.0 su un branch di sviluppo e passaggio della produzione. La migrazione mostrata è simulata, con dati dimostrativi: non passa dal servizio di Odoo.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep05">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep05-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 05 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:10</span></p>
+            <h3><a href="assets/video/ep05-public-demo-link.mp4" data-en="Public demo link for customers">Link pubblico per i clienti</a></h3>
+            <p class="ep-card-text" data-en="Show a branch to a customer with a link that expires.">Fai vedere un branch al cliente con un link che scade.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="A public link on a development or staging branch, Odoo user and expiry, copy the address, generate a new link and check the activity log.">Link pubblico su un branch di sviluppo o staging, utente Odoo e scadenza, copia dell'indirizzo, nuovo link e registro delle attività.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep06">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep06-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 06 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:18</span></p>
+            <h3><a href="assets/video/ep06-monitoring-diagnostics.mp4" data-en="Monitoring and diagnostics">Monitoraggio e diagnostica</a></h3>
+            <p class="ep-card-text" data-en="CPU and memory, slow queries, logs, shell and caught emails.">CPU e memoria, query lente, log, shell ed email catturate.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="CPU and memory in real time, grouped slow queries, build and server logs, a shell inside the container and caught emails.">CPU e memoria in tempo reale, query lente raggruppate, log di build e server, shell nel container ed email catturate.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep07">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep07-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 07 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:12</span></p>
+            <h3><a href="assets/video/ep07-themes-roles-audit-log.mp4" data-en="Themes, roles and audit log">Temi, ruoli e registro delle azioni</a></h3>
+            <p class="ep-card-text" data-en="Console look, protected sign-in and who did what.">Aspetto della console, accessi protetti e chi ha fatto cosa.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Five console themes, two-step verification, project roles, Open as and the activity log.">Cinque temi per la console, verifica in due passaggi, ruoli di progetto, Apri come e registro delle attività.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep08">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep08-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 08 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:19</span></p>
+            <h3><a href="assets/video/ep08-staging-branches-promotion.mp4" data-en="Staging, branches and promotion to production">Staging, branch e promozione in produzione</a></h3>
+            <p class="ep-card-text" data-en="Try a change in staging, then promote it to production.">Prova una modifica in staging e portala in produzione.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Create a staging branch and a development branch, see the neutralized copy of production, and promote a change with Deploy to production and its automatic backup.">Crea un branch di staging e uno di sviluppo, guarda la copia neutralizzata della produzione e porta una modifica in produzione con Deploy to production e il backup automatico.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep09">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep09-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 09 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:43</span></p>
+            <h3><a href="assets/video/ep09-jupyterlab-manual-assistant.mp4" data-en="JupyterLab editor and manual assistant">Editor JupyterLab e assistente del manuale</a></h3>
+            <p class="ep-card-text" data-en="Edit code in the browser and ask the manual.">Modifica il codice dal browser e chiedi al manuale.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Open the online editor on a development branch, run a notebook on the Odoo shell, restart Odoo after a change, and ask the manual assistant, which answers only from the manual.">Apri l'editor online su un branch di sviluppo, esegui un notebook con la shell di Odoo, riavvia Odoo dopo una modifica e chiedi all'assistente del manuale, che risponde solo dal manuale.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep10">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep10-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 10 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:48</span></p>
+            <h3><a href="assets/video/ep10-standby-server-promote.mp4" data-en="Standby server and promote">Server di riserva e promozione</a></h3>
+            <p class="ep-card-text" data-en="A second VPS ready to take over if the first one stops.">Una seconda VPS pronta a subentrare se la prima si ferma.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Install a standby on a second VPS, watch the streaming replica of the database and the file copy, then promote it with Promote when the primary is down.">Installa una riserva su una seconda VPS, guarda la replica in streaming del database e la copia dei file, poi promuovila con Promote quando il principale è fermo.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep11">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep11-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 11 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:41</span></p>
+            <h3><a href="assets/video/ep11-api-automation.mp4" data-en="API and automation">API e automazione</a></h3>
+            <p class="ep-card-text" data-en="Projects, branches and builds driven from scripts.">Progetti, branch e build comandati da script.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Call the Forgia REST API with the token: list projects, create a branch, start a build and follow its log over a WebSocket, run commands in the branch shell and find everything in the console.">Chiama l'API REST di Forgia con il token: elenca i progetti, crea un branch, avvia una build e seguine il log via WebSocket, esegui comandi nella shell del branch e ritrova tutto nella console.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep12">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep12-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 12 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:58</span></p>
+            <h3><a href="assets/video/ep12-forgia-vs-odoosh.mp4" data-en="Forgia vs Odoo.sh: the honest comparison">Forgia contro Odoo.sh: il confronto onesto</a></h3>
+            <p class="ep-card-text" data-en="Where Forgia wins, where Odoo.sh wins and what depends on you.">Dove vince Forgia, dove vince Odoo.sh e cosa dipende da te.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="An honest, feature-by-feature comparison between Forgia and Odoo.sh: where Forgia wins, where Odoo.sh wins, what depends on your needs and the stated limits, from the forgiash.com table: a recording of the comparison page.">Confronto onesto funzione per funzione tra Forgia e Odoo.sh: dove vince Forgia, dove vince Odoo.sh, cosa dipende dalle esigenze e i limiti dichiarati, dalla tabella di forgiash.com: registrazione della pagina di confronto.</p>
+              <a class="btn btn-ghost btn-sm" href="confronto.html" data-en="Read the full comparison">Leggi il confronto completo</a>
+            </div>
+          </article>
+          <article class="ep-card" id="ep13">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep13-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 13 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:58</span></p>
+            <h3><a href="assets/video/ep13-custom-domains-https.mp4" data-en="Custom domains and HTTPS">Domini personalizzati e HTTPS</a></h3>
+            <p class="ep-card-text" data-en="Connect your own domain, with an automatic certificate.">Collega il tuo dominio, con certificato automatico.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Add a custom domain to a branch, configure the CNAME or A record, check the DNS, get the Let's Encrypt certificate, verify the HTTP to HTTPS redirect and the certificate, and fix the most common problems.">Aggiungi un dominio personalizzato a un branch, configura il CNAME o il record A, verifica il DNS, ottieni il certificato Let's Encrypt, controlla il redirect HTTP → HTTPS e il certificato e risolvi i problemi più comuni.</p>
+              <a class="btn btn-ghost btn-sm" href="installazione.html" data-en="Installation guide">Guida all'installazione</a>
+            </div>
+          </article>
+          <article class="ep-card" id="ep14">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep14-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 14 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">2:09</span></p>
+            <h3><a href="assets/video/ep14-nas-docker-compose.mp4" data-en="Forgia on a NAS or with Docker Compose">Forgia su un NAS o con Docker Compose</a></h3>
+            <p class="ep-card-text" data-en="Installation on a Synology or on a server with Docker.">Installazione su Synology o su un server con Docker.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Install Forgia on a Synology NAS or on a server with Docker: requirements, ports 8000/8080, volumes, .env, docker-compose.nas.yml, the main Compose file and the console after installation: a recording of the Forgia console.">Installa Forgia su un NAS Synology o su un server con Docker: requisiti, porte 8000/8080, volumi, .env, docker-compose.nas.yml, il compose principale e la console dopo l'installazione: registrazione della console Forgia.</p>
+              <a class="btn btn-ghost btn-sm" href="installazione.html" data-en="Installation guide">Guida all'installazione</a>
+            </div>
+          </article>
+          <article class="ep-card" id="ep15">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep15-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 15 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:54</span></p>
+            <h3><a href="assets/video/ep15-advanced-backups.mp4" data-en="Advanced backups: S3/SFTP, retention and restore test">Backup avanzati: S3/SFTP, retention e prova di ripristino</a></h3>
+            <p class="ep-card-text" data-en="Frequency, copies to SFTP and S3 and a restore test.">Frequenza, copie su SFTP e S3 e prova di ripristino.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="Automatic backups every 6 or 12 hours, daily or weekly, off-site copies to an SFTP NAS and an S3 bucket, retention, and a restore test into staging with the database neutralized.">Backup automatici ogni 6 o 12 ore, giornalieri o settimanali, copie fuori dalla VPS su NAS SFTP e bucket S3, retention e prova di ripristino in staging con database neutralizzato.</p>
+              <a class="btn btn-ghost btn-sm" href="funzioni.html#backup" data-en="Explore the features">Scopri le funzioni</a>
+            </div>
+          </article>
+          <article class="ep-card" id="ep16">
+            <div class="ep-card-cover"><img src="assets/video/covers/ep16-it.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 16 · <span data-en="English audio">audio inglese</span></span><span class="ep-card-time">1:47</span></p>
+            <h3><a href="assets/video/ep16-turn-on-the-ai-assistant.mp4" data-en="Turn on the AI assistant: provider, key and model">Attiva l'assistente AI: fornitore, chiave e modello</a></h3>
+            <p class="ep-card-text" data-en="Pick a provider and model, save the key and ask a question.">Scegli fornitore e modello, salva la chiave e fai una domanda.</p>
+            <div class="ep-card-more" hidden>
+              <p data-en="The manual assistant off until you add a key: in System → Assistant pick the provider, create and save an API key, choose a model (free ones too with free), press Save and test, ask a question from the console and open the cited section of the manual.">L'assistente del manuale spento fino alla chiave: scegli il fornitore in Sistema → Assistente, crea e salva la chiave API, scegli il modello (anche gratuiti con free), premi Salva e prova, fai una domanda dalla console e apri la sezione citata del manuale.</p>
+            </div>
+          </article>
+        </div>
+        <div class="hero-actions ep-actions">
+          <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
+          <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
         </div>
       </div>
     </section>
 
-    <!-- EPISODE 3 -->
-    <section class="section" id="ep03">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 03</span>
-            <div>
-              <h2 data-en="Backups and restore">Backup e ripristino</h2>
-              <p class="video-ep-meta">1:40 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep03Video" class="video-player" controls preload="metadata" poster="assets/video/ep03-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: backup e ripristino" data-en-aria-label="Tutorial: backups and restore">
-              <source src="assets/video/ep03-backups-restore.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep03-backups-restore.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep03-backups-restore.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep03-backups-restore.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep03-backups-restore.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep03-backups-restore.mp4" download>ep03-backups-restore.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep03Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep03Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Manual and automatic backups, off-site copies over SFTP or S3 and a one-click restore: a real recording of the Forgia console, in English.">Backup manuali e automatici, copie fuori sede via SFTP o S3 e ripristino in un clic: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html#backup" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
+    <dialog class="ep-player" id="epPlayer" aria-labelledby="epPlayerTitle">
+      <div class="ep-player-head">
+        <div>
+          <p class="ep-card-meta" id="epPlayerMeta"></p>
+          <h2 id="epPlayerTitle"></h2>
+        </div>
+        <button class="ep-player-close" type="button" data-ep-close aria-label="Chiudi" data-en-aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="video-wrap">
+        <video class="video-player" controls preload="metadata" width="1600" height="900" playsinline aria-labelledby="epPlayerTitle"></video>
+        <div class="video-sub-bar">
+          <label class="video-sub-label" for="epSubs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
+          <select id="epSubs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
+            <option value="off" data-en="Off">Spenti</option>
+            <option value="it">Italiano</option>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="es">Español</option>
+          </select>
+          <div class="ep-player-nav">
+            <button class="btn btn-ghost btn-sm" type="button" data-ep-step="-1" data-en="Previous">Precedente</button>
+            <button class="btn btn-ghost btn-sm" type="button" data-ep-step="1" data-en="Next">Successivo</button>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- EPISODE 4 -->
-    <section class="section section-alt" id="ep04">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 04</span>
-            <div>
-              <h2 data-en="Odoo updates and version migration">Aggiornamenti Odoo e migrazione di versione</h2>
-              <p class="video-ep-meta">1:51 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep04Video" class="video-player" controls preload="metadata" poster="assets/video/ep04-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: aggiornamenti Odoo e migrazione di versione" data-en-aria-label="Tutorial: Odoo updates and version migration">
-              <source src="assets/video/ep04-odoo-updates-migration.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep04-odoo-updates-migration.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep04-odoo-updates-migration.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep04-odoo-updates-migration.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep04-odoo-updates-migration.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep04-odoo-updates-migration.mp4" download>ep04-odoo-updates-migration.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep04Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep04Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Update schedule, changelog, testing an Odoo 19.0 migration on a development branch and the production upgrade: a real recording of the Forgia console, in English. The migration shown is simulated, with demo data: it does not go through Odoo's service.">Pianificazione degli aggiornamenti, changelog, prova di migrazione a Odoo 19.0 su un branch di sviluppo e passaggio della produzione: registrazione reale della console Forgia, in inglese. La migrazione mostrata è simulata, con dati dimostrativi: non passa dal servizio di Odoo.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 5 -->
-    <section class="section" id="ep05">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 05</span>
-            <div>
-              <h2 data-en="Public demo link for customers">Link pubblico per i clienti</h2>
-              <p class="video-ep-meta">1:10 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep05Video" class="video-player" controls preload="metadata" poster="assets/video/ep05-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: link pubblico per i clienti" data-en-aria-label="Tutorial: public demo link for customers">
-              <source src="assets/video/ep05-public-demo-link.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep05-public-demo-link.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep05-public-demo-link.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep05-public-demo-link.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep05-public-demo-link.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep05-public-demo-link.mp4" download>ep05-public-demo-link.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep05Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep05Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="A public link on a development or staging branch, Odoo user and expiry, copy the address, generate a new link and check the activity log: a real recording of the Forgia console, in English.">Link pubblico su un branch di sviluppo o staging, utente Odoo e scadenza, copia dell'indirizzo, nuovo link e registro delle attività: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 6 -->
-    <section class="section section-alt" id="ep06">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 06</span>
-            <div>
-              <h2 data-en="Monitoring and diagnostics">Monitoraggio e diagnostica</h2>
-              <p class="video-ep-meta">1:18 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep06Video" class="video-player" controls preload="metadata" poster="assets/video/ep06-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: monitoraggio e diagnostica" data-en-aria-label="Tutorial: monitoring and diagnostics">
-              <source src="assets/video/ep06-monitoring-diagnostics.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep06-monitoring-diagnostics.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep06-monitoring-diagnostics.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep06-monitoring-diagnostics.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep06-monitoring-diagnostics.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep06-monitoring-diagnostics.mp4" download>ep06-monitoring-diagnostics.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep06Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep06Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="CPU and memory in real time, grouped slow queries, build and server logs, a shell inside the container and caught emails: a real recording of the Forgia console, in English.">CPU e memoria in tempo reale, query lente raggruppate, log di build e server, shell nel container ed email catturate: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 7 -->
-    <section class="section" id="ep07">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 07</span>
-            <div>
-              <h2 data-en="Themes, roles and audit log">Temi, ruoli e registro delle azioni</h2>
-              <p class="video-ep-meta">1:12 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep07Video" class="video-player" controls preload="metadata" poster="assets/video/ep07-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: temi, ruoli e registro delle azioni" data-en-aria-label="Tutorial: themes, roles and audit log">
-              <source src="assets/video/ep07-themes-roles-audit-log.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep07-themes-roles-audit-log.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep07-themes-roles-audit-log.mp4" download>ep07-themes-roles-audit-log.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep07Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep07Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Five console themes, two-step verification, project roles, Open as and the activity log: a real recording of the Forgia console, in English.">Cinque temi per la console, verifica in due passaggi, ruoli di progetto, Apri come e registro delle attività: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 8 -->
-    <section class="section section-alt" id="ep08">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 08</span>
-            <div>
-              <h2 data-en="Staging, branches and promotion to production">Staging, branch e promozione in produzione</h2>
-              <p class="video-ep-meta">1:19 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep08Video" class="video-player" controls preload="metadata" poster="assets/video/ep08-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: staging, branch e promozione in produzione" data-en-aria-label="Tutorial: staging, branches and promotion to production">
-              <source src="assets/video/ep08-staging-branches-promotion.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep08-staging-branches-promotion.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep08-staging-branches-promotion.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep08-staging-branches-promotion.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep08-staging-branches-promotion.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep08-staging-branches-promotion.mp4" download>ep08-staging-branches-promotion.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep08Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep08Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Create a staging branch and a development branch, see the neutralized copy of production, and promote a change with Deploy to production and its automatic backup: a real recording of the Forgia console, in English.">Crea un branch di staging e uno di sviluppo, guarda la copia neutralizzata della produzione e porta una modifica in produzione con Deploy to production e il backup automatico: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 9 -->
-    <section class="section" id="ep09">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 09</span>
-            <div>
-              <h2 data-en="JupyterLab editor and manual assistant">Editor JupyterLab e assistente del manuale</h2>
-              <p class="video-ep-meta">1:43 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep09Video" class="video-player" controls preload="metadata" poster="assets/video/ep09-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: editor JupyterLab e assistente del manuale" data-en-aria-label="Tutorial: JupyterLab editor and manual assistant">
-              <source src="assets/video/ep09-jupyterlab-manual-assistant.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep09-jupyterlab-manual-assistant.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep09-jupyterlab-manual-assistant.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep09-jupyterlab-manual-assistant.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep09-jupyterlab-manual-assistant.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep09-jupyterlab-manual-assistant.mp4" download>ep09-jupyterlab-manual-assistant.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep09Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep09Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Open the online editor on a development branch, run a notebook on the Odoo shell, restart Odoo after a change, and ask the manual assistant, which answers only from the manual: a real recording of the Forgia console and JupyterLab, in English.">Apri l'editor online su un branch di sviluppo, esegui un notebook con la shell di Odoo, riavvia Odoo dopo una modifica e chiedi all'assistente del manuale, che risponde solo dal manuale: registrazione reale della console Forgia e di JupyterLab, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 10 -->
-    <section class="section section-alt" id="ep10">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 10</span>
-            <div>
-              <h2 data-en="Standby server and promote">Server di riserva e promozione</h2>
-              <p class="video-ep-meta">1:48 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep10Video" class="video-player" controls preload="metadata" poster="assets/video/ep10-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: server di riserva e promozione" data-en-aria-label="Tutorial: standby server and promote">
-              <source src="assets/video/ep10-standby-server-promote.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep10-standby-server-promote.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep10-standby-server-promote.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep10-standby-server-promote.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep10-standby-server-promote.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep10-standby-server-promote.mp4" download>ep10-standby-server-promote.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep10Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep10Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Install a standby on a second VPS, watch the streaming replica of the database and the file copy, then promote it with Promote when the primary is down: a real recording of the Forgia console, in English.">Installa una riserva su una seconda VPS, guarda la replica in streaming del database e la copia dei file, poi promuovila con Promote quando il principale è fermo: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 11 -->
-    <section class="section" id="ep11">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 11</span>
-            <div>
-              <h2 data-en="API and automation">API e automazione</h2>
-              <p class="video-ep-meta">1:41 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep11Video" class="video-player" controls preload="metadata" poster="assets/video/ep11-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: API e automazione" data-en-aria-label="Tutorial: API and automation">
-              <source src="assets/video/ep11-api-automation.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep11-api-automation.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep11-api-automation.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep11-api-automation.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep11-api-automation.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep11-api-automation.mp4" download>ep11-api-automation.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep11Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep11Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Call the Forgia REST API with the token: list projects, create a branch, start a build and follow its log over a WebSocket, run commands in the branch shell and find everything in the console: a real recording of the Forgia API and console, in English.">Chiama l'API REST di Forgia con il token: elenca i progetti, crea un branch, avvia una build e seguine il log via WebSocket, esegui comandi nella shell del branch e ritrova tutto nella console: registrazione reale di API e console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 12 -->
-    <section class="section section-alt" id="ep12">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 12</span>
-            <div>
-              <h2 data-en="Forgia vs Odoo.sh: the honest comparison">Forgia contro Odoo.sh: il confronto onesto</h2>
-              <p class="video-ep-meta">1:58 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep12Video" class="video-player" controls preload="metadata" poster="assets/video/ep12-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: Forgia contro Odoo.sh" data-en-aria-label="Tutorial: Forgia vs Odoo.sh">
-              <source src="assets/video/ep12-forgia-vs-odoosh.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep12-forgia-vs-odoosh.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep12-forgia-vs-odoosh.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep12-forgia-vs-odoosh.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep12-forgia-vs-odoosh.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep12-forgia-vs-odoosh.mp4" download>ep12-forgia-vs-odoosh.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep12Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep12Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="An honest, feature-by-feature comparison between Forgia and Odoo.sh: where Forgia wins, where Odoo.sh wins, what depends on your needs and the stated limits, from the forgiash.com table: a recording of the comparison page, in English.">Confronto onesto funzione per funzione tra Forgia e Odoo.sh: dove vince Forgia, dove vince Odoo.sh, cosa dipende dalle esigenze e i limiti dichiarati, dalla tabella di forgiash.com: registrazione della pagina di confronto, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="confronto.html" data-en="Read the full comparison">Leggi il confronto completo</a>
-            <a class="btn btn-ghost" href="installazione.html" data-en="Get started">Inizia</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 13 -->
-    <section class="section" id="ep13">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 13</span>
-            <div>
-              <h2 data-en="Custom domains and HTTPS">Domini personalizzati e HTTPS</h2>
-              <p class="video-ep-meta">1:58 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep13Video" class="video-player" controls preload="metadata" poster="assets/video/ep13-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: domini personalizzati e HTTPS" data-en-aria-label="Tutorial: custom domains and HTTPS">
-              <source src="assets/video/ep13-custom-domains-https.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep13-custom-domains-https.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep13-custom-domains-https.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep13-custom-domains-https.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep13-custom-domains-https.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep13-custom-domains-https.mp4" download>ep13-custom-domains-https.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep13Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep13Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Add a custom domain to a branch, configure the CNAME or A record, check the DNS, get the Let's Encrypt certificate, verify the HTTP to HTTPS redirect and the certificate, and fix the most common problems: a real recording of the Forgia console, in English.">Aggiungi un dominio personalizzato a un branch, configura il CNAME o il record A, verifica il DNS, ottieni il certificato Let's Encrypt, controlla il redirect HTTP → HTTPS e il certificato e risolvi i problemi più comuni: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="installazione.html" data-en="Get started">Inizia</a>
-            <a class="btn btn-ghost" href="confronto.html" data-en="Compare with Odoo.sh">Confronta con Odoo.sh</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 14 -->
-    <section class="section section-alt" id="ep14">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 14</span>
-            <div>
-              <h2 data-en="Forgia on a NAS or with Docker Compose">Forgia su un NAS o con Docker Compose</h2>
-              <p class="video-ep-meta">2:09 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep14Video" class="video-player" controls preload="metadata" poster="assets/video/ep14-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: Forgia su un NAS o con Docker Compose" data-en-aria-label="Tutorial: Forgia on a NAS or with Docker Compose">
-              <source src="assets/video/ep14-nas-docker-compose.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep14-nas-docker-compose.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep14-nas-docker-compose.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep14-nas-docker-compose.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep14-nas-docker-compose.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep14-nas-docker-compose.mp4" download>ep14-nas-docker-compose.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep14Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep14Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Install Forgia on a Synology NAS or on a server with Docker: requirements, ports 8000/8080, volumes, .env, docker-compose.nas.yml, the main Compose file and the console after installation: a recording of the Forgia console, in English.">Installa Forgia su un NAS Synology o su un server con Docker: requisiti, porte 8000/8080, volumi, .env, docker-compose.nas.yml, il compose principale e la console dopo l'installazione: registrazione della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="installazione.html" data-en="Get started">Inizia</a>
-            <a class="btn btn-ghost" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 15 -->
-    <section class="section" id="ep15">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 15</span>
-            <div>
-              <h2 data-en="Advanced backups: S3/SFTP, retention and restore test">Backup avanzati: S3/SFTP, retention e prova di ripristino</h2>
-              <p class="video-ep-meta">1:54 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep15Video" class="video-player" controls preload="metadata" poster="assets/video/ep15-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: backup avanzati, copie fuori sede, retention e prova di ripristino" data-en-aria-label="Tutorial: advanced backups, off-site copies, retention and restore test">
-              <source src="assets/video/ep15-advanced-backups.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep15-advanced-backups.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep15-advanced-backups.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep15-advanced-backups.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep15-advanced-backups.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep15-advanced-backups.mp4" download>ep15-advanced-backups.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep15Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep15Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="Automatic backups every 6 or 12 hours, daily or weekly, off-site copies to an SFTP NAS and an S3 bucket, retention, and a restore test into staging with the database neutralized: a real recording of the Forgia console, in English.">Backup automatici ogni 6 o 12 ore, giornalieri o settimanali, copie fuori dalla VPS su NAS SFTP e bucket S3, retention e prova di ripristino in staging con database neutralizzato: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="installazione.html" data-en="Get started">Inizia</a>
-            <a class="btn btn-ghost" href="funzioni.html#backup" data-en="Explore the features">Scopri le funzioni</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EPISODE 16 -->
-    <section class="section section-alt" id="ep16">
-      <div class="wrap">
-        <div class="video-episode reveal">
-          <div class="video-ep-head">
-            <span class="video-ep-num">Ep. 16</span>
-            <div>
-              <h2 data-en="Turn on the AI assistant: provider, key and model">Attiva l'assistente AI: fornitore, chiave e modello</h2>
-              <p class="video-ep-meta">1:47 · <span data-en="English audio">audio inglese</span> · <span data-en="subtitles IT · EN · FR · ES">sottotitoli IT · EN · FR · ES</span></p>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <video id="ep16Video" class="video-player" controls preload="metadata" poster="assets/video/ep16-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: attivare l'assistente AI, fornitore, chiave e modello" data-en-aria-label="Tutorial: turning on the AI assistant, provider, key and model">
-              <source src="assets/video/ep16-turn-on-the-ai-assistant.mp4" type="video/mp4">
-              <track kind="subtitles" src="assets/video/ep16-turn-on-the-ai-assistant.en.vtt" srclang="en" label="English" default>
-              <track kind="subtitles" src="assets/video/ep16-turn-on-the-ai-assistant.it.vtt" srclang="it" label="Italiano">
-              <track kind="subtitles" src="assets/video/ep16-turn-on-the-ai-assistant.fr.vtt" srclang="fr" label="Français">
-              <track kind="subtitles" src="assets/video/ep16-turn-on-the-ai-assistant.es.vtt" srclang="es" label="Español">
-              <p><span data-en="Your browser cannot play the video. You can download it from this link:">Il tuo browser non può riprodurre il video. Puoi scaricarlo da questo link:</span> <a href="assets/video/ep16-turn-on-the-ai-assistant.mp4" download>ep16-turn-on-the-ai-assistant.mp4</a></p>
-            </video>
-            <div class="video-sub-bar">
-              <label class="video-sub-label" for="ep16Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span data-en="Subtitles">Sottotitoli</span></label>
-              <select id="ep16Subs" class="video-sub-select" aria-label="Lingua dei sottotitoli" data-en-aria-label="Subtitle language">
-                <option value="off" data-en="Off">Spenti</option>
-                <option value="it">Italiano</option>
-                <option value="en">English</option>
-                <option value="fr">Français</option>
-                <option value="es">Español</option>
-              </select>
-            </div>
-          </div>
-          <p class="video-ep-desc" data-en="The manual assistant off until you add a key: in System → Assistant pick the provider, create and save an API key, choose a model (free ones too with free), press Save and test, ask a question from the console and open the cited section of the manual: a real recording of the Forgia console, in English.">L'assistente del manuale spento fino alla chiave: scegli il fornitore in Sistema → Assistente, crea e salva la chiave API, scegli il modello (anche gratuiti con free), premi Salva e prova, fai una domanda dalla console e apri la sezione citata del manuale: registrazione reale della console Forgia, in inglese.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="installazione.html" data-en="Get started">Inizia</a>
-            <a class="btn btn-ghost" href="funzioni.html" data-en="Explore the features">Scopri le funzioni</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
+      <div class="ep-player-text" id="epPlayerText"></div>
+    </dialog>
   </main>
 
   <footer class="site-footer">

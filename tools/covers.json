@@ -1,0 +1,84 @@
+{
+  "episodes": [
+    {"n": "01", "bar": "root@vps ~",
+     "title": {"it": ["Installare Forgia", "in 4 comandi"], "en": ["Install Forgia", "in 4 commands"], "fr": ["Installer Forgia", "en 4 commandes"], "es": ["Instalar Forgia", "en 4 comandos"]},
+     "rows": [
+       {"it": ["$ sh install-vps.sh", ""], "en": ["$ sh install-vps.sh", ""], "fr": ["$ sh install-vps.sh", ""], "es": ["$ sh install-vps.sh", ""]},
+       {"it": ["Forgia", "pronta"], "en": ["Forgia", "ready"], "fr": ["Forgia", "prête"], "es": ["Forgia", "lista"]}]},
+    {"n": "02", "bar": "acme-shop",
+     "title": {"it": ["Il tuo primo progetto,", "online da GitHub"], "en": ["Your first project,", "deployed from GitHub"], "fr": ["Votre premier projet,", "déployé depuis GitHub"], "es": ["Tu primer proyecto,", "desplegado desde GitHub"]},
+     "rows": [
+       {"it": ["main · Produzione", "riuscita"], "en": ["main · Production", "succeeded"], "fr": ["main · Production", "réussi"], "es": ["main · Producción", "correcto"]},
+       {"it": ["feature/margins", "nuovo branch"], "en": ["feature/margins", "new branch"], "fr": ["feature/margins", "nouvelle branche"], "es": ["feature/margins", "rama nueva"]}]},
+    {"n": "03", "bar": "acme-erp / backup",
+     "title": {"it": ["Backup e ripristino,", "dati al sicuro."], "en": ["Backups and restore,", "your data, safe."], "fr": ["Sauvegarde et restauration,", "vos données à l'abri."], "es": ["Copias y restauración,", "tus datos a salvo."]},
+     "rows": [
+       {"it": ["NAS dell'ufficio", "copiato"], "en": ["Office NAS", "copied"], "fr": ["NAS du bureau", "copié"], "es": ["NAS de la oficina", "copiado"]},
+       {"it": ["Ripristino backup 3", "riuscito"], "en": ["Restore of backup 3", "succeeded"], "fr": ["Restauration nº 3", "réussie"], "es": ["Restauración nº 3", "correcta"]}]},
+    {"n": "04", "bar": "acme-erp / Odoo 18.0 → 19.0",
+     "title": {"it": ["Aggiornare e migrare Odoo,", "senza sorprese."], "en": ["Odoo updates and migration,", "without surprises."], "fr": ["Mettre à jour et migrer Odoo,", "sans surprises."], "es": ["Actualizar y migrar Odoo,", "sin sorpresas."]},
+     "rows": [
+       {"it": ["Novità · 5 commit", "lette"], "en": ["What changed · 5 commits", "reviewed"], "fr": ["Nouveautés · 5 commits", "lues"], "es": ["Novedades · 5 commits", "leídas"]},
+       {"it": ["Prova · Odoo 19.0", "riuscita"], "en": ["Test · Odoo 19.0", "succeeded"], "fr": ["Test · Odoo 19.0", "réussi"], "es": ["Prueba · Odoo 19.0", "correcta"]}]},
+    {"n": "05", "bar": "acme-erp / feature/report",
+     "title": {"it": ["Un link demo per il cliente,", "senza account."], "en": ["A demo link for your client,", "no account needed."], "fr": ["Un lien démo pour le client,", "sans compte."], "es": ["Un enlace demo para el cliente,", "sin cuenta."]},
+     "rows": [
+       {"it": ["Link pubblico", "attivo"], "en": ["Public link", "on"], "fr": ["Lien public", "actif"], "es": ["Enlace público", "activo"]},
+       {"it": ["Scadenza", "30 giorni"], "en": ["Expiry", "30 days"], "fr": ["Expiration", "30 jours"], "es": ["Caducidad", "30 días"]}]},
+    {"n": "06", "bar": "acme-erp / feature/report",
+     "title": {"it": ["Vedi cosa fa Odoo,", "in tempo reale."], "en": ["See what Odoo is doing,", "right now."], "fr": ["Voyez ce que fait Odoo,", "en temps réel."], "es": ["Mira qué hace Odoo,", "en tiempo real."]},
+     "rows": [
+       {"it": ["CPU · memoria", "dal vivo"], "en": ["CPU · memory", "live"], "fr": ["CPU · mémoire", "en direct"], "es": ["CPU · memoria", "en directo"]},
+       {"it": ["Query lente · 500 ms", "8 registrate"], "en": ["Slow queries · 500 ms", "8 logged"], "fr": ["Requêtes lentes · 500 ms", "8 relevées"], "es": ["Consultas lentas · 500 ms", "8 registradas"]}]},
+    {"n": "07", "bar": "acme-erp / security",
+     "title": {"it": ["Cinque temi, ruoli chiari,", "ogni azione registrata."], "en": ["Five themes, clear roles,", "every action logged."], "fr": ["Cinq thèmes, des rôles clairs,", "chaque action consignée."], "es": ["Cinco temas, roles claros,", "cada acción registrada."]},
+     "rows": [
+       {"it": ["Verifica in due passaggi", "attiva"], "en": ["Two-step verification", "on"], "fr": ["Vérification en 2 étapes", "active"], "es": ["Verificación en 2 pasos", "activa"]},
+       {"it": ["marco · Tester", "salvato"], "en": ["marco · Tester", "saved"], "fr": ["marco · Testeur", "enregistré"], "es": ["marco · Tester", "guardado"]}]},
+    {"n": "08", "bar": "acme-erp / branches",
+     "title": {"it": ["Staging e branch,", "deploy in un clic."], "en": ["Staging, branches,", "one-click deploy."], "fr": ["Staging et branches,", "déploiement en un clic."], "es": ["Staging y ramas,", "despliegue en un clic."]},
+     "rows": [
+       {"it": ["staging/invoicing", "pronto"], "en": ["staging/invoicing", "built"], "fr": ["staging/invoicing", "prêt"], "es": ["staging/invoicing", "listo"]},
+       {"it": ["Backup prima del deploy", "salvato"], "en": ["Pre-deploy backup", "saved"], "fr": ["Sauvegarde préalable", "enregistrée"], "es": ["Copia previa", "guardada"]}]},
+    {"n": "09", "bar": "acme-erp / feature/invoicing",
+     "title": {"it": ["Editor JupyterLab,", "e il manuale risponde."], "en": ["JupyterLab editor,", "ask the manual."], "fr": ["Éditeur JupyterLab,", "et le manuel répond."], "es": ["Editor JupyterLab,", "y el manual responde."]},
+     "rows": [
+       {"it": ["explore.ipynb", "in esecuzione"], "en": ["explore.ipynb", "running"], "fr": ["explore.ipynb", "en cours"], "es": ["explore.ipynb", "en ejecución"]},
+       {"it": ["Assistente [6.13]", "citato"], "en": ["Assistant [6.13]", "cited"], "fr": ["Assistant [6.13]", "cité"], "es": ["Asistente [6.13]", "citado"]}]},
+    {"n": "10", "bar": "standby · 80.211.10.20",
+     "title": {"it": ["Un server di riserva,", "promosso in un clic."], "en": ["A standby server,", "one click to promote."], "fr": ["Un serveur de secours,", "promu en un clic."], "es": ["Un servidor de reserva,", "promovido en un clic."]},
+     "rows": [
+       {"it": ["Replica del database", "in streaming"], "en": ["Database replication", "streaming"], "fr": ["Réplique de la base", "en streaming"], "es": ["Réplica de la base", "en streaming"]},
+       {"it": ["Copia dei file", "completata"], "en": ["File copy", "done"], "fr": ["Copie des fichiers", "terminée"], "es": ["Copia de archivos", "completada"]}]},
+    {"n": "11", "bar": "api · console.forgia.localhost",
+     "title": {"it": ["Una sola API REST,", "automatizzi tutto."], "en": ["One REST API,", "script it all."], "fr": ["Une seule API REST,", "tout s'automatise."], "es": ["Una sola API REST,", "automatízalo todo."]},
+     "rows": [
+       {"it": ["GET /api/projects", "200"], "en": ["GET /api/projects", "200"], "fr": ["GET /api/projects", "200"], "es": ["GET /api/projects", "200"]},
+       {"it": ["POST /api/branches/4/builds", "202"], "en": ["POST /api/branches/4/builds", "202"], "fr": ["POST /api/branches/4/builds", "202"], "es": ["POST /api/branches/4/builds", "202"]}]},
+    {"n": "12", "bar": "forgiash.com",
+     "title": {"it": ["Stesso modo di lavorare,", "il server è tuo."], "en": ["Same workflow,", "different ownership."], "fr": ["Même façon de travailler,", "le serveur est à vous."], "es": ["La misma forma de trabajar,", "el servidor es tuyo."]},
+     "rows": [
+       {"it": ["Costi · backup · staging", "Forgia +"], "en": ["Cost · backups · staging", "Forgia +"], "fr": ["Coûts · sauvegardes", "Forgia +"], "es": ["Costes · copias · staging", "Forgia +"]},
+       {"it": ["Strumenti · monitoraggio", "Odoo.sh +", "blue"], "en": ["Tools · monitoring", "Odoo.sh +", "blue"], "fr": ["Outils · surveillance", "Odoo.sh +", "blue"], "es": ["Herramientas · monitorización", "Odoo.sh +", "blue"]}]},
+    {"n": "13", "bar": "https · www.acme-erp.test",
+     "title": {"it": ["Il tuo dominio,", "HTTPS incluso."], "en": ["Your domain,", "HTTPS included."], "fr": ["Votre domaine,", "HTTPS inclus."], "es": ["Tu dominio,", "HTTPS incluido."]},
+     "rows": [
+       {"it": ["DNS · CNAME / A", "verificato"], "en": ["DNS · CNAME / A", "points here"], "fr": ["DNS · CNAME / A", "vérifié"], "es": ["DNS · CNAME / A", "verificado"]},
+       {"it": ["Let's Encrypt", "automatico"], "en": ["Let's Encrypt", "auto"], "fr": ["Let's Encrypt", "automatique"], "es": ["Let's Encrypt", "automático"]}]},
+    {"n": "14", "bar": "nas · 192.168.1.10",
+     "title": {"it": ["Il tuo NAS,", "il tuo server Odoo."], "en": ["Your NAS,", "your Odoo server."], "fr": ["Votre NAS,", "votre serveur Odoo."], "es": ["Tu NAS,", "tu servidor Odoo."]},
+     "rows": [
+       {"it": ["forgia-api :8000", "attivo"], "en": ["forgia-api :8000", "running"], "fr": ["forgia-api :8000", "actif"], "es": ["forgia-api :8000", "activo"]},
+       {"it": ["docker-compose.nas.yml", "avviato"], "en": ["docker-compose.nas.yml", "up"], "fr": ["docker-compose.nas.yml", "démarré"], "es": ["docker-compose.nas.yml", "iniciado"]}]},
+    {"n": "15", "bar": "acme-erp / backup",
+     "title": {"it": ["Backup, copie esterne", "e ripristino provato."], "en": ["Backed up, copied,", "and restored."], "fr": ["Sauvegardé, copié", "et restauré."], "es": ["Copias, envío externo", "y restauración probada."]},
+     "rows": [
+       {"it": ["Ogni giorno · 14 giorni", "pianificato"], "en": ["Daily · 14 days", "scheduled"], "fr": ["Chaque jour · 14 jours", "planifié"], "es": ["Cada día · 14 días", "programado"]},
+       {"it": ["Backblaze B2 · S3", "ok"], "en": ["Backblaze B2 · S3", "ok"], "fr": ["Backblaze B2 · S3", "ok"], "es": ["Backblaze B2 · S3", "ok"]}]},
+    {"n": "16", "bar": "console · assistant",
+     "title": {"it": ["Attiva l'assistente AI,", "scegli tu il modello."], "en": ["Turn on the AI assistant,", "pick your model."], "fr": ["Activez l'assistant IA,", "choisissez le modèle."], "es": ["Activa el asistente de IA,", "elige tú el modelo."]},
+     "rows": [
+       {"it": ["Chiave API", "salvata"], "en": ["API key", "saved"], "fr": ["Clé API", "enregistrée"], "es": ["Clave API", "guardada"]},
+       {"it": ["Salva e prova", "ok"], "en": ["Save and test", "ok"], "fr": ["Enregistrer et tester", "ok"], "es": ["Guardar y probar", "ok"]}]}
+  ]
+}

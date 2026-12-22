@@ -908,27 +908,73 @@ code, pre, kbd { font-family: var(--font-mono); }
 
 /* ---------------- video page ---------------- */
 
-.video-episode { max-width: 1060px; margin: 0 auto; }
-.video-ep-head { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 22px; }
-.video-ep-num {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  box-shadow: 0 8px 20px rgba(255, 74, 28, .22);
+.page-hero-compact { padding: 40px 0 34px; }
+.ep-section { padding: 40px 0 48px; }
+.ep-section-alt { background: var(--surface-2); border-top: 1px solid var(--line); }
+.ep-section h2 { margin-bottom: 22px; font-size: clamp(1.5rem, 2.4vw, 1.9rem); }
+
+.ep-index { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 30px; }
+.ep-index h3 { margin: 0; padding-bottom: 10px; border-bottom: 2px solid var(--ink); font-size: 1rem; }
+.ep-index ol { list-style: none; margin: 0; padding: 0; }
+.ep-index li { margin: 0; border-bottom: 1px solid var(--line); }
+.ep-index a { display: flex; gap: 10px; padding: 10px 0; font-size: .92rem; line-height: 1.4; }
+.ep-index-num { flex: none; color: var(--accent-dark); font-weight: 700; font-variant-numeric: tabular-nums; }
+.ep-index-title { flex: 1; min-width: 0; }
+.ep-index a:hover .ep-index-title { text-decoration: underline; text-underline-offset: 3px; }
+.ep-index-time { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.ep-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
+.ep-card { position: relative; scroll-margin-top: 96px; }
+.ep-card-cover { position: relative; margin-bottom: 12px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow .15s ease; }
+.ep-card-cover img { display: block; width: 100%; height: auto; }
+.ep-card:hover .ep-card-cover { box-shadow: var(--shadow-lg); }
+.ep-card-time { flex: none; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.ep-card-time::before {
+  content: "";
+  display: inline-block;
+  margin-right: 6px;
+  border: solid transparent;
+  border-width: 5px 0 5px 8px;
+  border-left-color: var(--accent);
+  vertical-align: -1px;
 }
-.video-ep-head h2 { margin: 0 0 6px; font-size: clamp(1.7rem, 3vw, 2.4rem); }
-.video-ep-meta { margin: 0; color: var(--muted); font-size: .9rem; }
-.video-ep-desc { margin: 20px auto 0; color: var(--ink-soft); max-width: 70ch; text-align: center; }
-.video-episode .hero-actions { justify-content: center; margin: 22px 0 0; }
+.ep-card-meta { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 4px; color: var(--muted); font-size: .84rem; }
+.ep-card h3 { margin: 0 0 5px; line-height: 1.3; }
+.ep-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.ep-card h3 a:focus-visible { outline: none; }
+.ep-card h3 a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 12px; }
+.ep-card-text { margin: 0; color: var(--ink-soft); font-size: .92rem; line-height: 1.5; }
+.ep-card-note { margin: 6px 0 0; color: var(--amber); font-size: .84rem; line-height: 1.45; }
+.ep-actions { justify-content: center; margin: 44px 0 0; }
+
+.has-player { overflow: hidden; }
+.ep-player {
+  width: min(980px, calc(100vw - 32px), calc((100dvh - 250px) * 16 / 9 + 48px));
+  min-width: min(560px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  padding: 20px 24px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ep-player::backdrop { background: rgba(16, 22, 29, .78); }
+.ep-player-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.ep-player-head h2 { margin: 0; font-size: clamp(1.25rem, 2.4vw, 1.6rem); }
+.ep-player-close { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--surface); color: var(--ink); cursor: pointer; }
+.ep-player-close:hover { border-color: var(--ink); }
+.ep-player-close svg { width: 20px; height: 20px; }
+.ep-player .video-player { border-radius: 12px; box-shadow: none; }
+.ep-player .video-sub-bar { justify-content: flex-start; margin-top: 12px; }
+.ep-player-text { margin-top: 12px; color: var(--ink-soft); font-size: .95rem; }
+.ep-player-text p { margin: 0 0 10px; }
+.ep-player-text > :last-child { margin-bottom: 0; }
+.ep-player-nav { display: flex; gap: 10px; margin-left: auto; }
+.ep-player-nav button:disabled { opacity: .4; pointer-events: none; }
+
 .video-tag {
   display: inline-flex;
   align-items: center;
@@ -1091,6 +1137,7 @@ code, pre, kbd { font-family: var(--font-mono); }
   .flow-step:not(:last-child)::after { display: none; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .stats { grid-template-columns: repeat(2, 1fr); }
+  .ep-index, .ep-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
   .oss-grid { grid-template-columns: 1fr; gap: 28px; }
   .nav-links { gap: 18px; }
@@ -1133,7 +1180,19 @@ code, pre, kbd { font-family: var(--font-mono); }
   .page-hero { padding: 48px 0 38px; }
   .section { padding: 56px 0; }
   .oss { padding: 46px 0; }
-  .video-ep-head { flex-direction: column; gap: 10px; }
+  .page-hero-compact { padding: 30px 0 26px; }
+  .ep-section { padding: 32px 0 38px; }
+  .ep-index, .ep-grid { grid-template-columns: minmax(0, 1fr); }
+  .ep-index a { padding: 11px 0; }
+  .ep-grid { gap: 20px; }
+  .ep-card { display: grid; grid-template-columns: 46% minmax(0, 1fr); column-gap: 14px; grid-template-rows: auto auto 1fr; }
+  .ep-card-cover { grid-row: 1 / span 3; align-self: start; margin: 0; border-radius: 10px; }
+  .ep-card-text { display: none; }
+  .ep-card h3 { font-size: 1rem; }
+  .ep-card .ep-card-meta { flex-direction: column; gap: 0; font-size: .8rem; }
+  .ep-card-note { font-size: .8rem; }
+  .ep-player { padding: 14px 16px; }
+  .ep-player-nav { width: 100%; justify-content: space-between; }
   .card { padding: 22px; }
   .console-body { font-size: 11px; }
 }

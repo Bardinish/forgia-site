@@ -65,6 +65,7 @@ forgia-site/
 │       ├── ep15-advanced-backups.{it,en,fr,es}.vtt  Sottotitoli selezionabili Ep. 15 (WebVTT)
 │       ├── ep16-turn-on-the-ai-assistant.mp4  Tutorial Ep. 16 (inglese, 1:47, 5,6 MB)
 │       ├── ep16-poster.jpg                Anteprima del player Ep. 16 (1600×900)
+│       ├── covers/epNN-{it,en,fr,es}.jpg   Copertine delle schede della pagina Video, una per lingua (960×540)
 │       └── ep16-turn-on-the-ai-assistant.{it,en,fr,es}.vtt  Sottotitoli selezionabili Ep. 16 (WebVTT)
 ├── manuali/
 │   ├── Forgia-Manuale-IT.pdf      Italiano, 64 pagine
@@ -76,10 +77,19 @@ forgia-site/
     ├── build.py                   Genera le 24 pagine + sitemap.xml + robots.txt
     ├── seo.py                     Titoli, descrizioni, parole chiave, dati strutturati
     ├── i18n/fr.json, es.json      Traduzioni francese e spagnolo (chiave = testo italiano)
+    ├── covers.json                Testi delle copertine nelle quattro lingue
+    ├── make_covers.py             Rigenera le copertine (richiede Pillow e Chrome o Edge)
     └── make_og.py                 Rigenera assets/og-image.png (richiede Pillow)
 ```
 
-Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video elenca tutti e sedici gli episodi (Ep. 01-16) con player e sottotitoli selezionabili; il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`Forgiash/Forgia`, branch `main`).
+Le cartelle `en/`, `fr/`, `es/` e i file HTML in radice (compresi `video.html` e i `videos.html` localizzati) sono **generati** da `tools/build.py`: non modificarli a mano. Il menu in alto ha **Video** dopo Installazione e **Licenza** dopo Video (`/licenza.html`, `/en/license.html`, `/fr/licence.html`, `/es/licencia.html`), presente anche nel footer. La pagina Video ha un indice per tema, una scheda per episodio (Ep. 01-16) con copertina in lingua e un solo player in finestra (`#epPlayer`) con sottotitoli selezionabili, Precedente e Successivo; i link `video.html#epNN` aprono il player su quell'episodio; il player Ep. 01 è anche nella home (`#video`) e in Installazione (`#video`). `assets/app.js` gestisce tutti i blocchi `.video-wrap` della pagina (un selettore di sottotitoli per ogni video, lingua predefinita = lingua del sito). La pagina Licenza descrive la GNU Affero General Public License v3.0 (AGPL-3.0-only) e riprende, nelle quattro lingue, il testo delle sezioni «License»/«Licenza» dei README di `c:\odoo\forgia\Forgia-repo` (`README.md`, `README.it.md`, `README.fr.md`, `README.es.md`); il link «Testo della licenza» punta a `LICENSE` su GitHub (`Forgiash/Forgia`, branch `main`).
+
+## Aggiungere un episodio alla pagina Video
+
+1. Copia in `assets/video/` il file `epNN-nome.mp4`, i quattro `epNN-nome.{it,en,fr,es}.vtt` e `epNN-poster.jpg` (usato nei dati per i motori di ricerca).
+2. Aggiungi i testi della copertina in `tools/covers.json` e lancia `python tools/make_covers.py`.
+3. In `src/video.html` aggiungi una voce nell'indice (`.ep-index`, nel tema giusto) e una scheda copiando l'ultimo `<article class="ep-card">`: player e sottotitoli si ricavano dal link al file mp4. Non serve un blocco video per episodio.
+4. Aggiungi le traduzioni in `tools/i18n/fr.json` e `es.json`, i metadati `videoNN` in `tools/seo.py` e il blocco corrispondente in `tools/build.py`, poi lancia `python tools/build.py`.
 
 ## Modificare i contenuti
 

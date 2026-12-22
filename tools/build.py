@@ -185,6 +185,9 @@ def rewrite_url(url: str, lang: str) -> str:
     if base in SRC_PAGES:
         target = SRC_PAGES[base]
         return SLUGS[lang][target] + (("#" + anchor) if sep else "")
+    if base.startswith("assets/video/covers/"):
+        # covers are drawn once per language by tools/make_covers.py
+        return prefix + base.replace("-it.jpg", f"-{lang}.jpg")
     if base.startswith("assets/"):
         return prefix + base
     if base.startswith("manuali/"):
