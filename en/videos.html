@@ -328,7 +328,7 @@
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "@id": "https://forgiash.com/en/videos.html#ep13",
-    "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
+    "name": "Custom domains and HTTPS — Forgia tutorial, Episode 13",
     "description": "English tutorial: custom domains on a branch, CNAME or A DNS records, DNS check with results, automatic Let's Encrypt certificate, HTTP-to-HTTPS redirect, verification with curl and openssl, common DNS and port 80 issues. A real recording of the Forgia console, subtitles in four languages.",
     "thumbnailUrl": [
       "https://forgiash.com/assets/video/ep13-poster.jpg"
@@ -348,7 +348,7 @@
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "@id": "https://forgiash.com/en/videos.html#ep14",
-    "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 14",
+    "name": "Forgia on a NAS or with Docker Compose — Forgia tutorial, Episode 14",
     "description": "English tutorial: Forgia on a Synology NAS with install-nas.sh or on a server with Docker and Docker Compose, requirements, ports 8000 and 8080, volumes, .env file, main compose file and local override, console after installation. A recording of the Forgia console and terminal steps, subtitles in four languages.",
     "thumbnailUrl": [
       "https://forgiash.com/assets/video/ep14-poster.jpg"
@@ -356,6 +356,26 @@
     "uploadDate": "2026-12-23T04:00:00+01:00",
     "duration": "PT2M9S",
     "contentUrl": "https://forgiash.com/assets/video/ep14-nas-docker-compose.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/en/videos.html#ep15",
+    "name": "Advanced backups: S3/SFTP, retention and restore test — Forgia tutorial, Episode 15",
+    "description": "English tutorial: advanced backups in Forgia, frequency every 6 or 12 hours, daily or weekly, time and retention, copies off the VPS to an SFTP NAS and an S3 bucket with connection tests, manual backup with progress bar and per-destination outcome, retention and a restore test into staging with a neutralized database. A real recording of the Forgia console, subtitles in four languages.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep15-poster.jpg"
+    ],
+    "uploadDate": "2026-12-23T05:30:00+01:00",
+    "duration": "PT1M54S",
+    "contentUrl": "https://forgiash.com/assets/video/ep15-advanced-backups.mp4",
     "encodingFormat": "video/mp4",
     "inLanguage": "en",
     "isPartOf": {
@@ -968,6 +988,46 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="install.html">Get started</a>
             <a class="btn btn-ghost" href="features.html">Explore the features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EPISODE 15 -->
+    <section class="section" id="ep15">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 15</span>
+            <div>
+              <h2>Advanced backups: S3/SFTP, retention and restore test</h2>
+              <p class="video-ep-meta">1:54 · <span>English audio</span> · <span>subtitles IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep15Video" class="video-player" controls preload="metadata" poster="../assets/video/ep15-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: advanced backups, off-site copies, retention and restore test">
+              <source src="../assets/video/ep15-advanced-backups.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.es.vtt" srclang="es" label="Español">
+              <p><span>Your browser cannot play the video. You can download it from this link:</span> <a href="../assets/video/ep15-advanced-backups.mp4" download>ep15-advanced-backups.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep15Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Subtitles</span></label>
+              <select id="ep15Subs" class="video-sub-select" aria-label="Subtitle language">
+                <option value="off">Off</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">Automatic backups every 6 or 12 hours, daily or weekly, off-site copies to an SFTP NAS and an S3 bucket, retention, and a restore test into staging with the database neutralized: a real recording of the Forgia console, in English.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="install.html">Get started</a>
+            <a class="btn btn-ghost" href="features.html#backup">Explore the features</a>
           </div>
         </div>
       </div>

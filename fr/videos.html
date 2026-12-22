@@ -328,7 +328,7 @@
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "@id": "https://forgiash.com/fr/videos.html#ep13",
-    "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 13",
+    "name": "Domaines personnalisés et HTTPS — tutoriel Forgia, épisode 13",
     "description": "Tutoriel en anglais : domaines personnalisés sur une branche, enregistrements DNS CNAME ou A, vérification DNS avec résultat, certificat Let's Encrypt automatique, redirection HTTP-HTTPS, vérification avec curl et openssl, problèmes courants de DNS et de port 80. De vraies captures de la console Forgia, sous-titres en quatre langues.",
     "thumbnailUrl": [
       "https://forgiash.com/assets/video/ep13-poster.jpg"
@@ -348,7 +348,7 @@
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "@id": "https://forgiash.com/fr/videos.html#ep14",
-    "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 14",
+    "name": "Forgia sur un NAS ou avec Docker Compose — tutoriel Forgia, épisode 14",
     "description": "Tutoriel en anglais : Forgia sur un NAS Synology avec install-nas.sh ou sur un serveur avec Docker et Docker Compose, prérequis, ports 8000 et 8080, volumes, fichier .env, compose principal et variante locale, console après l'installation. Capture de la console Forgia et étapes en terminal, sous-titres en quatre langues.",
     "thumbnailUrl": [
       "https://forgiash.com/assets/video/ep14-poster.jpg"
@@ -356,6 +356,26 @@
     "uploadDate": "2026-12-23T04:00:00+01:00",
     "duration": "PT2M9S",
     "contentUrl": "https://forgiash.com/assets/video/ep14-nas-docker-compose.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/fr/videos.html#ep15",
+    "name": "Sauvegardes avancées : S3/SFTP, rétention et test de restauration — tutoriel Forgia, épisode 15",
+    "description": "Tutoriel en anglais : sauvegardes avancées dans Forgia, fréquence toutes les 6 ou 12 heures, quotidienne ou hebdomadaire, heure et rétention, copies hors du VPS vers un NAS SFTP et un bucket S3 avec test de connexion, sauvegarde manuelle avec barre de progression et résultat par destination, rétention et restauration de test dans staging avec base neutralisée. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep15-poster.jpg"
+    ],
+    "uploadDate": "2026-12-23T05:30:00+01:00",
+    "duration": "PT1M54S",
+    "contentUrl": "https://forgiash.com/assets/video/ep15-advanced-backups.mp4",
     "encodingFormat": "video/mp4",
     "inLanguage": "en",
     "isPartOf": {
@@ -968,6 +988,46 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="installation.html">Commencer</a>
             <a class="btn btn-ghost" href="fonctionnalites.html">Découvrir les fonctionnalités</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EPISODE 15 -->
+    <section class="section" id="ep15">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 15</span>
+            <div>
+              <h2>Sauvegardes avancées : S3/SFTP, rétention et test de restauration</h2>
+              <p class="video-ep-meta">1:54 · <span>audio en anglais</span> · <span>sous-titres IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep15Video" class="video-player" controls preload="metadata" poster="../assets/video/ep15-poster.jpg" width="1600" height="900" playsinline aria-label="Tutoriel : sauvegardes avancées, copies hors site, rétention et test de restauration">
+              <source src="../assets/video/ep15-advanced-backups.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep15-advanced-backups.es.vtt" srclang="es" label="Español">
+              <p><span>Votre navigateur ne peut pas lire la vidéo. Vous pouvez la télécharger depuis ce lien :</span> <a href="../assets/video/ep15-advanced-backups.mp4" download>ep15-advanced-backups.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep15Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Sous-titres</span></label>
+              <select id="ep15Subs" class="video-sub-select" aria-label="Langue des sous-titres">
+                <option value="off">Désactivés</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">Sauvegardes automatiques toutes les 6 ou 12 heures, quotidiennes ou hebdomadaires, copies hors du VPS vers un NAS SFTP et un bucket S3, rétention et test de restauration dans staging avec base de données neutralisée : une vraie capture de la console Forgia, en anglais.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="installation.html">Commencer</a>
+            <a class="btn btn-ghost" href="fonctionnalites.html#backup">Découvrir les fonctionnalités</a>
           </div>
         </div>
       </div>

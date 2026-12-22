@@ -57,12 +57,16 @@ META = {
             "description": "Tutorial in inglese: confronto onesto funzione per funzione tra Forgia e Odoo.sh, costo, backup, ambienti, strumenti di sviluppo, monitoraggio, aggiornamenti, alta affidabilità, API, dove vince Forgia, dove vince Odoo.sh, cosa dipende e limiti dichiarati. Registrazione della pagina di confronto di forgiash.com, sottotitoli in quattro lingue.",
         },
         "video13": {
-            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
+            "name": "Domini personalizzati e HTTPS — tutorial Forgia, episodio 13",
             "description": "Tutorial in inglese: domini personalizzati su un branch, record DNS CNAME o A, verifica DNS con esito, certificato Let's Encrypt automatico, redirect HTTP-HTTPS, verifica con curl e openssl, problemi comuni su DNS e porta 80. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
         "video14": {
-            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 14",
+            "name": "Forgia su un NAS o con Docker Compose — tutorial Forgia, episodio 14",
             "description": "Tutorial in inglese: Forgia su NAS Synology con install-nas.sh o su un server con Docker e Docker Compose, requisiti, porte 8000 e 8080, volumi, file .env, compose principale e variante locale, console dopo l'installazione. Registrazione della console Forgia e passi da terminale, sottotitoli in quattro lingue.",
+        },
+        "video15": {
+            "name": "Backup avanzati: S3/SFTP, retention e prova di ripristino — tutorial Forgia, episodio 15",
+            "description": "Tutorial in inglese: backup avanzati in Forgia, frequenza ogni 6 o 12 ore, giornaliera o settimanale, orario e conservazione, copie fuori dalla VPS su NAS SFTP e bucket S3 con prova di connessione, backup manuale con barra di avanzamento ed esito per destinazione, retention e ripristino di prova in staging con database neutralizzato. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -179,12 +183,16 @@ META = {
             "description": "English tutorial: an honest, feature-by-feature comparison of Forgia and Odoo.sh, cost, backups, environments, developer tools, monitoring, updates, high availability, API, where Forgia wins, where Odoo.sh wins, what depends and the stated limits. A recording of the forgiash.com comparison page, subtitles in four languages.",
         },
         "video13": {
-            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 13",
+            "name": "Custom domains and HTTPS — Forgia tutorial, Episode 13",
             "description": "English tutorial: custom domains on a branch, CNAME or A DNS records, DNS check with results, automatic Let's Encrypt certificate, HTTP-to-HTTPS redirect, verification with curl and openssl, common DNS and port 80 issues. A real recording of the Forgia console, subtitles in four languages.",
         },
         "video14": {
-            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 14",
+            "name": "Forgia on a NAS or with Docker Compose — Forgia tutorial, Episode 14",
             "description": "English tutorial: Forgia on a Synology NAS with install-nas.sh or on a server with Docker and Docker Compose, requirements, ports 8000 and 8080, volumes, .env file, main compose file and local override, console after installation. A recording of the Forgia console and terminal steps, subtitles in four languages.",
+        },
+        "video15": {
+            "name": "Advanced backups: S3/SFTP, retention and restore test — Forgia tutorial, Episode 15",
+            "description": "English tutorial: advanced backups in Forgia, frequency every 6 or 12 hours, daily or weekly, time and retention, copies off the VPS to an SFTP NAS and an S3 bucket with connection tests, manual backup with progress bar and per-destination outcome, retention and a restore test into staging with a neutralized database. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -301,12 +309,16 @@ META = {
             "description": "Tutoriel en anglais : comparaison honnête fonction par fonction entre Forgia et Odoo.sh, coût, sauvegardes, environnements, outils de développement, supervision, mises à jour, haute disponibilité, API, où Forgia gagne, où Odoo.sh gagne, ce qui dépend et les limites annoncées. Capture de la page de comparaison de forgiash.com, sous-titres en quatre langues.",
         },
         "video13": {
-            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 13",
+            "name": "Domaines personnalisés et HTTPS — tutoriel Forgia, épisode 13",
             "description": "Tutoriel en anglais : domaines personnalisés sur une branche, enregistrements DNS CNAME ou A, vérification DNS avec résultat, certificat Let's Encrypt automatique, redirection HTTP-HTTPS, vérification avec curl et openssl, problèmes courants de DNS et de port 80. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
         "video14": {
-            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 14",
+            "name": "Forgia sur un NAS ou avec Docker Compose — tutoriel Forgia, épisode 14",
             "description": "Tutoriel en anglais : Forgia sur un NAS Synology avec install-nas.sh ou sur un serveur avec Docker et Docker Compose, prérequis, ports 8000 et 8080, volumes, fichier .env, compose principal et variante locale, console après l'installation. Capture de la console Forgia et étapes en terminal, sous-titres en quatre langues.",
+        },
+        "video15": {
+            "name": "Sauvegardes avancées : S3/SFTP, rétention et test de restauration — tutoriel Forgia, épisode 15",
+            "description": "Tutoriel en anglais : sauvegardes avancées dans Forgia, fréquence toutes les 6 ou 12 heures, quotidienne ou hebdomadaire, heure et rétention, copies hors du VPS vers un NAS SFTP et un bucket S3 avec test de connexion, sauvegarde manuelle avec barre de progression et résultat par destination, rétention et restauration de test dans staging avec base neutralisée. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -423,12 +435,16 @@ META = {
             "description": "Tutorial en inglés: comparación honesta función por función entre Forgia y Odoo.sh, coste, copias de seguridad, entornos, herramientas de desarrollo, monitorización, actualizaciones, alta disponibilidad, API, dónde gana Forgia, dónde gana Odoo.sh, qué depende y los límites declarados. Grabación de la página de comparación de forgiash.com, subtítulos en cuatro idiomas.",
         },
         "video13": {
-            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 13",
+            "name": "Dominios personalizados y HTTPS — tutorial de Forgia, episodio 13",
             "description": "Tutorial en inglés: dominios personalizados en una rama, registros DNS CNAME o A, comprobación DNS con resultado, certificado Let's Encrypt automático, redirección HTTP-HTTPS, verificación con curl y openssl, problemas comunes de DNS y puerto 80. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "video14": {
-            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 14",
+            "name": "Forgia en un NAS o con Docker Compose — tutorial de Forgia, episodio 14",
             "description": "Tutorial en inglés: Forgia en un NAS Synology con install-nas.sh o en un servidor con Docker y Docker Compose, requisitos, puertos 8000 y 8080, volúmenes, archivo .env, compose principal y variante local, consola tras la instalación. Grabación de la consola Forgia y pasos de terminal, subtítulos en cuatro idiomas.",
+        },
+        "video15": {
+            "name": "Copias de seguridad avanzadas: S3/SFTP, retención y prueba de restauración — tutorial de Forgia, episodio 15",
+            "description": "Tutorial en inglés: copias de seguridad avanzadas en Forgia, frecuencia cada 6 o 12 horas, diaria o semanal, hora y retención, copias fuera de la VPS a un NAS SFTP y un bucket S3 con prueba de conexión, copia manual con barra de progreso y resultado por destino, retención y restauración de prueba en staging con base neutralizada. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
