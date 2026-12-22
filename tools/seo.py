@@ -12,6 +12,10 @@ META = {
         "home_name": "Home",
         "tagline": "Hosting Odoo self-hosted · alternativa a Odoo.sh",
         "free_note": "Open source e 100% gratuito: nessun canone di piattaforma, paghi solo il server; la licenza Odoo Enterprise, se usata, resta a parte.",
+        "video0": {
+            "name": "Forgia in 60 secondi — trailer ufficiale",
+            "description": "Trailer in inglese di Forgia, hosting Odoo open source e 100% gratuito sul tuo server: deploy da GitHub, staging e produzione, backup fuori sede su NAS e S3, assistente AI sul manuale, domini con HTTPS, monitoraggio e server di riserva, API. Sottotitoli in quattro lingue.",
+        },
         "video2": {
             "name": "Your first project and deploy from GitHub — Forgia tutorial, Episode 2",
             "description": "Tutorial in inglese di un minuto e mezzo: creare il primo progetto su Forgia, collegarlo a GitHub, leggere la prima build, aprire un branch di sviluppo e il deploy in produzione. Registrazione reale della console, sottotitoli in quattro lingue.",
@@ -142,6 +146,10 @@ META = {
         "home_name": "Home",
         "tagline": "Self-hosted Odoo hosting · Odoo.sh alternative",
         "free_note": "Open source and 100% free: no platform fee, you only pay for the server; the Odoo Enterprise licence, if used, is separate.",
+        "video0": {
+            "name": "Forgia in 60 seconds — official trailer",
+            "description": "English trailer of Forgia, open-source and 100% free Odoo hosting on your own server: GitHub deploys, staging and production, off-site backups to a NAS and S3, an AI assistant on the manual, custom domains with HTTPS, monitoring and a standby server, API. Subtitles in four languages.",
+        },
         "video2": {
             "name": "Your first project and deploy from GitHub — Forgia tutorial, Episode 2",
             "description": "A one-minute-and-a-half English tutorial: create your first project on Forgia, connect it to GitHub, read the first build, open a development branch and deploy to production. A real recording of the console, subtitles in four languages.",
@@ -272,6 +280,10 @@ META = {
         "home_name": "Accueil",
         "tagline": "Hébergement Odoo auto-hébergé · alternative à Odoo.sh",
         "free_note": "Open source et 100 % gratuit : aucun abonnement de plateforme, vous ne payez que le serveur ; la licence Odoo Enterprise, si elle est utilisée, reste à part.",
+        "video0": {
+            "name": "Forgia en 60 secondes — bande-annonce officielle",
+            "description": "Bande-annonce en anglais de Forgia, hébergement Odoo open source et 100 % gratuit sur votre serveur : déploiements GitHub, staging et production, sauvegardes hors site sur NAS et S3, assistant IA sur le manuel, domaines avec HTTPS, supervision et serveur de secours, API. Sous-titres en quatre langues.",
+        },
         "video2": {
             "name": "Your first project and deploy from GitHub — tutoriel Forgia, épisode 2",
             "description": "Tutoriel d'une minute et demie en anglais : créez votre premier projet sur Forgia, reliez-le à GitHub, lisez le premier build, ouvrez une branche de développement et déployez en production. De vraies captures de la console, sous-titres en quatre langues.",
@@ -402,6 +414,10 @@ META = {
         "home_name": "Inicio",
         "tagline": "Hosting Odoo autoalojado · alternativa a Odoo.sh",
         "free_note": "Open source y 100 % gratuito: sin cuota de plataforma, solo pagas el servidor; la licencia Odoo Enterprise, si se usa, es aparte.",
+        "video0": {
+            "name": "Forgia en 60 segundos — tráiler oficial",
+            "description": "Tráiler en inglés de Forgia, hosting Odoo open source y 100% gratuito en tu servidor: despliegues desde GitHub, staging y producción, copias fuera de la VPS en NAS y S3, asistente de IA sobre el manual, dominios con HTTPS, monitorización y servidor de reserva, API. Subtítulos en cuatro idiomas.",
+        },
         "video2": {
             "name": "Your first project and deploy from GitHub — tutorial de Forgia, episodio 2",
             "description": "Tutorial de un minuto y medio en inglés: crea tu primer proyecto en Forgia, conéctalo a GitHub, lee el primer build, abre una rama de desarrollo y despliega en producción. Grabación real de la consola, subtítulos en cuatro idiomas.",

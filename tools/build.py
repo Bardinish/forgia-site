@@ -350,8 +350,25 @@ def seo_block(page: str, lang: str) -> str:
             ],
         }
         lines.append("  " + json_ld_script(crumbs).replace("\n", "\n  "))
+    if page in ("index", "video") and "video0" in meta:
+        v0 = meta["video0"]
+        trailer_ld = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "@id": canonical + "#trailer",
+            "name": v0["name"],
+            "description": v0["description"],
+            "thumbnailUrl": [seo.SITE + "/assets/video/forgia-in-60-seconds-poster.jpg"],
+            "uploadDate": "2026-12-23T09:00:00+01:00",
+            "duration": "PT1M0S",
+            "contentUrl": seo.SITE + "/assets/video/forgia-in-60-seconds.mp4",
+            "encodingFormat": "video/mp4",
+            "inLanguage": "en",
+            "isPartOf": {"@id": website["@id"]},
+        }
+        lines.append("  " + json_ld_script(trailer_ld).replace("\n", "\n  "))
     vsrc = pm if "video_name" in pm else (meta["pages"]["installazione"] if page in ("index", "video") else None)
-    if vsrc and "video_name" in vsrc:
+    if page != "index" and vsrc and "video_name" in vsrc:
         video_ld = {
             "@context": "https://schema.org",
             "@type": "VideoObject",
