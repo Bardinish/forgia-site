@@ -92,6 +92,10 @@ META = {
             "name": "Lavorare in squadra: chiavi SSH, ruoli e avvisi email quando una build o un backup fallisce — tutorial Forgia, episodio 20",
             "description": "Tutorial in inglese: le chiavi SSH nel proprio account (Importa da GitHub, aggiunta, impronte, rimozione) e il comando SSH della scheda Shell; la scheda Collaboratori con i ruoli Admin, Tester e Developer e cosa vede un Developer su sviluppo, staging e produzione; Sistema > Notifiche con destinatari, build, backup, copie fuori sede e aggiornamenti Odoo falliti, server SMTP ed email di prova. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video21": {
+            "name": "Aggiornare Forgia senza rischi: backup della produzione, note di rilascio, aggiornamento sul VPS e controlli — tutorial Forgia, episodio 21",
+            "description": "Tutorial in inglese: Backup della produzione ora con barra di avanzamento e backup completato con Ripristina qui; numero di versione e finestra Novità di Forgia; i comandi per aggiornare Forgia sul VPS (database della console, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd su Windows); controlli dopo l'aggiornamento in Sistema > Stato e nel progetto. Registrazione reale della console Forgia con scheda animata, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -241,6 +245,10 @@ META = {
         "video20": {
             "name": "Working as a team: SSH keys, roles and email alerts when a build or a backup fails — Forgia tutorial, Episode 20",
             "description": "English tutorial: SSH keys in your account (Import from GitHub, add, fingerprints, remove) and the SSH command in the branch Shell tab; the Collaborators tab with Admin, Tester and Developer roles and what a Developer sees on development, staging and production; System > Notifications with recipients, failed builds, backups, off-site copies and Odoo updates, SMTP server and test email. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video21": {
+            "name": "Updating Forgia safely: back up production, read the release notes, run the update and check everything works — Forgia tutorial, Episode 21",
+            "description": "English tutorial: Back up production now with the progress bar and the completed backup with Restore here; the version number and the What's new in Forgia window; the commands to update Forgia on the VPS (console database, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd on Windows); the checks after the update in System > Status and in the project. A real recording of the Forgia console with an animated card, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -392,6 +400,10 @@ META = {
             "name": "Travailler en équipe : clés SSH, rôles et alertes e-mail quand un build ou une sauvegarde échoue — tutoriel Forgia, épisode 20",
             "description": "Tutoriel en anglais : les clés SSH de votre compte (Importer depuis GitHub, ajout, empreintes, retrait) et la commande SSH de l'onglet Shell ; l'onglet Collaborateurs avec les rôles Admin, Tester et Developer et ce que voit un Developer sur développement, staging et production ; Système > Notifications avec destinataires, builds, sauvegardes, copies externes et mises à jour Odoo échoués, serveur SMTP et e-mail de test. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video21": {
+            "name": "Mettre à jour Forgia sans risques : sauvegarder la production, lire les notes de version, lancer la mise à jour et vérifier que tout fonctionne — tutoriel Forgia, épisode 21",
+            "description": "Tutoriel en anglais : Sauvegarder la production maintenant avec la barre de progression et la sauvegarde terminée avec Restaurer ici ; le numéro de version et la fenêtre Nouveautés de Forgia ; les commandes pour mettre à jour Forgia sur le VPS (base de la console, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd sous Windows) ; les contrôles après la mise à jour dans Système > État et dans le projet. De vraies captures de la console Forgia avec une carte animée, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -541,6 +553,10 @@ META = {
         "video20": {
             "name": "Trabajar en equipo: claves SSH, roles y avisos por correo cuando una build o una copia de seguridad falla — tutorial de Forgia, episodio 20",
             "description": "Tutorial en inglés: las claves SSH de tu cuenta (Importar de GitHub, añadir, huellas, quitar) y el comando SSH de la pestaña Shell; la pestaña Colaboradores con los roles Admin, Tester y Developer y lo que ve un Developer en desarrollo, staging y producción; Sistema > Notificaciones con destinatarios, builds, copias de seguridad, copias externas y actualizaciones de Odoo fallidas, servidor SMTP y correo de prueba. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video21": {
+            "name": "Actualizar Forgia sin riesgos: copia de producción, notas de la versión, actualización en el VPS y comprobaciones — tutorial de Forgia, episodio 21",
+            "description": "Tutorial en inglés: Hacer copia de producción ahora con barra de progreso y la copia completada con Restaurar aquí; el número de versión y la ventana Novedades de Forgia; los comandos para actualizar Forgia en el VPS (base de la consola, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd en Windows); las comprobaciones tras actualizar en Sistema > Estado y en el proyecto. Grabación real de la consola Forgia con una tarjeta animada, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [

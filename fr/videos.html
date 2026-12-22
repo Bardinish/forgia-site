@@ -503,6 +503,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/fr/videos.html#ep21",
+    "name": "Mettre à jour Forgia sans risques : sauvegarder la production, lire les notes de version, lancer la mise à jour et vérifier que tout fonctionne — tutoriel Forgia, épisode 21",
+    "description": "Tutoriel en anglais : Sauvegarder la production maintenant avec la barre de progression et la sauvegarde terminée avec Restaurer ici ; le numéro de version et la fenêtre Nouveautés de Forgia ; les commandes pour mettre à jour Forgia sur le VPS (base de la console, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd sous Windows) ; les contrôles après la mise à jour dans Système > État et dans le projet. De vraies captures de la console Forgia avec une carte animée, sous-titres en quatre langues.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep21-poster.jpg"
+    ],
+    "uploadDate": "2026-12-25T15:00:00+01:00",
+    "duration": "PT1M51S",
+    "contentUrl": "https://forgiash.com/assets/video/ep21-safe-update.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -584,6 +604,7 @@
             <ol>
               <li><a href="#ep03"><span class="ep-index-num">03</span><span class="ep-index-title">Sauvegardes et restauration</span><span class="ep-index-time">1:40</span></a></li>
               <li><a href="#ep15"><span class="ep-index-num">15</span><span class="ep-index-title">Sauvegardes avancées : S3/SFTP, rétention et test de restauration</span><span class="ep-index-time">1:54</span></a></li>
+              <li><a href="#ep21"><span class="ep-index-num">21</span><span class="ep-index-title">Mettre à jour Forgia sans risques : sauvegarde, mise à jour et contrôles</span><span class="ep-index-time">1:51</span></a></li>
               <li><a href="#ep10"><span class="ep-index-num">10</span><span class="ep-index-title">Serveur de secours et promotion</span><span class="ep-index-time">1:48</span></a></li>
               <li><a href="#ep07"><span class="ep-index-num">07</span><span class="ep-index-title">Thèmes, rôles et journal des actions</span><span class="ep-index-time">1:12</span></a></li>
             </ol>
@@ -803,6 +824,15 @@
             <p class="ep-card-text">Une clé SSH et un vrai shell pour chaque collaborateur, des rôles qui décident de ce que chacun peut faire et des alertes e-mail quand un build, une sauvegarde ou une mise à jour échoue.</p>
             <div class="ep-card-more" hidden>
               <p>Les clés SSH de votre compte (Importer depuis GitHub, Ajouter la clé, empreintes) et la commande SSH de l'onglet Shell ; l'onglet Collaborateurs avec Admin, Tester et Developer et ce que voit un Developer sur une branche de développement, staging et production ; Système → Notifications avec destinataires, builds, sauvegardes, copies externes et mises à jour Odoo échoués, serveur SMTP et e-mail de test.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep21">
+            <div class="ep-card-cover"><img src="../assets/video/covers/ep21-fr.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 21 · <span>audio en anglais</span></span><span class="ep-card-time">1:51</span></p>
+            <h3><a href="../assets/video/ep21-safe-update.mp4">Mettre à jour Forgia sans risques : sauvegarde, mise à jour et contrôles</a></h3>
+            <p class="ep-card-text">D'abord une sauvegarde de la production, puis les notes de version, la mise à jour sur le VPS et les contrôles : conteneurs actifs, branches vertes, sauvegarde prête à restaurer.</p>
+            <div class="ep-card-more" hidden>
+              <p>Onglet Backup : Sauvegarder la production maintenant avec la barre de progression (phase, données écrites, temps) et la sauvegarde terminée dans la liste avec Restaurer ici ; numéro de version → Nouveautés de Forgia ; carte animée avec les commandes de mise à jour sur le VPS (base de la console, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd sous Windows) ; État du système avec tous les conteneurs actifs et les contrôles du projet.</p>
             </div>
           </article>
         </div>

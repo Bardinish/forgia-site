@@ -503,6 +503,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/en/videos.html#ep21",
+    "name": "Updating Forgia safely: back up production, read the release notes, run the update and check everything works — Forgia tutorial, Episode 21",
+    "description": "English tutorial: Back up production now with the progress bar and the completed backup with Restore here; the version number and the What's new in Forgia window; the commands to update Forgia on the VPS (console database, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd on Windows); the checks after the update in System > Status and in the project. A real recording of the Forgia console with an animated card, subtitles in four languages.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep21-poster.jpg"
+    ],
+    "uploadDate": "2026-12-25T15:00:00+01:00",
+    "duration": "PT1M51S",
+    "contentUrl": "https://forgiash.com/assets/video/ep21-safe-update.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -584,6 +604,7 @@
             <ol>
               <li><a href="#ep03"><span class="ep-index-num">03</span><span class="ep-index-title">Backups and restore</span><span class="ep-index-time">1:40</span></a></li>
               <li><a href="#ep15"><span class="ep-index-num">15</span><span class="ep-index-title">Advanced backups: S3/SFTP, retention and restore test</span><span class="ep-index-time">1:54</span></a></li>
+              <li><a href="#ep21"><span class="ep-index-num">21</span><span class="ep-index-title">Updating Forgia safely: backup, update, checks</span><span class="ep-index-time">1:51</span></a></li>
               <li><a href="#ep10"><span class="ep-index-num">10</span><span class="ep-index-title">Standby server and promote</span><span class="ep-index-time">1:48</span></a></li>
               <li><a href="#ep07"><span class="ep-index-num">07</span><span class="ep-index-title">Themes, roles and audit log</span><span class="ep-index-time">1:12</span></a></li>
             </ol>
@@ -803,6 +824,15 @@
             <p class="ep-card-text">An SSH key and a real shell for every collaborator, roles that decide what each person can do, and email alerts when a build, a backup or an update fails.</p>
             <div class="ep-card-more" hidden>
               <p>Your account's SSH keys (Import from GitHub, Add key, fingerprints) and the SSH command in the branch Shell tab; the Collaborators tab with Admin, Tester and Developer, what a Developer sees on a development, staging and production branch; System → Notifications with recipients, failed builds/backups/off-site copies/Odoo updates, SMTP server and test email.</p>
+            </div>
+          </article>
+          <article class="ep-card" id="ep21">
+            <div class="ep-card-cover"><img src="../assets/video/covers/ep21-en.jpg" alt="" width="960" height="540" loading="lazy"></div>
+            <p class="ep-card-meta"><span>Ep. 21 · <span>English audio</span></span><span class="ep-card-time">1:51</span></p>
+            <h3><a href="../assets/video/ep21-safe-update.mp4">Updating Forgia safely: backup, update, checks</a></h3>
+            <p class="ep-card-text">A backup of production first, the release notes, the update on the VPS and the checks after: containers running, branches green, backup ready to restore.</p>
+            <div class="ep-card-more" hidden>
+              <p>Backup tab: Back up production now with the progress bar (phase, data written, elapsed time) and the completed backup in the list with Restore here; version number → What's new in Forgia; animated card with the update commands on the VPS (console database, forgia.tar.gz, docker compose up -d --build, installa-forgia.cmd on Windows); System Status with all containers running and the project checks.</p>
             </div>
           </article>
         </div>
