@@ -88,6 +88,10 @@ META = {
             "name": "Build di sviluppo su misura: dati tra le build, moduli e test, un'altra versione di Odoo per branch — tutorial Forgia, episodio 19",
             "description": "Tutorial in inglese: le opzioni della scheda Branch di Forgia per i branch di sviluppo, Database tra una build e l'altra per mantenere i dati, Moduli da installare da un elenco, Test e Test tag, versione di Odoo diversa per branch con conferma e ricreazione del database (Odoo 20.0), log della build con moduli scelti e test. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video20": {
+            "name": "Lavorare in squadra: chiavi SSH, ruoli e avvisi email quando una build o un backup fallisce — tutorial Forgia, episodio 20",
+            "description": "Tutorial in inglese: le chiavi SSH nel proprio account (Importa da GitHub, aggiunta, impronte, rimozione) e il comando SSH della scheda Shell; la scheda Collaboratori con i ruoli Admin, Tester e Developer e cosa vede un Developer su sviluppo, staging e produzione; Sistema > Notifiche con destinatari, build, backup, copie fuori sede e aggiornamenti Odoo falliti, server SMTP ed email di prova. Registrazione reale della console Forgia, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -233,6 +237,10 @@ META = {
         "video19": {
             "name": "Development builds on your terms: keep the data between builds, choose modules and tests, another Odoo version per branch — Forgia tutorial, Episode 19",
             "description": "English tutorial: the Branch tab options that Forgia gives to every development branch, Database between builds to keep the data, Modules to install from a list, Tests and Test tags, a different Odoo version per branch with confirmation and database recreated (Odoo 20.0), build log with chosen modules and tests. A real recording of the Forgia console, subtitles in four languages.",
+        },
+        "video20": {
+            "name": "Working as a team: SSH keys, roles and email alerts when a build or a backup fails — Forgia tutorial, Episode 20",
+            "description": "English tutorial: SSH keys in your account (Import from GitHub, add, fingerprints, remove) and the SSH command in the branch Shell tab; the Collaborators tab with Admin, Tester and Developer roles and what a Developer sees on development, staging and production; System > Notifications with recipients, failed builds, backups, off-site copies and Odoo updates, SMTP server and test email. A real recording of the Forgia console, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -380,6 +388,10 @@ META = {
             "name": "Builds de développement sur mesure : garder les données entre builds, choisir modules et tests, une autre version d'Odoo par branche — tutoriel Forgia, épisode 19",
             "description": "Tutoriel en anglais : les options de l'onglet Branch de Forgia pour chaque branche de développement, Base de données entre les builds pour garder les données, Modules à installer depuis une liste, Tests et Test tags, une autre version d'Odoo par branche avec confirmation et base recréée (Odoo 20.0), journal de la build avec modules choisis et tests. De vraies captures de la console Forgia, sous-titres en quatre langues.",
         },
+        "video20": {
+            "name": "Travailler en équipe : clés SSH, rôles et alertes e-mail quand un build ou une sauvegarde échoue — tutoriel Forgia, épisode 20",
+            "description": "Tutoriel en anglais : les clés SSH de votre compte (Importer depuis GitHub, ajout, empreintes, retrait) et la commande SSH de l'onglet Shell ; l'onglet Collaborateurs avec les rôles Admin, Tester et Developer et ce que voit un Developer sur développement, staging et production ; Système > Notifications avec destinataires, builds, sauvegardes, copies externes et mises à jour Odoo échoués, serveur SMTP et e-mail de test. De vraies captures de la console Forgia, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -525,6 +537,10 @@ META = {
         "video19": {
             "name": "Builds de desarrollo a medida: conservar los datos entre builds, elegir módulos y tests, otra versión de Odoo por rama — tutorial de Forgia, episodio 19",
             "description": "Tutorial en inglés: las opciones de la pestaña Branch de Forgia para cada rama de desarrollo, Base de datos entre builds para conservar los datos, Módulos a instalar desde una lista, Tests y Test tags, otra versión de Odoo por rama con confirmación y base recreada (Odoo 20.0), log de la build con módulos elegidos y tests. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video20": {
+            "name": "Trabajar en equipo: claves SSH, roles y avisos por correo cuando una build o una copia de seguridad falla — tutorial de Forgia, episodio 20",
+            "description": "Tutorial en inglés: las claves SSH de tu cuenta (Importar de GitHub, añadir, huellas, quitar) y el comando SSH de la pestaña Shell; la pestaña Colaboradores con los roles Admin, Tester y Developer y lo que ve un Developer en desarrollo, staging y producción; Sistema > Notificaciones con destinatarios, builds, copias de seguridad, copias externas y actualizaciones de Odoo fallidas, servidor SMTP y correo de prueba. Grabación real de la consola Forgia, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
