@@ -303,6 +303,26 @@
     }
   }
     </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://forgiash.com/en/videos.html#ep12",
+    "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 12",
+    "description": "English tutorial: an honest, feature-by-feature comparison of Forgia and Odoo.sh, cost, backups, environments, developer tools, monitoring, updates, high availability, API, where Forgia wins, where Odoo.sh wins, what depends and the stated limits. A recording of the forgiash.com comparison page, subtitles in four languages.",
+    "thumbnailUrl": [
+      "https://forgiash.com/assets/video/ep12-poster.jpg"
+    ],
+    "uploadDate": "2026-12-22T23:30:00+01:00",
+    "duration": "PT1M58S",
+    "contentUrl": "https://forgiash.com/assets/video/ep12-forgia-vs-odoosh.mp4",
+    "encodingFormat": "video/mp4",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://forgiash.com/#website"
+    }
+  }
+    </script>
   <meta name="theme-color" content="#ff4a1c">
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
@@ -788,6 +808,46 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="features.html">Explore the features</a>
             <a class="btn btn-ghost" href="comparison.html">Compare with Odoo.sh</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EPISODE 12 -->
+    <section class="section section-alt" id="ep12">
+      <div class="wrap">
+        <div class="video-episode reveal">
+          <div class="video-ep-head">
+            <span class="video-ep-num">Ep. 12</span>
+            <div>
+              <h2>Forgia vs Odoo.sh: the honest comparison</h2>
+              <p class="video-ep-meta">1:58 · <span>English audio</span> · <span>subtitles IT · EN · FR · ES</span></p>
+            </div>
+          </div>
+          <div class="video-wrap">
+            <video id="ep12Video" class="video-player" controls preload="metadata" poster="../assets/video/ep12-poster.jpg" width="1600" height="900" playsinline aria-label="Tutorial: Forgia vs Odoo.sh">
+              <source src="../assets/video/ep12-forgia-vs-odoosh.mp4" type="video/mp4">
+              <track kind="subtitles" src="../assets/video/ep12-forgia-vs-odoosh.en.vtt" srclang="en" label="English" default>
+              <track kind="subtitles" src="../assets/video/ep12-forgia-vs-odoosh.it.vtt" srclang="it" label="Italiano">
+              <track kind="subtitles" src="../assets/video/ep12-forgia-vs-odoosh.fr.vtt" srclang="fr" label="Français">
+              <track kind="subtitles" src="../assets/video/ep12-forgia-vs-odoosh.es.vtt" srclang="es" label="Español">
+              <p><span>Your browser cannot play the video. You can download it from this link:</span> <a href="../assets/video/ep12-forgia-vs-odoosh.mp4" download>ep12-forgia-vs-odoosh.mp4</a></p>
+            </video>
+            <div class="video-sub-bar">
+              <label class="video-sub-label" for="ep12Subs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span>Subtitles</span></label>
+              <select id="ep12Subs" class="video-sub-select" aria-label="Subtitle language">
+                <option value="off">Off</option>
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
+          </div>
+          <p class="video-ep-desc">An honest, feature-by-feature comparison between Forgia and Odoo.sh: where Forgia wins, where Odoo.sh wins, what depends on your needs and the stated limits, from the forgiash.com table: a recording of the comparison page, in English.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="comparison.html">Read the full comparison</a>
+            <a class="btn btn-ghost" href="install.html">Get started</a>
           </div>
         </div>
       </div>

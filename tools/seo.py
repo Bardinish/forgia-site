@@ -52,6 +52,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 11",
             "description": "Tutorial in inglese: API REST di Forgia con token, elenco progetti, creazione di un branch, build in coda, log in diretta via WebSocket, shell del branch via WebSocket, documentazione interattiva /docs e registro attività. Registrazione reale dell'API e della console Forgia, sottotitoli in quattro lingue.",
         },
+        "video12": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 12",
+            "description": "Tutorial in inglese: confronto onesto funzione per funzione tra Forgia e Odoo.sh, costo, backup, ambienti, strumenti di sviluppo, monitoraggio, aggiornamenti, alta affidabilità, API, dove vince Forgia, dove vince Odoo.sh, cosa dipende e limiti dichiarati. Registrazione della pagina di confronto di forgiash.com, sottotitoli in quattro lingue.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source su GitHub",
@@ -161,6 +165,10 @@ META = {
         "video11": {
             "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 11",
             "description": "English tutorial: the Forgia REST API with a bearer token, listing projects, creating a branch, a queued build, the live build log over WebSocket, the branch shell over WebSocket, the interactive /docs and the activity log. A real recording of the Forgia API and console, subtitles in four languages.",
+        },
+        "video12": {
+            "name": "JupyterLab editor and manual assistant — Forgia tutorial, Episode 12",
+            "description": "English tutorial: an honest, feature-by-feature comparison of Forgia and Odoo.sh, cost, backups, environments, developer tools, monitoring, updates, high availability, API, where Forgia wins, where Odoo.sh wins, what depends and the stated limits. A recording of the forgiash.com comparison page, subtitles in four languages.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
@@ -272,6 +280,10 @@ META = {
             "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 11",
             "description": "Tutoriel en anglais : l'API REST de Forgia avec un jeton, la liste des projets, la création d'une branche, une build en file, le journal de build en direct par WebSocket, le shell de la branche par WebSocket, la documentation interactive /docs et le journal d'activité. De vraies captures de l'API et de la console Forgia, sous-titres en quatre langues.",
         },
+        "video12": {
+            "name": "JupyterLab editor and manual assistant — tutoriel Forgia, épisode 12",
+            "description": "Tutoriel en anglais : comparaison honnête fonction par fonction entre Forgia et Odoo.sh, coût, sauvegardes, environnements, outils de développement, supervision, mises à jour, haute disponibilité, API, où Forgia gagne, où Odoo.sh gagne, ce qui dépend et les limites annoncées. Capture de la page de comparaison de forgiash.com, sous-titres en quatre langues.",
+        },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
             "Open source sur GitHub",
@@ -381,6 +393,10 @@ META = {
         "video11": {
             "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 11",
             "description": "Tutorial en inglés: la API REST de Forgia con token, lista de proyectos, creación de una rama, build en cola, log en directo por WebSocket, shell de la rama por WebSocket, documentación interactiva /docs y registro de actividad. Grabación real de la API y la consola Forgia, subtítulos en cuatro idiomas.",
+        },
+        "video12": {
+            "name": "JupyterLab editor and manual assistant — tutorial de Forgia, episodio 12",
+            "description": "Tutorial en inglés: comparación honesta función por función entre Forgia y Odoo.sh, coste, copias de seguridad, entornos, herramientas de desarrollo, monitorización, actualizaciones, alta disponibilidad, API, dónde gana Forgia, dónde gana Odoo.sh, qué depende y los límites declarados. Grabación de la página de comparación de forgiash.com, subtítulos en cuatro idiomas.",
         },
         "operating_system": "Linux, Docker, Synology DSM",
         "features": [
